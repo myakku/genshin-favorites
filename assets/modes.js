@@ -2,13 +2,13 @@ globalThis.GENSHIN_MODES = {
   elements: {
     labels: ['Стихии','Elements'],
     panels: [
-      ['dendro','Дендро','Dendro','#a5d539','collei'],
+      ['pyro','Пиро','Pyro','#ff865e','arlecchino'],
       ['hydro','Гидро','Hydro','#46baf8','mona'],
-      ['geo','Гео','Geo','#efb84c','navia'],
-      ['electro','Электро','Electro','#bf76ff','varesa'],
-      ['cryo','Крио','Cryo','#82c7ef','escoffier'],
       ['anemo','Анемо','Anemo','#4be1d2','wanderer'],
-      ['pyro','Пиро','Pyro','#ff865e','arlecchino']
+      ['electro','Электро','Electro','#bf76ff','varesa'],
+      ['dendro','Дендро','Dendro','#a5d539','collei'],
+      ['cryo','Крио','Cryo','#82c7ef','escoffier'],
+      ['geo','Гео','Geo','#efb84c','navia']
     ]
   },
   regions: {

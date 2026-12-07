@@ -285,7 +285,7 @@ function drawPanel(index, art, icon) {
   }
   if (icon || mode!=='elements') {
     const center = start + width/2;
-    const badgeY = 280;
+    const badgeY = mode==='elements' ? 225 : 280;
     const iconRadius = Math.min(70,width*.29);
     ctx.beginPath();
     ctx.arc(center,badgeY,iconRadius+13,0,Math.PI*2);
@@ -475,7 +475,8 @@ function renderModes() {
 function loadBadge(id) {
   if (id==='unassigned') return null;
   const folder = mode==='elements' ? 'elements' : 'badges';
-  return imageFrom('assets/'+folder+'/'+id+'.png').catch(()=>null);
+  const format = mode==='elements' ? 'svg' : 'png';
+  return imageFrom('assets/'+folder+'/'+id+'.'+format).catch(()=>null);
 }
 $('search').addEventListener('input',renderPicker);
 for (const input of cropInputs) {
