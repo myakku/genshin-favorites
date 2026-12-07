@@ -1,0 +1,400 @@
+'use strict';
+
+const elements = [
+  ['dendro','Дендро','Dendro','#a5d539'], ['hydro','Гидро','Hydro','#46baf8'],
+  ['geo','Гео','Geo','#efb84c'], ['electro','Электро','Electro','#bf76ff'],
+  ['cryo','Крио','Cryo','#82c7ef'], ['anemo','Анемо','Anemo','#4be1d2'],
+  ['pyro','Пиро','Pyro','#ff865e']
+];
+const starter = {dendro:'collei',hydro:'mona',geo:'navia',electro:'varesa',cryo:'escoffier',anemo:'wanderer',pyro:'arlecchino'};
+const catalog = globalThis.GENSHIN_CATALOG.characters;
+const byId = new Map(catalog.map(character => [character.id, character]));
+const copy = {
+  ru:{
+    subtitle:'По одному любимому персонажу на каждую стихию.',
+    download:'Скачать PNG', picker:'Выбери персонажа', search:'Поиск по имени',
+    filter:'Стихии', empty:'Никого не найдено.', upload:'Загрузить свой арт', clear:'Очистить панель',
+    legal:'Неофициальный фан-проект. Персонажи и арты © HoYoverse.', source:'Список персонажей',
+    loading:'Загружаем арты…', failed:'Не загрузился арт', error:'Ошибка создания PNG.',
+    readError:'Не удалось открыть изображение. Выбери PNG или WebP.', uploaded:'Свой арт действует до перезагрузки.',
+    selected:(n)=>'Выбрано ' + n + ' из 7', detail:(name,n)=>name + ' · ' + n + ' в каталоге',
+    crop:'Настроить кадр', cropX:'Влево / вправо', cropY:'Вверх / вниз', cropZoom:'Масштаб', cropReset:'Вернуть автокадр',
+    preview:'Предпросмотр коллажа', blank:'СВОБОДНО'
+  },
+  en:{
+    subtitle:'Pick one favorite for each of the seven elements.',
+    download:'Download PNG', picker:'Choose a character', search:'Search by name',
+    filter:'Elements', empty:'No characters found.', upload:'Upload your own art', clear:'Clear panel',
+    legal:'Unofficial fan project. Characters and artwork © HoYoverse.', source:'Character list',
+    loading:'Loading artwork…', failed:'Artwork unavailable', error:'Could not create the PNG.',
+    readError:'Could not open the image. Choose a PNG or WebP.', uploaded:'Custom art lasts until you reload.',
+    selected:(n)=>n + ' of 7 selected', detail:(name,n)=>name + ' · ' + n + ' in the catalog',
+    crop:'Adjust framing', cropX:'Left / right', cropY:'Up / down', cropZoom:'Zoom', cropReset:'Reset to auto',
+    preview:'Collage preview', blank:'EMPTY'
+  }
+};
+const $ = id => document.getElementById(id);
+const canvas = $('poster');
+const ctx = canvas.getContext('2d');
+const key = 'genshin-favorites-v1';
+let saved;
+try { saved = JSON.parse(localStorage.getItem(key)); } catch {}
+let lang = saved?.lang === 'en' ? 'en' : 'ru';
+let active = elements.some(([id])=>id === saved?.active) ? saved.active : elements[0][0];
+const selection = Object.fromEntries(elements.map(([id]) => {
+  const selected = (saved?.selection ?? starter)[id];
+  return [id,byId.get(selected)?.elements.includes(id) ? selected : null];
+}));
+const adjustments = saved?.adjustments && typeof saved.adjustments === 'object' && !Array.isArray(saved.adjustments)
+  ? saved.adjustments : {};
+const cropInputs = ['crop-x','crop-y','crop-zoom'].map($);
+const autoFrame = [0,0,100];
+const custom = new Map();
+const cropCache = new WeakMap();
+const imageCache = new Map();
+let paintVersion = 0;
+let ready = false;
+let exporting = false;
+let actionMessage = '';
+let missing = [];
+
+const t = () => copy[lang];
+const elementName = id => elements.find(element=>element[0]===id)[lang==='ru'?1:2];
+const characterName = character => character?.[lang] ?? '';
+const matchName = value => value.toLocaleLowerCase().normalize('NFKC').replaceAll('ё','е');
+
+function persist() {
+  try { localStorage.setItem(key,JSON.stringify({lang,active,selection,adjustments})); } catch {}
+}
+function cropKey(element) {
+  return element + ':' + selection[element];
+}
+function adjustment(element) {
+  const values = adjustments[cropKey(element)];
+  if (!Array.isArray(values) || values.length !== cropInputs.length) return autoFrame;
+  return values.map((value,index) => {
+    const {min,max} = cropInputs[index];
+    return Number.isFinite(value) ? Math.min(Number(max),Math.max(Number(min),value)) : autoFrame[index];
+  });
+}
+function renderCropControls() {
+  const character = byId.get(selection[active]);
+  $('crop-title').textContent = t().crop + ' · ' + (character ? characterName(character) : elementName(active));
+  $('crop-fields').disabled = !character;
+  const values = adjustment(active);
+  cropInputs.forEach((input,index)=>{input.value=values[index]});
+  $('crop-reset').disabled = values.every((value,index)=>value===autoFrame[index]);
+}
+function imageFrom(src) {
+  if (!imageCache.has(src)) {
+    const promise = new Promise((resolve,reject) => {
+      const img = new Image();
+      const timer = setTimeout(()=>finish(new Error('Timeout')),8000);
+      function finish(error) {
+        clearTimeout(timer);
+        img.onload = img.onerror = null;
+        if (error) reject(error); else resolve(img);
+      }
+      img.onload = ()=>finish();
+      img.onerror = ()=>finish(new Error('Image unavailable'));
+      if (src.startsWith('https:')) img.crossOrigin = 'anonymous';
+      img.src = src;
+    });
+    imageCache.set(src,promise);
+    promise.catch(()=>imageCache.delete(src));
+  }
+  return imageCache.get(src);
+}
+async function resolveArt(character) {
+  for (const [index,src] of character.art.entries()) {
+    try {
+      const image = await imageFrom(src);
+      return {image, override:index === 0 && !src.startsWith('assets/authorized/') ? character.crop : null};
+    } catch {}
+  }
+  return null;
+}
+function inferCrop(img) {
+  if (cropCache.has(img)) return cropCache.get(img);
+  const input = document.createElement('canvas');
+  const scale = 136 / Math.max(img.naturalWidth,img.naturalHeight);
+  input.width = Math.max(1,Math.round(img.naturalWidth * scale));
+  input.height = Math.max(1,Math.round(img.naturalHeight * scale));
+  const mask = input.getContext('2d',{willReadFrequently:true});
+  mask.drawImage(img,0,0,input.width,input.height);
+  const {width:w,height:h} = input;
+  const {data} = mask.getImageData(0,0,w,h);
+  const rows = new Array(h).fill(0);
+  for (let y=0;y<h;y++) for (let x=0;x<w;x++) {
+    if (data[(y*w+x)*4+3]>185) rows[y]++;
+  }
+  const peak = Math.max(1,...rows);
+  const top = Math.max(0,rows.findIndex(count=>count>peak*.21));
+  const bottom = Math.max(top+1,rows.findLastIndex(count=>count>peak*.12));
+  const band = Math.max(3,Math.floor((bottom-top)*.09));
+  const focusY = Math.min(h-1,Math.round(top+(bottom-top)*.30));
+  let total=0, weighted=0;
+  for (let y=Math.max(top,focusY-band);y<=Math.min(h-1,focusY+band);y++) {
+    for (let x=0;x<w;x++) {
+      const alpha = data[(y*w+x)*4+3]/255;
+      const weight = alpha**2 * Math.exp(-((x/w-.5)**2)/.045);
+      total += weight;
+      weighted += (x+.5) * weight;
+    }
+  }
+  const crop = [total ? weighted/total/w : .5, (focusY+.5)/h, Math.min(3.2,1.56*h/(bottom-top))];
+  cropCache.set(img,crop);
+  return crop;
+}
+function drawPanel(index, bg, art, icon) {
+  const [id,,, color] = elements[index];
+  const start = Math.round(index*1920/7);
+  const width = Math.round((index+1)*1920/7)-start;
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(start,0,width,1080);
+  ctx.clip();
+  ctx.fillStyle = color;
+  ctx.fillRect(start,0,width,1080);
+  if (bg) ctx.drawImage(bg,start,0,width,1080);
+
+  const character = byId.get(selection[id]);
+  if (art) {
+    const {image,override} = art;
+    const [x,y,zoom] = override ?? inferCrop(image);
+    const [panX,panY,zoomPercent] = adjustment(id);
+    const scale = 1080*zoom*1.07*zoomPercent/100/image.naturalHeight;
+    ctx.shadowColor = '#140a2566';
+    ctx.shadowBlur = 20;
+    ctx.drawImage(image,start+width*.5+panX-image.naturalWidth*scale*x,
+      635+panY-image.naturalHeight*scale*y,image.naturalWidth*scale,image.naturalHeight*scale);
+    ctx.shadowBlur = 0;
+  } else {
+    ctx.fillStyle = '#100a2680';
+    ctx.fillRect(start,835,width,245);
+    ctx.fillStyle = '#fff6db';
+    ctx.textAlign = 'center';
+    ctx.font = '600 26px system-ui';
+    ctx.fillText(characterName(character) || elementName(id),start+width/2,946,width-25);
+    ctx.font = '17px system-ui';
+    ctx.fillText(character ? t().failed : t().blank,start+width/2,983,width-30);
+  }
+  if (icon) {
+    const center = start + width/2;
+    const badgeY = 280;
+    const iconRadius = 70;
+    ctx.beginPath();
+    ctx.arc(center,badgeY,83,0,Math.PI*2);
+    ctx.fillStyle = '#100a26cc';
+    ctx.fill();
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.drawImage(icon,center-iconRadius,badgeY-iconRadius,iconRadius*2,iconRadius*2);
+  }
+  ctx.restore();
+}
+function updateStatus() {
+  $('download').disabled = !ready || exporting;
+  $('status').textContent = actionMessage ? t()[actionMessage] : !ready ? t().loading :
+    missing.length ? t().failed + ' · ' + missing.map(characterName).join(', ') : '';
+  $('progress').textContent = t().selected(Object.values(selection).filter(Boolean).length);
+}
+async function paint() {
+  const epoch = ++paintVersion;
+  ready = false;
+  updateStatus();
+  await Promise.all(elements.map(async ([id],index) => {
+    const character = byId.get(selection[id]);
+    const [bg,art,icon] = await Promise.all([
+      backgrounds[index],custom.get(id) ?? (character ? resolveArt(character) : null), badges[index]
+    ]);
+    if (epoch !== paintVersion) return null;
+    drawPanel(index,bg,art,icon);
+    return character && !art ? character : null;
+  })).then(results => {
+    if (epoch !== paintVersion) return;
+    ctx.save();
+    ctx.fillStyle = '#140917b8';
+    ctx.fillRect(1748,1051,172,29);
+    ctx.fillStyle = '#fff5e3';
+    ctx.font = '15px system-ui';
+    ctx.textAlign = 'right';
+    ctx.fillText('© HoYoverse · Fan work',1909,1071);
+    ctx.restore();
+    missing = results.filter(Boolean);
+    ready = true;
+    updateStatus();
+  });
+}
+
+function setActive(id, focus) {
+  active = id;
+  $('search').value = '';
+  persist();
+  renderPicker();
+  if (focus) $('elements').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+}
+function panelButton([id,,,color],preview) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.style.setProperty('--accent',color);
+  button.setAttribute('aria-pressed',String(id===active));
+  if (preview) {
+    button.setAttribute('aria-label',elementName(id));
+    button.onclick = ()=>{
+      setActive(id,true);
+      $('picker').scrollIntoView({block:'nearest'});
+    };
+  } else {
+    const dot = document.createElement('span');
+    dot.className = 'dot';
+    button.append(dot,elementName(id));
+    button.onclick = ()=>setActive(id,true);
+  }
+  return button;
+}
+function renderPicker() {
+  renderCropControls();
+  $('elements').replaceChildren(...elements.map(element=>panelButton(element,false)));
+  $('preview-controls').replaceChildren(...elements.map(element=>panelButton(element,true)));
+  const available = catalog.filter(character=>character.elements.includes(active));
+  $('picker-detail').textContent = t().detail(elementName(active),available.length);
+  $('clear').disabled = !selection[active];
+  $('upload').disabled = !selection[active];
+  const query = matchName($('search').value.trim());
+  const filtered = available.filter(character=>[character.ru,character.en].some(name=>matchName(name).includes(query)));
+  filtered.sort((a,b)=>characterName(a).localeCompare(characterName(b),lang));
+  const color = elements.find(([id])=>id===active)[3];
+  $('choices').replaceChildren(...filtered.map(character=>{
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'choice';
+    button.dataset.id = character.id;
+    button.setAttribute('aria-pressed',String(selection[active]===character.id));
+    const portrait = document.createElement('span');
+    portrait.className = 'portrait';
+    portrait.style.setProperty('--accent',color+'55');
+    portrait.setAttribute('aria-hidden','true');
+    const initial = document.createElement('span');
+    initial.textContent = characterName(character).charAt(0);
+    const img = new Image();
+    img.alt = '';
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    let index = 0;
+    img.onload = ()=>{initial.hidden=true;img.hidden=false};
+    img.onerror = ()=>{if (index<character.icons.length) img.src=character.icons[index++];else img.hidden=true};
+    portrait.append(initial,img);
+    img.hidden = false;
+    if (character.icons.length) img.src=character.icons[index++];
+    else img.hidden=true;
+    button.append(portrait,characterName(character));
+    button.onclick = ()=>{
+      if (selection[active] !== character.id) custom.delete(active);
+      selection[active]=character.id;
+      actionMessage='';
+      persist();
+      renderPicker();
+      $('choices').querySelector('[data-id="'+character.id+'"]')?.focus({preventScroll:true});
+      paint();
+    };
+    return button;
+  }));
+  if (!filtered.length) $('choices').textContent = t().empty;
+}
+function localize() {
+  document.documentElement.lang = lang;
+  for (const [id,label] of Object.entries({
+    subtitle:'subtitle','download-label':'download','picker-title':'picker','search-label':'search',
+    upload:'upload',clear:'clear',legal:'legal',source:'source',
+    'crop-x-label':'cropX','crop-y-label':'cropY','crop-zoom-label':'cropZoom','crop-reset':'cropReset'
+  })) $(id).textContent=t()[label];
+  $('search').placeholder=t().search;
+  $('elements').setAttribute('aria-label',t().filter);
+  canvas.setAttribute('aria-label',t().preview);
+  document.querySelectorAll('[data-lang]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===lang)));
+  renderPicker();
+  paint();
+}
+
+const badges = elements.map(([id])=>imageFrom('assets/elements/'+id+'.png').catch(()=>null));
+const backgrounds = elements.map(([id])=>imageFrom('assets/'+id+'.svg').catch(()=>null));
+$('search').addEventListener('input',renderPicker);
+for (const input of cropInputs) {
+  input.addEventListener('input',()=>{
+    if (!selection[active]) return;
+    adjustments[cropKey(active)] = cropInputs.map(control=>control.valueAsNumber);
+    $('crop-reset').disabled = false;
+    persist();
+    paint();
+  });
+}
+$('crop-reset').onclick=()=>{
+  delete adjustments[cropKey(active)];
+  persist();
+  renderCropControls();
+  paint();
+};
+$('clear').onclick=()=>{
+  selection[active]=null;
+  custom.delete(active);
+  actionMessage='';
+  persist();
+  renderPicker();
+  paint();
+};
+$('upload').onclick=()=>$('file').click();
+$('file').accept = 'image/png,image/webp';
+$('file').onchange=async ()=>{
+  const [file] = $('file').files;
+  $('file').value='';
+  if (!file) return;
+  const id = active;
+  const selected = selection[id];
+  const url = URL.createObjectURL(file);
+  try {
+    if (!['image/png','image/webp'].includes(file.type)) throw new Error('Unsupported art');
+    const image = await imageFrom(url);
+    if (selection[id]!==selected) return;
+    custom.set(id,{image});
+    actionMessage='uploaded';
+    paint();
+  } catch {
+    actionMessage='readError';
+    updateStatus();
+  } finally { URL.revokeObjectURL(url);imageCache.delete(url); }
+};
+document.querySelectorAll('[data-lang]').forEach(button=>{
+  button.onclick=()=>{
+    lang=button.dataset.lang;
+    persist();
+    localize();
+  };
+});
+$('download').onclick=()=>{
+  if (!ready || exporting) return;
+  exporting=true;
+  updateStatus();
+  try {
+    canvas.toBlob(blob=>{
+      if (blob) {
+        const url=URL.createObjectURL(blob);
+        const link=document.createElement('a');
+        link.href=url;
+        link.download='genshin-favorites-1920x1080.png';
+        document.body.append(link);
+        link.click();
+        link.remove();
+        setTimeout(()=>URL.revokeObjectURL(url),30000);
+      } else actionMessage='error';
+      exporting=false;
+      updateStatus();
+    },'image/png');
+  } catch {
+    actionMessage='error';
+    exporting=false;
+    updateStatus();
+  }
+};
+localize();
