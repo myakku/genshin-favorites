@@ -283,9 +283,17 @@ function drawPanel(index, art, icon) {
     ctx.font = '17px system-ui';
     ctx.fillText(character ? t().failed : t().blank,start+width/2,983,width-30);
   }
-  if (icon || mode!=='elements') {
-    const center = start + width/2;
-    const badgeY = mode==='weapons' ? 280 : 225;
+  const center = start + width/2;
+  if (mode==='weapons') {
+    if (icon) {
+      const size = 108;
+      ctx.shadowColor = '#080711ee';
+      ctx.shadowBlur = 12;
+      ctx.shadowOffsetY = 3;
+      ctx.drawImage(icon,center-size/2,126-size/2,size,size);
+    }
+  } else if (icon || mode==='regions') {
+    const badgeY = 225;
     const iconRadius = Math.min(70,width*.29);
     ctx.beginPath();
     ctx.arc(center,badgeY,iconRadius+13,0,Math.PI*2);
