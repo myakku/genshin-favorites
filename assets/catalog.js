@@ -1,2440 +1,1220 @@
-globalThis.GENSHIN_CATALOG = {
-  "source": "theBowja/genshin-db",
-  "version": "5.2.15",
+globalThis.ZZZ_CATALOG = {
   "characters": [
     {
-      "id": "aether",
-      "en": "Aether",
-      "ru": "Итэр",
-      "elements": [
-        "dendro",
-        "hydro",
-        "geo",
-        "electro",
-        "cryo",
-        "anemo",
-        "pyro"
+      "id": "1011",
+      "en": "Anby",
+      "ru": "Энби",
+      "aliases": [
+        "anby",
+        "Anby Demara"
       ],
-      "region": "unassigned",
-      "weapon": "sword",
-      "release": "1.0",
+      "element": "attribute-203-0",
+      "specialty": "specialty-2",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_PlayerBoy.png"
+        "assets/art/1011.webp",
+        "assets/portraits/1011.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerBoy.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Traveler_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_PlayerBoy.png"
+        "assets/portraits/1011.webp"
       ],
-      "crop": [
-        0.526,
-        0.169,
-        1.34
-      ]
+      "faction": "faction-1"
     },
     {
-      "id": "aino",
-      "en": "Aino",
-      "ru": "Айно",
-      "elements": [
-        "hydro"
+      "id": "1021",
+      "en": "Nekomata",
+      "ru": "Нэкомата",
+      "aliases": [
+        "nekomata",
+        "Nekomiya Mana"
       ],
-      "region": "nod-krai",
-      "weapon": "claymore",
-      "release": "6.0",
+      "element": "attribute-200-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aino.png"
+        "assets/art/1021.webp",
+        "assets/portraits/1021.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aino.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/09/4e58c851d6c947865026faa168db83bd_3944254802105067377.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Aino.png"
+        "assets/portraits/1021.webp"
       ],
-      "crop": [
-        0.484,
-        0.366,
-        1.42
-      ]
+      "faction": "faction-1"
     },
     {
-      "id": "albedo",
-      "en": "Albedo",
-      "ru": "Альбедо",
-      "elements": [
-        "geo"
-      ],
-      "region": "mondstadt",
-      "weapon": "sword",
-      "release": "1.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Albedo.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Albedo.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Albedo_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Albedo.png"
-      ]
-    },
-    {
-      "id": "alhaitham",
-      "en": "Alhaitham",
-      "ru": "Аль-Хайтам",
-      "elements": [
-        "dendro"
-      ],
-      "region": "sumeru",
-      "weapon": "sword",
-      "release": "3.4",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alhatham.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alhatham.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/15/35428890/25249dd20b86c775fb35bdbbd805d9ec_8879881358376735994.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Alhatham.png"
-      ]
-    },
-    {
-      "id": "aloy",
-      "en": "Aloy",
-      "ru": "Элой",
-      "elements": [
-        "cryo"
-      ],
-      "region": "unassigned",
-      "weapon": "bow",
-      "release": "2.1",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aloy.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aloy.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/11/19/80830045/1fb2086af3c7933af37eda1ff9084317_163049704110308134.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Aloy.png"
-      ]
-    },
-    {
-      "id": "alyosha",
-      "en": "Alyosha",
-      "ru": "Алёша",
-      "elements": [
-        "electro"
-      ],
-      "region": "snezhnaya",
-      "weapon": "polearm",
-      "release": "7.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alyosha.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alyosha.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/07/b866d5fd9adbd2f66874e54208db1107_7133689933484329253.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Alyosha.png"
-      ]
-    },
-    {
-      "id": "amber",
-      "en": "Amber",
-      "ru": "Эмбер",
-      "elements": [
-        "pyro"
-      ],
-      "region": "mondstadt",
-      "weapon": "bow",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ambor.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ambor.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Amber_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ambor.png"
-      ],
-      "crop": [
-        0.489,
-        0.323,
-        1.9
-      ]
-    },
-    {
-      "id": "aratakiitto",
-      "en": "Arataki Itto",
-      "ru": "Итто",
-      "elements": [
-        "geo"
-      ],
-      "region": "inazuma",
-      "weapon": "claymore",
-      "release": "2.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Itto.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Itto.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Arataki Itto_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Itto.png"
-      ]
-    },
-    {
-      "id": "arlecchino",
-      "en": "Arlecchino",
-      "ru": "Арлекино",
-      "elements": [
-        "pyro"
-      ],
-      "region": "snezhnaya",
-      "weapon": "polearm",
-      "release": "4.6",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Arlecchino.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Arlecchino.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/04/22/35428890/672e65470bfd14b664596c2a7f7eaaf8_7046130387894981792.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Arlecchino.png"
-      ],
-      "crop": [
-        0.491,
-        0.231,
-        1.9
-      ]
-    },
-    {
-      "id": "baizhu",
-      "en": "Baizhu",
-      "ru": "Бай Чжу",
-      "elements": [
-        "dendro"
-      ],
-      "region": "liyue",
-      "weapon": "catalyst",
-      "release": "3.6",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Baizhuer.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Baizhuer.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/02/35428890/05599650d7f42e1c4adde373de6b297d_8001303176243726128.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Baizhuer.png"
-      ]
-    },
-    {
-      "id": "barbara",
-      "en": "Barbara",
-      "ru": "Барбара",
-      "elements": [
-        "hydro"
-      ],
-      "region": "mondstadt",
-      "weapon": "catalyst",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Barbara.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Barbara.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Barbara_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Barbara.png"
-      ]
-    },
-    {
-      "id": "beidou",
-      "en": "Beidou",
-      "ru": "Бэй Доу",
-      "elements": [
-        "electro"
-      ],
-      "region": "liyue",
-      "weapon": "claymore",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Beidou.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Beidou.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Beidou_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Beidou.png"
-      ]
-    },
-    {
-      "id": "bennett",
-      "en": "Bennett",
-      "ru": "Беннет",
-      "elements": [
-        "pyro"
-      ],
-      "region": "mondstadt",
-      "weapon": "sword",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Bennett.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Bennett.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Bennett_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Bennett.png"
-      ]
-    },
-    {
-      "id": "candace",
-      "en": "Candace",
-      "ru": "Кандакия",
-      "elements": [
-        "hydro"
-      ],
-      "region": "sumeru",
-      "weapon": "polearm",
-      "release": "3.1",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Candace.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Candace.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/28/77454259/2f43da4ece9eabfbde6ec2fcc81b3bff_6412967003441390014.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Candace.png"
-      ]
-    },
-    {
-      "id": "charlotte",
-      "en": "Charlotte",
-      "ru": "Шарлотта",
-      "elements": [
-        "cryo"
-      ],
-      "region": "fontaine",
-      "weapon": "catalyst",
-      "release": "4.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Charlotte.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Charlotte.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/06/35428890/7bbbff3f35661a93b5091b1f17fae6c0_6927814687713967999.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Charlotte.png"
-      ]
-    },
-    {
-      "id": "chasca",
-      "en": "Chasca",
-      "ru": "Часка",
-      "elements": [
-        "anemo"
-      ],
-      "region": "natlan",
-      "weapon": "bow",
-      "release": "5.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chasca.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chasca.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/11/18/abe1192cc7aad45f6b273478dd5fa88a_4799372826012752249.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chasca.png"
-      ]
-    },
-    {
-      "id": "chevreuse",
-      "en": "Chevreuse",
-      "ru": "Шеврёз",
-      "elements": [
-        "pyro"
-      ],
-      "region": "fontaine",
-      "weapon": "polearm",
-      "release": "4.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chevreuse.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chevreuse.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/01/09/35428890/a846729f31f16a987a8696466ebabcc0_6857330048220230431.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chevreuse.png"
-      ]
-    },
-    {
-      "id": "chiori",
-      "en": "Chiori",
-      "ru": "Тиори",
-      "elements": [
-        "geo"
-      ],
-      "region": "inazuma",
-      "weapon": "sword",
-      "release": "4.5",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chiori.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chiori.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/03/11/35428890/5470f90694af13476e49be7b8346e2b1_5366587928381003654.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chiori.png"
-      ]
-    },
-    {
-      "id": "chongyun",
-      "en": "Chongyun",
-      "ru": "Чун Юнь",
-      "elements": [
-        "cryo"
-      ],
-      "region": "liyue",
-      "weapon": "claymore",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chongyun.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chongyun.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Chongyun_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chongyun.png"
-      ]
-    },
-    {
-      "id": "citlali",
-      "en": "Citlali",
-      "ru": "Ситлали",
-      "elements": [
-        "cryo"
-      ],
-      "region": "natlan",
-      "weapon": "catalyst",
-      "release": "5.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Citlali.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Citlali.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/27/c4ab2530bb8bbe3c0e811684f97ec124_6688582217610741079.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Citlali.png"
-      ]
-    },
-    {
-      "id": "clorinde",
-      "en": "Clorinde",
-      "ru": "Клоринда",
-      "elements": [
-        "electro"
-      ],
-      "region": "fontaine",
-      "weapon": "sword",
-      "release": "4.7",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Clorinde.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Clorinde.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/04/35428890/770a66030815971c697ab81bc5436329_1296341861352728851.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Clorinde.png"
-      ]
-    },
-    {
-      "id": "collei",
-      "en": "Collei",
-      "ru": "Коллеи",
-      "elements": [
-        "dendro"
-      ],
-      "region": "sumeru",
-      "weapon": "bow",
-      "release": "3.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Collei.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Collei.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/08/24/194600931/37a18b6b6865c59063003a9380f08225_7758071773430345954.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Collei.png"
-      ],
-      "crop": [
-        0.465,
-        0.269,
-        2
-      ]
-    },
-    {
-      "id": "columbina",
-      "en": "Columbina",
-      "ru": "Коломбина",
-      "elements": [
-        "hydro"
-      ],
-      "region": "nod-krai",
-      "weapon": "catalyst",
-      "release": "6.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Columbina.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Columbina.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Columbina.png"
-      ]
-    },
-    {
-      "id": "cyno",
-      "en": "Cyno",
-      "ru": "Сайно",
-      "elements": [
-        "electro"
-      ],
-      "region": "sumeru",
-      "weapon": "polearm",
-      "release": "3.1",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Cyno.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Cyno.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/28/77454259/e09e2bda5e022611fad0dea1bb6518bb_6757667565719577204.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Cyno.png"
-      ]
-    },
-    {
-      "id": "dahlia",
-      "en": "Dahlia",
-      "ru": "Далия",
-      "elements": [
-        "hydro"
-      ],
-      "region": "mondstadt",
-      "weapon": "sword",
-      "release": "5.7",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dahlia.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dahlia.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/255dedc5048565aec2c5af510c6f74a5_7726536808309970424.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dahlia.png"
-      ]
-    },
-    {
-      "id": "dehya",
-      "en": "Dehya",
-      "ru": "Дэхья",
-      "elements": [
-        "pyro"
-      ],
-      "region": "sumeru",
-      "weapon": "claymore",
-      "release": "3.5",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dehya.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dehya.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/24/35428890/65b22311e1e38ffa45a4928d4005ecee_7076295870986871517.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dehya.png"
-      ]
-    },
-    {
-      "id": "diluc",
-      "en": "Diluc",
-      "ru": "Дилюк",
-      "elements": [
-        "pyro"
-      ],
-      "region": "mondstadt",
-      "weapon": "claymore",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diluc.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diluc.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Diluc_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Diluc.png"
-      ]
-    },
-    {
-      "id": "diona",
-      "en": "Diona",
-      "ru": "Диона",
-      "elements": [
-        "cryo"
-      ],
-      "region": "mondstadt",
-      "weapon": "bow",
-      "release": "1.1",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diona.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diona.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Diona_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Diona.png"
-      ]
-    },
-    {
-      "id": "dori",
-      "en": "Dori",
-      "ru": "Дори",
-      "elements": [
-        "electro"
-      ],
-      "region": "sumeru",
-      "weapon": "claymore",
-      "release": "3.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dori.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dori.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/08/35428890/6539bea71efd0f839db897cfc4094362_3469125131800075941.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dori.png"
-      ]
-    },
-    {
-      "id": "durin",
-      "en": "Durin",
-      "ru": "Дурин",
-      "elements": [
-        "pyro"
-      ],
-      "region": "mondstadt",
-      "weapon": "sword",
-      "release": "6.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Durin.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Durin.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/11/28/e3e2b8fcbff2f2f3cdcec6bbf04efa84_3327367670955368711.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Durin.png"
-      ]
-    },
-    {
-      "id": "emilie",
-      "en": "Emilie",
-      "ru": "Эмилия",
-      "elements": [
-        "dendro"
-      ],
-      "region": "fontaine",
-      "weapon": "polearm",
-      "release": "4.8",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Emilie.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Emilie.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/07/31/87ad30965e0c1b45364fdccc51b3429d_6108610286145583716.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Emilie.png"
-      ]
-    },
-    {
-      "id": "escoffier",
-      "en": "Escoffier",
-      "ru": "Эскофье",
-      "elements": [
-        "cryo"
-      ],
-      "region": "fontaine",
-      "weapon": "polearm",
-      "release": "5.6",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Escoffier.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Escoffier.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ddbc128157d69479f61747f0918f9e72_2470321636402108639.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Escoffier.png"
-      ],
-      "crop": [
-        0.51,
-        0.287,
-        1.9
-      ]
-    },
-    {
-      "id": "eula",
-      "en": "Eula",
-      "ru": "Эола",
-      "elements": [
-        "cryo"
-      ],
-      "region": "mondstadt",
-      "weapon": "claymore",
-      "release": "1.5",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Eula.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Eula.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Eula_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Eula.png"
-      ]
-    },
-    {
-      "id": "faruzan",
-      "en": "Faruzan",
-      "ru": "Фарузан",
-      "elements": [
-        "anemo"
-      ],
-      "region": "sumeru",
-      "weapon": "bow",
-      "release": "3.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Faruzan.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Faruzan.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/38c12ab46678a4008f83a0e46c900ef5_528211919348170763.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Faruzan.png"
-      ]
-    },
-    {
-      "id": "fischl",
-      "en": "Fischl",
-      "ru": "Фишль",
-      "elements": [
-        "electro"
-      ],
-      "region": "mondstadt",
-      "weapon": "bow",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Fischl.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Fischl.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Fischl_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Fischl.png"
-      ]
-    },
-    {
-      "id": "flins",
-      "en": "Flins",
-      "ru": "Флинс",
-      "elements": [
-        "electro"
-      ],
-      "region": "nod-krai",
-      "weapon": "polearm",
-      "release": "6.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Flins.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Flins.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Flins.png"
-      ]
-    },
-    {
-      "id": "freminet",
-      "en": "Freminet",
-      "ru": "Фремине",
-      "elements": [
-        "cryo"
-      ],
-      "region": "fontaine",
-      "weapon": "claymore",
-      "release": "4.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Freminet.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Freminet.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/09/03/35428890/8e44111a378f4e5379b8e7444e8c2daa_4713775899437074849.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Freminet.png"
-      ]
-    },
-    {
-      "id": "furina",
-      "en": "Furina",
-      "ru": "Фурина",
-      "elements": [
-        "hydro"
-      ],
-      "region": "fontaine",
-      "weapon": "sword",
-      "release": "4.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Furina.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/06/35428890/263e5ea0784d182b393f67a7e24146a5_2961704185113948066.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Furina.png"
-      ]
-    },
-    {
-      "id": "gaming",
-      "en": "Gaming",
-      "ru": "Ка Мин",
-      "elements": [
-        "pyro"
-      ],
-      "region": "liyue",
-      "weapon": "claymore",
-      "release": "4.4",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gaming.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gaming.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/01/29/35428890/b041ad23a9d6245efac952a9379c5114_8939761424130236195.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Gaming.png"
-      ]
-    },
-    {
-      "id": "ganyu",
-      "en": "Ganyu",
-      "ru": "Гань Юй",
-      "elements": [
-        "cryo"
-      ],
-      "region": "liyue",
-      "weapon": "bow",
-      "release": "1.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ganyu.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ganyu.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/03/12/35428890/797ded201635d241d358c307e9e7417f_464481961971717418.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ganyu.png"
-      ]
-    },
-    {
-      "id": "gorou",
-      "en": "Gorou",
-      "ru": "Горо",
-      "elements": [
-        "geo"
-      ],
-      "region": "inazuma",
-      "weapon": "bow",
-      "release": "2.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gorou.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gorou.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Gorou_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Gorou.png"
-      ]
-    },
-    {
-      "id": "hutao",
-      "en": "Hu Tao",
-      "ru": "Ху Тао",
-      "elements": [
-        "pyro"
-      ],
-      "region": "liyue",
-      "weapon": "polearm",
-      "release": "1.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Hutao.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Hutao.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Hu Tao_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Hutao.png"
-      ]
-    },
-    {
-      "id": "iansan",
-      "en": "Iansan",
-      "ru": "Иансан",
-      "elements": [
-        "electro"
-      ],
-      "region": "natlan",
-      "weapon": "polearm",
-      "release": "5.5",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Iansan.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Iansan.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/dd9a200a86b792fb1b73ef1ee7de0911_2097378734184941134.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Iansan.png"
-      ]
-    },
-    {
-      "id": "ifa",
-      "en": "Ifa",
-      "ru": "Ифа",
-      "elements": [
-        "anemo"
-      ],
-      "region": "natlan",
-      "weapon": "catalyst",
-      "release": "5.6",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ifa.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ifa.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ce693d1e36aef5936b2d2db006605fc4_9036718103340803450.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ifa.png"
-      ]
-    },
-    {
-      "id": "illuga",
-      "en": "Illuga",
-      "ru": "Иллуги",
-      "elements": [
-        "geo"
-      ],
-      "region": "nod-krai",
-      "weapon": "polearm",
-      "release": "6.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Illuga.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Illuga.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/d585407867aa47b4d925613cea9f00c2_5864597966579326880.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Illuga.png"
-      ]
-    },
-    {
-      "id": "ineffa",
-      "en": "Ineffa",
-      "ru": "Инеффа",
-      "elements": [
-        "electro"
-      ],
-      "region": "nod-krai",
-      "weapon": "polearm",
-      "release": "5.8",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ineffa.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ineffa.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ineffa.png"
-      ]
-    },
-    {
-      "id": "jahoda",
-      "en": "Jahoda",
-      "ru": "Ягода",
-      "elements": [
-        "anemo"
-      ],
-      "region": "nod-krai",
-      "weapon": "bow",
-      "release": "6.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Jahoda.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Jahoda.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/12/01/19708bac6eba4779a70908bf0bee70b1_1653339605275422455.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Jahoda.png"
-      ]
-    },
-    {
-      "id": "jean",
-      "en": "Jean",
-      "ru": "Джинн",
-      "elements": [
-        "anemo"
-      ],
-      "region": "mondstadt",
-      "weapon": "sword",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qin.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qin.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Jean_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Qin.png"
-      ]
-    },
-    {
-      "id": "kachina",
-      "en": "Kachina",
-      "ru": "Качина",
-      "elements": [
-        "geo"
-      ],
-      "region": "natlan",
-      "weapon": "polearm",
-      "release": "5.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kachina.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kachina.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/23/26925adb1092d29c8afdf46d92fad8bd_343637410022641529.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kachina.png"
-      ]
-    },
-    {
-      "id": "kaedeharakazuha",
-      "en": "Kaedehara Kazuha",
-      "ru": "Кадзуха",
-      "elements": [
-        "anemo"
-      ],
-      "region": "inazuma",
-      "weapon": "sword",
-      "release": "1.6",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kazuha.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kazuha.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Kaedehara Kazuha_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kazuha.png"
-      ]
-    },
-    {
-      "id": "kaeya",
-      "en": "Kaeya",
-      "ru": "Кэйа",
-      "elements": [
-        "cryo"
-      ],
-      "region": "mondstadt",
-      "weapon": "sword",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaeya.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaeya.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Kaeya_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kaeya.png"
-      ]
-    },
-    {
-      "id": "kamisatoayaka",
-      "en": "Kamisato Ayaka",
-      "ru": "Аяка",
-      "elements": [
-        "cryo"
-      ],
-      "region": "inazuma",
-      "weapon": "sword",
-      "release": "2.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayaka.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayaka.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Kamisato Ayaka_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ayaka.png"
-      ]
-    },
-    {
-      "id": "kamisatoayato",
-      "en": "Kamisato Ayato",
-      "ru": "Аято",
-      "elements": [
-        "hydro"
-      ],
-      "region": "inazuma",
-      "weapon": "sword",
-      "release": "2.6",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayato.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayato.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Kamisato Ayato_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ayato.png"
-      ]
-    },
-    {
-      "id": "kaveh",
-      "en": "Kaveh",
-      "ru": "Кавех",
-      "elements": [
-        "dendro"
-      ],
-      "region": "sumeru",
-      "weapon": "claymore",
-      "release": "3.6",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaveh.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaveh.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/02/35428890/2270aba02b92034d7d76b4426be8f53b_7062168821433378650.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kaveh.png"
-      ]
-    },
-    {
-      "id": "keqing",
-      "en": "Keqing",
-      "ru": "Кэ Цин",
-      "elements": [
-        "electro"
-      ],
-      "region": "liyue",
-      "weapon": "sword",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Keqing.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Keqing.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Keqing_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Keqing.png"
-      ]
-    },
-    {
-      "id": "kinich",
-      "en": "Kinich",
-      "ru": "Кинич",
-      "elements": [
-        "dendro"
-      ],
-      "region": "natlan",
-      "weapon": "claymore",
-      "release": "5.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kinich.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kinich.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/09/12/0099e74b4d0c919f6feab4bade3ab748_5795733017114624391.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kinich.png"
-      ]
-    },
-    {
-      "id": "kirara",
-      "en": "Kirara",
-      "ru": "Кирара",
-      "elements": [
-        "dendro"
-      ],
-      "region": "inazuma",
-      "weapon": "sword",
-      "release": "3.7",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Momoka.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Momoka.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/23/35428890/d1699810632f8c3bc8c1e8c8beb8250f_3141235252861584883.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Momoka.png"
-      ]
-    },
-    {
-      "id": "klee",
-      "en": "Klee",
-      "ru": "Кли",
-      "elements": [
-        "pyro"
-      ],
-      "region": "mondstadt",
-      "weapon": "catalyst",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Klee.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Klee.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Klee_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Klee.png"
-      ]
-    },
-    {
-      "id": "kujousara",
-      "en": "Kujou Sara",
-      "ru": "Сара",
-      "elements": [
-        "electro"
-      ],
-      "region": "inazuma",
-      "weapon": "bow",
-      "release": "2.1",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sara.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sara.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Kujou Sara_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sara.png"
-      ]
-    },
-    {
-      "id": "kukishinobu",
-      "en": "Kuki Shinobu",
-      "ru": "Синобу",
-      "elements": [
-        "electro"
-      ],
-      "region": "inazuma",
-      "weapon": "sword",
-      "release": "2.7",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shinobu.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shinobu.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Kuki Shinobu_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shinobu.png"
-      ]
-    },
-    {
-      "id": "lanyan",
-      "en": "Lan Yan",
-      "ru": "Лань Янь",
-      "elements": [
-        "anemo"
-      ],
-      "region": "liyue",
-      "weapon": "catalyst",
-      "release": "5.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lanyan.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lanyan.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/01/17/02a299cec38b4ef4f21952c37a624258_5744396397316809821.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lanyan.png"
-      ]
-    },
-    {
-      "id": "lauma",
-      "en": "Lauma",
-      "ru": "Лаума",
-      "elements": [
-        "dendro"
-      ],
-      "region": "nod-krai",
-      "weapon": "catalyst",
-      "release": "6.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lauma.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lauma.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lauma.png"
-      ]
-    },
-    {
-      "id": "layla",
-      "en": "Layla",
-      "ru": "Лайла",
-      "elements": [
-        "cryo"
-      ],
-      "region": "sumeru",
-      "weapon": "sword",
-      "release": "3.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Layla.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Layla.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/11/15/35428890/48a495acadaf37f12d0a7f653d85bd83_7085430198590697354.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Layla.png"
-      ]
-    },
-    {
-      "id": "linnea",
-      "en": "Linnea",
-      "ru": "Линнея",
-      "elements": [
-        "geo"
-      ],
-      "region": "nod-krai",
-      "weapon": "bow",
-      "release": "6.5",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linnea.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linnea.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Linnea.png"
-      ]
-    },
-    {
-      "id": "lisa",
-      "en": "Lisa",
-      "ru": "Лиза",
-      "elements": [
-        "electro"
-      ],
-      "region": "mondstadt",
-      "weapon": "catalyst",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lisa.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lisa.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Lisa_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lisa.png"
-      ]
-    },
-    {
-      "id": "lohen",
-      "en": "Lohen",
-      "ru": "Лоэн",
-      "elements": [
-        "cryo"
-      ],
-      "region": "mondstadt",
-      "weapon": "polearm",
-      "release": "6.6",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lohen.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lohen.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/05/7fced903c930ab16fd333755c1aef7e9_9169127423158726160.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lohen.png"
-      ]
-    },
-    {
-      "id": "lumine",
-      "en": "Lumine",
-      "ru": "Люмин",
-      "elements": [
-        "dendro",
-        "hydro",
-        "geo",
-        "electro",
-        "cryo",
-        "anemo",
-        "pyro"
-      ],
-      "region": "unassigned",
-      "weapon": "sword",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_PlayerGirl.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerGirl.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Traveler_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_PlayerGirl.png"
-      ],
-      "crop": [
-        0.477,
-        0.144,
-        1.48
-      ]
-    },
-    {
-      "id": "lynette",
-      "en": "Lynette",
-      "ru": "Линетт",
-      "elements": [
-        "anemo"
-      ],
-      "region": "fontaine",
-      "weapon": "sword",
-      "release": "4.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linette.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linette.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/14/35428890/436e6f2b9b9006bfe511a98093259daf_7192025380861185061.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Linette.png"
-      ]
-    },
-    {
-      "id": "lyney",
-      "en": "Lyney",
-      "ru": "Лини",
-      "elements": [
-        "pyro"
-      ],
-      "region": "fontaine",
-      "weapon": "bow",
-      "release": "4.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liney.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liney.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/11/35428890/e343d4442cc3b8e243f0d528bb715f75_1232011243947476013.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Liney.png"
-      ]
-    },
-    {
-      "id": "mavuika",
-      "en": "Mavuika",
-      "ru": "Мавуика",
-      "elements": [
-        "pyro"
-      ],
-      "region": "natlan",
-      "weapon": "claymore",
-      "release": "5.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mavuika.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mavuika.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/30/2f098b1f15854fd9dafc54998795a59e_864981592196815761.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mavuika.png"
-      ]
-    },
-    {
-      "id": "mika",
-      "en": "Mika",
-      "ru": "Мика",
-      "elements": [
-        "cryo"
-      ],
-      "region": "mondstadt",
-      "weapon": "polearm",
-      "release": "3.5",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mika.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mika.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/03/21/35428890/da13e3b1a2c6c0e5892b201cec735f9b_6392765476968311284.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mika.png"
-      ]
-    },
-    {
-      "id": "mitya",
-      "en": "Mitya",
-      "ru": "Митя",
-      "elements": [
-        "electro"
-      ],
-      "region": "snezhnaya",
-      "weapon": "catalyst",
-      "release": "7.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mitya.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mitya.png"
-      ],
-      "crop": [
-        0.489,
-        0.292,
-        1.44
-      ]
-    },
-    {
-      "id": "mona",
-      "en": "Mona",
-      "ru": "Мона",
-      "elements": [
-        "hydro"
-      ],
-      "region": "mondstadt",
-      "weapon": "catalyst",
-      "release": "1.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mona.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mona.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Mona_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mona.png"
-      ],
-      "crop": [
-        0.502,
-        0.266,
-        1.9
-      ]
-    },
-    {
-      "id": "mualani",
-      "en": "Mualani",
-      "ru": "Муалани",
-      "elements": [
-        "hydro"
-      ],
-      "region": "natlan",
-      "weapon": "catalyst",
-      "release": "5.0",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mualani.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mualani.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/26/f4c75caad42923eb91ee760aa2eb473a_7439123622315070718.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mualani.png"
-      ]
-    },
-    {
-      "id": "nahida",
-      "en": "Nahida",
-      "ru": "Нахида",
-      "elements": [
-        "dendro"
-      ],
-      "region": "sumeru",
-      "weapon": "catalyst",
-      "release": "3.2",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nahida.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nahida.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/10/29/35428890/f29490bddc56b4a6773b6c5003bbb853_9091170755650648414.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nahida.png"
-      ]
-    },
-    {
-      "id": "navia",
-      "en": "Navia",
-      "ru": "Навия",
-      "elements": [
-        "geo"
-      ],
-      "region": "fontaine",
-      "weapon": "claymore",
-      "release": "4.3",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Navia.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Navia.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/18/35428890/3fc7580c01a9e622692402889706c4db_8301615651200775487.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Navia.png"
-      ],
-      "crop": [
-        0.497,
-        0.272,
-        1.9
-      ]
-    },
-    {
-      "id": "nefer",
-      "en": "Nefer",
-      "ru": "Нефер",
-      "elements": [
-        "dendro"
-      ],
-      "region": "nod-krai",
-      "weapon": "catalyst",
-      "release": "6.1",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nefer.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nefer.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nefer.png"
-      ]
-    },
-    {
-      "id": "neuvillette",
-      "en": "Neuvillette",
-      "ru": "Нёвиллет",
-      "elements": [
-        "hydro"
-      ],
-      "region": "fontaine",
-      "weapon": "catalyst",
-      "release": "4.1",
-      "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Neuvillette.png"
-      ],
-      "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Neuvillette.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/09/26/35428890/0513aa7f482dbb4778545d02f94956fe_7540616405773975535.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Neuvillette.png"
-      ]
-    },
-    {
-      "id": "nicole",
+      "id": "1031",
       "en": "Nicole",
       "ru": "Николь",
-      "elements": [
-        "pyro"
+      "aliases": [
+        "nicole",
+        "Nicole Demara"
       ],
-      "region": "unassigned",
-      "weapon": "catalyst",
-      "release": "6.6",
+      "element": "attribute-205-0",
+      "specialty": "specialty-4",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nicole.png"
+        "assets/art/1031.webp",
+        "assets/portraits/1031.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nicole.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/18/5e875ee63bca70ebeda64e6fa409d31b_5921156294699298125.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nicole.png"
-      ]
+        "assets/portraits/1031.webp"
+      ],
+      "faction": "faction-1"
     },
     {
-      "id": "nilou",
-      "en": "Nilou",
-      "ru": "Нилу",
-      "elements": [
-        "hydro"
+      "id": "1041",
+      "en": "Soldier 11",
+      "ru": "Солдат 11",
+      "aliases": [
+        "soldier 11",
+        "Soldier 11"
       ],
-      "region": "sumeru",
-      "weapon": "sword",
-      "release": "3.1",
+      "element": "attribute-201-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nilou.png"
+        "assets/art/1041.webp",
+        "assets/portraits/1041.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nilou.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/10/10/35428890/586d726f9ebda3506c78beaaa41f13b6_5916447718992361520.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nilou.png"
-      ]
+        "assets/portraits/1041.webp"
+      ],
+      "faction": "faction-5"
     },
     {
-      "id": "ningguang",
-      "en": "Ningguang",
-      "ru": "Нин Гуан",
-      "elements": [
-        "geo"
+      "id": "1051",
+      "en": "Yidhari",
+      "ru": "Йидхари",
+      "aliases": [
+        "yidhari",
+        "Yidhari Murphy"
       ],
-      "region": "liyue",
-      "weapon": "catalyst",
-      "release": "1.0",
+      "element": "attribute-202-0",
+      "specialty": "specialty-6",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ningguang.png"
+        "assets/art/1051.webp",
+        "assets/portraits/1051.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ningguang.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Ningguang_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ningguang.png"
-      ]
+        "assets/portraits/1051.webp"
+      ],
+      "faction": "faction-11"
     },
     {
-      "id": "noelle",
-      "en": "Noelle",
-      "ru": "Ноэлль",
-      "elements": [
-        "geo"
+      "id": "1061",
+      "en": "Corin",
+      "ru": "Корин",
+      "aliases": [
+        "corin",
+        "Corin Wickes"
       ],
-      "region": "mondstadt",
-      "weapon": "claymore",
-      "release": "1.0",
+      "element": "attribute-200-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Noel.png"
+        "assets/art/1061.webp",
+        "assets/portraits/1061.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Noel.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Noelle_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Noel.png"
-      ]
+        "assets/portraits/1061.webp"
+      ],
+      "faction": "faction-2"
     },
     {
-      "id": "odette",
-      "en": "Odette",
-      "ru": "Одетта",
-      "elements": [
-        "cryo"
+      "id": "1071",
+      "en": "Caesar",
+      "ru": "Цезарь",
+      "aliases": [
+        "caesar",
+        "Caesar King"
       ],
-      "region": "snezhnaya",
-      "weapon": "sword",
-      "release": "7.0",
+      "element": "attribute-200-0",
+      "specialty": "specialty-5",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Odette.png"
+        "assets/art/1071.webp",
+        "assets/portraits/1071.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Odette.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/07/963982ad49601f7de6a5ab1a364989f7_3689152522029267720.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Odette.png"
-      ]
+        "assets/portraits/1071.webp"
+      ],
+      "faction": "faction-4"
     },
     {
-      "id": "ororon",
-      "en": "Ororon",
-      "ru": "Оророн",
-      "elements": [
-        "electro"
+      "id": "1081",
+      "en": "Billy",
+      "ru": "Билли",
+      "aliases": [
+        "billy",
+        "Billy Kid"
       ],
-      "region": "natlan",
-      "weapon": "bow",
-      "release": "5.2",
+      "element": "attribute-200-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Olorun.png"
+        "assets/art/1081.webp",
+        "assets/portraits/1081.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Olorun.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/11/18/e4830690f8b6a1ebb02cfbc8ce955671_8091252479018770784.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Olorun.png"
-      ]
+        "assets/portraits/1081.webp"
+      ],
+      "faction": "faction-1"
     },
     {
-      "id": "prune",
-      "en": "Prune",
-      "ru": "Прюн",
-      "elements": [
-        "anemo"
+      "id": "1091",
+      "en": "Miyabi",
+      "ru": "Мияби",
+      "aliases": [
+        "miyabi",
+        "Hoshimi Miyabi"
       ],
-      "region": "mondstadt",
-      "weapon": "catalyst",
-      "release": "6.6",
+      "element": "attribute-202-0",
+      "specialty": "specialty-3",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Prune.png"
+        "assets/art/1091.webp",
+        "assets/portraits/1091.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Prune.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/19/51e83d3537b37acc3f422910fe5bef82_3083259311239382441.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Prune.png"
-      ]
+        "assets/portraits/1091.webp"
+      ],
+      "faction": "faction-6"
     },
     {
-      "id": "qiqi",
-      "en": "Qiqi",
-      "ru": "Ци Ци",
-      "elements": [
-        "cryo"
+      "id": "1101",
+      "en": "Koleda",
+      "ru": "Коляда",
+      "aliases": [
+        "koleda",
+        "Koleda Belobog"
       ],
-      "region": "liyue",
-      "weapon": "sword",
-      "release": "1.0",
+      "element": "attribute-201-0",
+      "specialty": "specialty-2",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qiqi.png"
+        "assets/art/1101.webp",
+        "assets/portraits/1101.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qiqi.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Qiqi_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Qiqi.png"
-      ]
+        "assets/portraits/1101.webp"
+      ],
+      "faction": "faction-3"
     },
     {
-      "id": "raidenshogun",
-      "en": "Raiden Shogun",
-      "ru": "Райдэн",
-      "elements": [
-        "electro"
+      "id": "1111",
+      "en": "Anton",
+      "ru": "Антон",
+      "aliases": [
+        "anton",
+        "Anton Ivanov"
       ],
-      "region": "inazuma",
-      "weapon": "polearm",
-      "release": "2.1",
+      "element": "attribute-203-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shougun.png"
+        "assets/art/1111.webp",
+        "assets/portraits/1111.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shougun.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Raiden Shogun_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shougun.png"
-      ]
+        "assets/portraits/1111.webp"
+      ],
+      "faction": "faction-3"
     },
     {
-      "id": "razor",
-      "en": "Razor",
-      "ru": "Рэйзор",
-      "elements": [
-        "electro"
+      "id": "1121",
+      "en": "Ben",
+      "ru": "Бен",
+      "aliases": [
+        "ben",
+        "Ben Bigger"
       ],
-      "region": "mondstadt",
-      "weapon": "claymore",
-      "release": "1.0",
+      "element": "attribute-201-0",
+      "specialty": "specialty-5",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Razor.png"
+        "assets/art/1121.webp",
+        "assets/portraits/1121.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Razor.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Razor_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Razor.png"
-      ]
+        "assets/portraits/1121.webp"
+      ],
+      "faction": "faction-3"
     },
     {
-      "id": "rosaria",
-      "en": "Rosaria",
-      "ru": "Розария",
-      "elements": [
-        "cryo"
+      "id": "1131",
+      "en": "Soukaku",
+      "ru": "Сокаку",
+      "aliases": [
+        "soukaku",
+        "Soukaku"
       ],
-      "region": "mondstadt",
-      "weapon": "polearm",
-      "release": "1.4",
+      "element": "attribute-202-0",
+      "specialty": "specialty-4",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Rosaria.png"
+        "assets/art/1131.webp",
+        "assets/portraits/1131.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Rosaria.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Rosaria_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Rosaria.png"
-      ]
+        "assets/portraits/1131.webp"
+      ],
+      "faction": "faction-6"
     },
     {
-      "id": "sandrone",
-      "en": "Sandrone",
-      "ru": "Сандроне",
-      "elements": [
-        "cryo"
+      "id": "1141",
+      "en": "Lycaon",
+      "ru": "Ликаон",
+      "aliases": [
+        "lycaon",
+        "Von Lycaon"
       ],
-      "region": "snezhnaya",
-      "weapon": "claymore",
-      "release": "6.7",
+      "element": "attribute-202-0",
+      "specialty": "specialty-2",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_MarionetteNew.png"
+        "assets/art/1141.webp",
+        "assets/portraits/1141.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_MarionetteNew.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/29/4ee285b198b7bb8dba2a0a63aa9ffc9f_7866102664638374858.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_MarionetteNew.png"
-      ]
+        "assets/portraits/1141.webp"
+      ],
+      "faction": "faction-2"
     },
     {
-      "id": "sangonomiyakokomi",
-      "en": "Sangonomiya Kokomi",
-      "ru": "Кокоми",
-      "elements": [
-        "hydro"
+      "id": "1151",
+      "en": "Lucy",
+      "ru": "Люси",
+      "aliases": [
+        "lucy",
+        "Luciana de Montefio"
       ],
-      "region": "inazuma",
-      "weapon": "catalyst",
-      "release": "2.1",
+      "element": "attribute-201-0",
+      "specialty": "specialty-4",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kokomi.png"
+        "assets/art/1151.webp",
+        "assets/portraits/1151.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kokomi.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Sangonomiya Kokomi_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kokomi.png"
-      ]
+        "assets/portraits/1151.webp"
+      ],
+      "faction": "faction-4"
     },
     {
-      "id": "sayu",
-      "en": "Sayu",
-      "ru": "Саю",
-      "elements": [
-        "anemo"
+      "id": "1161",
+      "en": "Lighter",
+      "ru": "Лайтер",
+      "aliases": [
+        "lighter",
+        "Lighter"
       ],
-      "region": "inazuma",
-      "weapon": "claymore",
-      "release": "2.0",
+      "element": "attribute-201-0",
+      "specialty": "specialty-2",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sayu.png"
+        "assets/art/1161.webp",
+        "assets/portraits/1161.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sayu.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Sayu_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sayu.png"
-      ]
+        "assets/portraits/1161.webp"
+      ],
+      "faction": "faction-4"
     },
     {
-      "id": "sethos",
-      "en": "Sethos",
-      "ru": "Сетос",
-      "elements": [
-        "electro"
+      "id": "1171",
+      "en": "Burnice",
+      "ru": "Бёрнис",
+      "aliases": [
+        "burnice",
+        "Burnice White"
       ],
-      "region": "sumeru",
-      "weapon": "bow",
-      "release": "4.7",
+      "element": "attribute-201-0",
+      "specialty": "specialty-3",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sethos.png"
+        "assets/art/1171.webp",
+        "assets/portraits/1171.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sethos.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/04/35428890/cdb7abfcb86138e5b618946a5466d442_6414132746291261116.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sethos.png"
-      ]
+        "assets/portraits/1171.webp"
+      ],
+      "faction": "faction-4"
     },
     {
-      "id": "shenhe",
-      "en": "Shenhe",
-      "ru": "Шэнь Хэ",
-      "elements": [
-        "cryo"
+      "id": "1181",
+      "en": "Grace",
+      "ru": "Грейс",
+      "aliases": [
+        "grace",
+        "Grace Howard"
       ],
-      "region": "liyue",
-      "weapon": "polearm",
-      "release": "2.4",
+      "element": "attribute-203-0",
+      "specialty": "specialty-3",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shenhe.png"
+        "assets/art/1181.webp",
+        "assets/portraits/1181.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shenhe.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Shenhe_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shenhe.png"
-      ]
+        "assets/portraits/1181.webp"
+      ],
+      "faction": "faction-3"
     },
     {
-      "id": "shikanoinheizou",
-      "en": "Shikanoin Heizou",
-      "ru": "Хэйдзо",
-      "elements": [
-        "anemo"
+      "id": "1191",
+      "en": "Ellen",
+      "ru": "Эллен",
+      "aliases": [
+        "ellen",
+        "Ellen Joe"
       ],
-      "region": "inazuma",
-      "weapon": "catalyst",
-      "release": "2.8",
+      "element": "attribute-202-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Heizo.png"
+        "assets/art/1191.webp",
+        "assets/portraits/1191.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Heizo.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Shikanoin Heizou_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Heizo.png"
-      ]
+        "assets/portraits/1191.webp"
+      ],
+      "faction": "faction-2"
     },
     {
-      "id": "sigewinne",
-      "en": "Sigewinne",
-      "ru": "Сиджвин",
-      "elements": [
-        "hydro"
+      "id": "1201",
+      "en": "Harumasa",
+      "ru": "Харумаса",
+      "aliases": [
+        "harumasa",
+        "Asaba Harumasa"
       ],
-      "region": "fontaine",
-      "weapon": "bow",
-      "release": "4.7",
+      "element": "attribute-203-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sigewinne.png"
+        "assets/art/1201.webp",
+        "assets/portraits/1201.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sigewinne.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/26/35428890/2d607aa4d729030ea04f79919257e311_1172370997840232141.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sigewinne.png"
-      ]
+        "assets/portraits/1201.webp"
+      ],
+      "faction": "faction-6"
     },
     {
-      "id": "skirk",
-      "en": "Skirk",
-      "ru": "Скирк",
-      "elements": [
-        "cryo"
+      "id": "1211",
+      "en": "Rina",
+      "ru": "Рина",
+      "aliases": [
+        "rina",
+        "Alexandrina Sebastiane"
       ],
-      "region": "unassigned",
-      "weapon": "sword",
-      "release": "5.7",
+      "element": "attribute-203-0",
+      "specialty": "specialty-4",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_SkirkNew.png"
+        "assets/art/1211.webp",
+        "assets/portraits/1211.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_SkirkNew.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/48dba0c10560a3ef573f17d97408b5a0_2527001828446746987.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_SkirkNew.png"
-      ]
+        "assets/portraits/1211.webp"
+      ],
+      "faction": "faction-2"
     },
     {
-      "id": "sucrose",
-      "en": "Sucrose",
-      "ru": "Сахароза",
-      "elements": [
-        "anemo"
+      "id": "1221",
+      "en": "Yanagi",
+      "ru": "Янаги",
+      "aliases": [
+        "yanagi",
+        "Tsukishiro Yanagi"
       ],
-      "region": "mondstadt",
-      "weapon": "catalyst",
-      "release": "1.0",
+      "element": "attribute-203-0",
+      "specialty": "specialty-3",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sucrose.png"
+        "assets/art/1221.webp",
+        "assets/portraits/1221.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sucrose.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Sucrose_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sucrose.png"
-      ]
+        "assets/portraits/1221.webp"
+      ],
+      "faction": "faction-6"
     },
     {
-      "id": "tartaglia",
-      "en": "Tartaglia",
-      "ru": "Тарталья",
-      "elements": [
-        "hydro"
+      "id": "1241",
+      "en": "Zhu Yuan",
+      "ru": "Чжу Юань",
+      "aliases": [
+        "zhu yuan",
+        "Zhu Yuan"
       ],
-      "region": "snezhnaya",
-      "weapon": "bow",
-      "release": "1.1",
+      "element": "attribute-205-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tartaglia.png"
+        "assets/art/1241.webp",
+        "assets/portraits/1241.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tartaglia.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Tartaglia_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tartaglia.png"
-      ]
+        "assets/portraits/1241.webp"
+      ],
+      "faction": "faction-7"
     },
     {
-      "id": "thoma",
-      "en": "Thoma",
-      "ru": "Тома",
-      "elements": [
-        "pyro"
+      "id": "1251",
+      "en": "Qingyi",
+      "ru": "Цинъи",
+      "aliases": [
+        "qingyi",
+        "Qingyi"
       ],
-      "region": "inazuma",
-      "weapon": "polearm",
-      "release": "2.2",
+      "element": "attribute-203-0",
+      "specialty": "specialty-2",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tohma.png"
+        "assets/art/1251.webp",
+        "assets/portraits/1251.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tohma.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Thoma_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tohma.png"
-      ]
+        "assets/portraits/1251.webp"
+      ],
+      "faction": "faction-7"
     },
     {
-      "id": "tighnari",
-      "en": "Tighnari",
-      "ru": "Тигнари",
-      "elements": [
-        "dendro"
+      "id": "1261",
+      "en": "Jane",
+      "ru": "Джейн",
+      "aliases": [
+        "jane",
+        "Jane Doe"
       ],
-      "region": "sumeru",
-      "weapon": "bow",
-      "release": "3.0",
+      "element": "attribute-200-0",
+      "specialty": "specialty-3",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tighnari.png"
+        "assets/art/1261.webp",
+        "assets/portraits/1261.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tighnari.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/08/22/35428890/497dd6fac3d3c652a367c67428550747_306268558608889633.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tighnari.png"
-      ]
+        "assets/portraits/1261.webp"
+      ],
+      "faction": "faction-7"
     },
     {
-      "id": "valeriy",
-      "en": "Valeriy",
-      "ru": "Валерий",
-      "elements": [
-        "electro"
+      "id": "1271",
+      "en": "Seth",
+      "ru": "Сет",
+      "aliases": [
+        "seth",
+        "Seth Lowell"
       ],
-      "region": "snezhnaya",
-      "weapon": "sword",
-      "release": "7.2",
+      "element": "attribute-203-0",
+      "specialty": "specialty-5",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Valeriy.png"
+        "assets/art/1271.webp",
+        "assets/portraits/1271.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Valeriy.png"
+        "assets/portraits/1271.webp"
       ],
-      "crop": [
-        0.433,
-        0.308,
-        1.4
-      ]
+      "faction": "faction-7"
     },
     {
-      "id": "varesa",
-      "en": "Varesa",
-      "ru": "Вареса",
-      "elements": [
-        "electro"
+      "id": "1281",
+      "en": "Piper",
+      "ru": "Пайпер",
+      "aliases": [
+        "piper",
+        "Piper Wheel"
       ],
-      "region": "natlan",
-      "weapon": "catalyst",
-      "release": "5.5",
+      "element": "attribute-200-0",
+      "specialty": "specialty-3",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varesa.png"
+        "assets/art/1281.webp",
+        "assets/portraits/1281.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varesa.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/a54efe1bb7e82a589b9af44683a696ca_8635138146175164187.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Varesa.png"
+        "assets/portraits/1281.webp"
       ],
-      "crop": [
-        0.5,
-        0.29,
-        1.9
-      ]
+      "faction": "faction-4"
     },
     {
-      "id": "varka",
-      "en": "Varka",
-      "ru": "Варка",
-      "elements": [
-        "anemo"
+      "id": "1291",
+      "en": "Hugo",
+      "ru": "Хуго",
+      "aliases": [
+        "hugo",
+        "Hugo Vlad"
       ],
-      "region": "mondstadt",
-      "weapon": "claymore",
-      "release": "6.4",
+      "element": "attribute-202-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varka.png"
+        "assets/art/1291.webp",
+        "assets/portraits/1291.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varka.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/02/21/553feb81c3bbc5e3bc69a765e157c33f_8250978205515428490.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Varka.png"
-      ]
+        "assets/portraits/1291.webp"
+      ],
+      "faction": "faction-9"
     },
     {
-      "id": "venti",
-      "en": "Venti",
-      "ru": "Венти",
-      "elements": [
-        "anemo"
+      "id": "1301",
+      "en": "Orphie & Magus",
+      "ru": "Орфея и Магус",
+      "aliases": [
+        "orphie magus",
+        "Orphie Magnusson & Magus"
       ],
-      "region": "mondstadt",
-      "weapon": "bow",
-      "release": "1.0",
+      "element": "attribute-201-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Venti.png"
+        "assets/art/1301.webp",
+        "assets/portraits/1301.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Venti.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Venti_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Venti.png"
-      ]
+        "assets/portraits/1301.webp"
+      ],
+      "faction": "faction-5"
     },
     {
-      "id": "vesna",
-      "en": "Vesna",
-      "ru": "Весна",
-      "elements": [
-        "anemo"
+      "id": "1311",
+      "en": "Astra Yao",
+      "ru": "Астра Яо",
+      "aliases": [
+        "astra yao",
+        "Astra Yao"
       ],
-      "region": "snezhnaya",
-      "weapon": "sword",
-      "release": "7.1",
+      "element": "attribute-205-0",
+      "specialty": "specialty-4",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vesna.png"
+        "assets/art/1311.webp",
+        "assets/portraits/1311.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vesna.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/20/5aa0d3ab5845c5926d388e3dd9077ab4_881544340488400495.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Vesna.png"
-      ]
+        "assets/portraits/1311.webp"
+      ],
+      "faction": "faction-8"
     },
     {
-      "id": "vodyanitsa",
-      "en": "Vodyanitsa",
-      "ru": "Водяница",
-      "elements": [
-        "hydro"
+      "id": "1321",
+      "en": "Evelyn",
+      "ru": "Эвелин",
+      "aliases": [
+        "evelyn",
+        "Evelyn Chevalier"
       ],
-      "region": "snezhnaya",
-      "weapon": "catalyst",
-      "release": "7.1",
+      "element": "attribute-201-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vodyanitsa.png"
+        "assets/art/1321.webp",
+        "assets/portraits/1321.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vodyanitsa.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/21/e106be431d7c8ebbb9607b032fc66e3d_995961298610120887.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Vodyanitsa.png"
-      ]
+        "assets/portraits/1321.webp"
+      ],
+      "faction": "faction-8"
     },
     {
-      "id": "wanderer",
-      "en": "Wanderer",
-      "ru": "Странник",
-      "elements": [
-        "anemo"
+      "id": "1331",
+      "en": "Vivian",
+      "ru": "Вивиан",
+      "aliases": [
+        "vivian",
+        "Vivian Banshee"
       ],
-      "region": "sumeru",
-      "weapon": "catalyst",
-      "release": "3.3",
+      "element": "attribute-205-0",
+      "specialty": "specialty-3",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wanderer.png"
+        "assets/art/1331.webp",
+        "assets/portraits/1331.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wanderer.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/24d97a22be742fb732ea96f625d1faac_2495743636540582085.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Wanderer.png"
+        "assets/portraits/1331.webp"
       ],
-      "crop": [
-        0.503,
-        0.337,
-        1.9
-      ]
+      "faction": "faction-9"
     },
     {
-      "id": "wriothesley",
-      "en": "Wriothesley",
-      "ru": "Ризли",
-      "elements": [
-        "cryo"
+      "id": "1341",
+      "en": "Zhao",
+      "ru": "Чжао",
+      "aliases": [
+        "zhao",
+        "Zhao"
       ],
-      "region": "fontaine",
-      "weapon": "catalyst",
-      "release": "4.1",
+      "element": "attribute-202-0",
+      "specialty": "specialty-5",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wriothesley.png"
+        "assets/art/1341.webp",
+        "assets/portraits/1341.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wriothesley.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/15/35428890/31a0eb2dec5d69ca8dd7616572136b8b_8886987124386670150.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Wriothesley.png"
-      ]
+        "assets/portraits/1341.webp"
+      ],
+      "faction": "faction-12"
     },
     {
-      "id": "xiangling",
-      "en": "Xiangling",
-      "ru": "Сян Лин",
-      "elements": [
-        "pyro"
+      "id": "1351",
+      "en": "Pulchra",
+      "ru": "Пульхра",
+      "aliases": [
+        "pulchra",
+        "Pulchra Fellini"
       ],
-      "region": "liyue",
-      "weapon": "polearm",
-      "release": "1.0",
+      "element": "attribute-200-0",
+      "specialty": "specialty-2",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiangling.png"
+        "assets/art/1351.webp",
+        "assets/portraits/1351.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiangling.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Xiangling_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xiangling.png"
-      ]
+        "assets/portraits/1351.webp"
+      ],
+      "faction": "faction-4"
     },
     {
-      "id": "xianyun",
-      "en": "Xianyun",
-      "ru": "Сянь Юнь",
-      "elements": [
-        "anemo"
+      "id": "1361",
+      "en": "Trigger",
+      "ru": "Гашетка",
+      "aliases": [
+        "trigger",
+        "Trigger"
       ],
-      "region": "liyue",
-      "weapon": "catalyst",
-      "release": "4.4",
+      "element": "attribute-203-0",
+      "specialty": "specialty-2",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liuyun.png"
+        "assets/art/1361.webp",
+        "assets/portraits/1361.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liuyun.png",
-        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/01/29/35428890/2c2be27f8876e9435ab8c8b933b8408c_7973851751945394462.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Liuyun.png"
-      ]
+        "assets/portraits/1361.webp"
+      ],
+      "faction": "faction-5"
     },
     {
-      "id": "xiao",
-      "en": "Xiao",
-      "ru": "Сяо",
-      "elements": [
-        "anemo"
+      "id": "1371",
+      "en": "Yixuan",
+      "ru": "Исюань",
+      "aliases": [
+        "yixuan",
+        "Yixuan"
       ],
-      "region": "liyue",
-      "weapon": "polearm",
-      "release": "1.3",
+      "element": "attribute-205-0",
+      "specialty": "specialty-6",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiao.png"
+        "assets/art/1371.webp",
+        "assets/portraits/1371.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiao.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Xiao_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xiao.png"
-      ]
+        "assets/portraits/1371.webp"
+      ],
+      "faction": "faction-10"
     },
     {
-      "id": "xilonen",
-      "en": "Xilonen",
-      "ru": "Шилонен",
-      "elements": [
-        "geo"
+      "id": "1381",
+      "en": "Soldier 0 - Anby",
+      "ru": "Солдат 0 Энби",
+      "aliases": [
+        "soldier 0 anby",
+        "Soldier 0 - Anby"
       ],
-      "region": "natlan",
-      "weapon": "sword",
-      "release": "5.1",
+      "element": "attribute-203-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xilonen.png"
+        "assets/art/1381.webp",
+        "assets/portraits/1381.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xilonen.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/09/25/b07074c2b9040516fd240b6b8d65c011_2487211347344319683.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xilonen.png"
-      ]
+        "assets/portraits/1381.webp"
+      ],
+      "faction": "faction-5"
     },
     {
-      "id": "xingqiu",
-      "en": "Xingqiu",
-      "ru": "Син Цю",
-      "elements": [
-        "hydro"
+      "id": "1391",
+      "en": "Ju Fufu",
+      "ru": "Цзюй Фуфу",
+      "aliases": [
+        "ju fufu",
+        "Ju Fufu"
       ],
-      "region": "liyue",
-      "weapon": "sword",
-      "release": "1.0",
+      "element": "attribute-201-0",
+      "specialty": "specialty-2",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xingqiu.png"
+        "assets/art/1391.webp",
+        "assets/portraits/1391.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xingqiu.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Xingqiu_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xingqiu.png"
+        "assets/portraits/1391.webp"
       ],
-      "crop": [
-        0.509,
-        0.237,
-        1.65
-      ]
+      "faction": "faction-10"
     },
     {
-      "id": "xinyan",
-      "en": "Xinyan",
-      "ru": "Синь Янь",
-      "elements": [
-        "pyro"
+      "id": "1401",
+      "en": "Alice",
+      "ru": "Элис",
+      "aliases": [
+        "alice",
+        "Alice Thymefield"
       ],
-      "region": "liyue",
-      "weapon": "claymore",
-      "release": "1.1",
+      "element": "attribute-200-0",
+      "specialty": "specialty-3",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xinyan.png"
+        "assets/art/1401.webp",
+        "assets/portraits/1401.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xinyan.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Xinyan_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xinyan.png"
-      ]
+        "assets/portraits/1401.webp"
+      ],
+      "faction": "faction-11"
     },
     {
-      "id": "yaemiko",
-      "en": "Yae Miko",
-      "ru": "Яэ Мико",
-      "elements": [
-        "electro"
+      "id": "1411",
+      "en": "Yuzuha",
+      "ru": "Юдзуха",
+      "aliases": [
+        "yuzuha",
+        "Ukinami Yuzuha"
       ],
-      "region": "inazuma",
-      "weapon": "catalyst",
-      "release": "2.5",
+      "element": "attribute-200-0",
+      "specialty": "specialty-4",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yae.png"
+        "assets/art/1411.webp",
+        "assets/portraits/1411.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yae.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Yae Miko_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yae.png"
-      ]
+        "assets/portraits/1411.webp"
+      ],
+      "faction": "faction-11"
     },
     {
-      "id": "yanfei",
-      "en": "Yanfei",
-      "ru": "Янь Фэй",
-      "elements": [
-        "pyro"
+      "id": "1421",
+      "en": "Pan Yinhu",
+      "ru": "Пань Иньху",
+      "aliases": [
+        "pan yinhu",
+        "Pan Yinhu"
       ],
-      "region": "liyue",
-      "weapon": "catalyst",
-      "release": "1.5",
+      "element": "attribute-200-0",
+      "specialty": "specialty-5",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Feiyan.png"
+        "assets/art/1421.webp",
+        "assets/portraits/1421.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Feiyan.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Yanfei_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Feiyan.png"
-      ]
+        "assets/portraits/1421.webp"
+      ],
+      "faction": "faction-10"
     },
     {
-      "id": "yaoyao",
-      "en": "Yaoyao",
-      "ru": "Яо Яо",
-      "elements": [
-        "dendro"
+      "id": "1431",
+      "en": "Ye Shunguang",
+      "ru": "Е Шуньгуан",
+      "aliases": [
+        "ye shunguang",
+        "Ye Shunguang"
       ],
-      "region": "liyue",
-      "weapon": "polearm",
-      "release": "3.4",
+      "element": "attribute-200-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yaoyao.png"
+        "assets/art/1431.webp",
+        "assets/portraits/1431.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yaoyao.png",
-        "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/15/35428890/5bc9df1fb67391e4c8080da3d855de53_8974356791001371659.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yaoyao.png"
-      ]
+        "assets/portraits/1431.webp"
+      ],
+      "faction": "faction-10"
     },
     {
-      "id": "yelan",
-      "en": "Yelan",
-      "ru": "Е Лань",
-      "elements": [
-        "hydro"
+      "id": "1441",
+      "en": "Manato",
+      "ru": "Манато",
+      "aliases": [
+        "manato",
+        "Komano Manato"
       ],
-      "region": "liyue",
-      "weapon": "bow",
-      "release": "2.7",
+      "element": "attribute-201-0",
+      "specialty": "specialty-6",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yelan.png"
+        "assets/art/1441.webp",
+        "assets/portraits/1441.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yelan.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Yelan_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yelan.png"
-      ]
+        "assets/portraits/1441.webp"
+      ],
+      "faction": "faction-11"
     },
     {
-      "id": "yoimiya",
-      "en": "Yoimiya",
-      "ru": "Ёимия",
-      "elements": [
-        "pyro"
+      "id": "1451",
+      "en": "Lucia",
+      "ru": "Люсия",
+      "aliases": [
+        "lucia",
+        "Lucia Elowen"
       ],
-      "region": "inazuma",
-      "weapon": "bow",
-      "release": "2.0",
+      "element": "attribute-205-0",
+      "specialty": "specialty-4",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yoimiya.png"
+        "assets/art/1451.webp",
+        "assets/portraits/1451.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yoimiya.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Yoimiya_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yoimiya.png"
-      ]
+        "assets/portraits/1451.webp"
+      ],
+      "faction": "faction-11"
     },
     {
-      "id": "yumemizukimizuki",
-      "en": "Yumemizuki Mizuki",
-      "ru": "Мидзуки",
-      "elements": [
-        "anemo"
+      "id": "1461",
+      "en": "Seed",
+      "ru": "Сид",
+      "aliases": [
+        "seed",
+        "Seed"
       ],
-      "region": "inazuma",
-      "weapon": "catalyst",
-      "release": "5.4",
+      "element": "attribute-203-0",
+      "specialty": "specialty-1",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mizuki.png"
+        "assets/art/1461.webp",
+        "assets/portraits/1461.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mizuki.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/02/08/11662c12fb353d88bd2b20a2726c9f1c_8013472600677983943.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mizuki.png"
-      ]
+        "assets/portraits/1461.webp"
+      ],
+      "faction": "faction-5"
     },
     {
-      "id": "yunjin",
-      "en": "Yun Jin",
-      "ru": "Юнь Цзинь",
-      "elements": [
-        "geo"
+      "id": "1471",
+      "en": "Banyue",
+      "ru": "Баньюэ",
+      "aliases": [
+        "banyue",
+        "Banyue"
       ],
-      "region": "liyue",
-      "weapon": "polearm",
-      "release": "2.4",
+      "element": "attribute-201-0",
+      "specialty": "specialty-6",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yunjin.png"
+        "assets/art/1471.webp",
+        "assets/portraits/1471.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yunjin.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Yun Jin_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yunjin.png"
-      ]
+        "assets/portraits/1471.webp"
+      ],
+      "faction": "faction-12"
     },
     {
-      "id": "zhongli",
-      "en": "Zhongli",
-      "ru": "Чжун Ли",
-      "elements": [
-        "geo"
+      "id": "1481",
+      "en": "Dialyn",
+      "ru": "Диалинь",
+      "aliases": [
+        "dialyn",
+        "Dialyn"
       ],
-      "region": "liyue",
-      "weapon": "polearm",
-      "release": "1.1",
+      "element": "attribute-200-0",
+      "specialty": "specialty-2",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zhongli.png"
+        "assets/art/1481.webp",
+        "assets/portraits/1481.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zhongli.png",
-        "https://bbs.hoyolab.com/hoyowiki/picture/character/Zhongli_icon.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Zhongli.png"
-      ]
+        "assets/portraits/1481.webp"
+      ],
+      "faction": "faction-12"
     },
     {
-      "id": "zibai",
-      "en": "Zibai",
-      "ru": "Цзы Бай",
-      "elements": [
-        "geo"
+      "id": "1491",
+      "en": "Sunna",
+      "ru": "Санна",
+      "aliases": [
+        "sunna",
+        "Sunna"
       ],
-      "region": "liyue",
-      "weapon": "sword",
-      "release": "6.3",
+      "element": "attribute-200-0",
+      "specialty": "specialty-4",
       "art": [
-        "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zibai.png"
+        "assets/art/1491.webp",
+        "assets/portraits/1491.webp"
       ],
       "icons": [
-        "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zibai.png",
-        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
-        "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Zibai.png"
-      ]
+        "assets/portraits/1491.webp"
+      ],
+      "faction": "faction-13"
+    },
+    {
+      "id": "1501",
+      "en": "Aria",
+      "ru": "Ария",
+      "aliases": [
+        "aria",
+        "Aria"
+      ],
+      "element": "attribute-205-0",
+      "specialty": "specialty-3",
+      "art": [
+        "assets/art/1501.webp",
+        "assets/portraits/1501.webp"
+      ],
+      "icons": [
+        "assets/portraits/1501.webp"
+      ],
+      "faction": "faction-13"
+    },
+    {
+      "id": "1511",
+      "en": "Nangong Yu",
+      "ru": "Наньгун Юй",
+      "aliases": [
+        "nangong yu",
+        "Nangong Yu"
+      ],
+      "element": "attribute-205-0",
+      "specialty": "specialty-2",
+      "art": [
+        "assets/art/1511.webp",
+        "assets/portraits/1511.webp"
+      ],
+      "icons": [
+        "assets/portraits/1511.webp"
+      ],
+      "faction": "faction-13"
+    },
+    {
+      "id": "1521",
+      "en": "Cissia",
+      "ru": "Циссия",
+      "aliases": [
+        "cissia",
+        "Cissia"
+      ],
+      "element": "attribute-203-0",
+      "specialty": "specialty-1",
+      "art": [
+        "assets/art/1521.webp",
+        "assets/portraits/1521.webp"
+      ],
+      "icons": [
+        "assets/portraits/1521.webp"
+      ],
+      "faction": "faction-7"
+    },
+    {
+      "id": "1531",
+      "en": "Starlight - Billy",
+      "ru": "Звёздный Билли",
+      "aliases": [
+        "starlight billy",
+        "Starlight - Billy Kid"
+      ],
+      "element": "attribute-200-0",
+      "specialty": "specialty-6",
+      "art": [
+        "assets/art/1531.webp",
+        "assets/portraits/1531.webp"
+      ],
+      "icons": [
+        "assets/portraits/1531.webp"
+      ],
+      "faction": "faction-1"
+    },
+    {
+      "id": "1541",
+      "en": "Promeia",
+      "ru": "Промея",
+      "aliases": [
+        "promeia",
+        "Promeia"
+      ],
+      "element": "attribute-202-0",
+      "specialty": "specialty-3",
+      "art": [
+        "assets/art/1541.webp",
+        "assets/portraits/1541.webp"
+      ],
+      "icons": [
+        "assets/portraits/1541.webp"
+      ],
+      "faction": "faction-12"
+    },
+    {
+      "id": "1551",
+      "en": "Pyrois",
+      "ru": "Пироис",
+      "aliases": [
+        "pyrois",
+        "Pyrois"
+      ],
+      "element": "attribute-205-0",
+      "specialty": "specialty-1",
+      "art": [
+        "assets/art/1551.webp",
+        "assets/portraits/1551.webp"
+      ],
+      "icons": [
+        "assets/portraits/1551.webp"
+      ],
+      "faction": null
+    },
+    {
+      "id": "1561",
+      "en": "Velina",
+      "ru": "Велина",
+      "aliases": [
+        "velina",
+        "Velina Airgid"
+      ],
+      "element": "attribute-204-0",
+      "specialty": "specialty-3",
+      "art": [
+        "assets/art/1561.webp",
+        "assets/portraits/1561.webp"
+      ],
+      "icons": [
+        "assets/portraits/1561.webp"
+      ],
+      "faction": "faction-16"
+    },
+    {
+      "id": "1571",
+      "en": "Norma",
+      "ru": "Норма",
+      "aliases": [
+        "norma",
+        "Norma Hollowell"
+      ],
+      "element": "attribute-201-0",
+      "specialty": "specialty-2",
+      "art": [
+        "assets/art/1571.webp",
+        "assets/portraits/1571.webp"
+      ],
+      "icons": [
+        "assets/portraits/1571.webp"
+      ],
+      "faction": "faction-16"
+    },
+    {
+      "id": "1581",
+      "en": "Remielle",
+      "ru": "Ремиэлла",
+      "aliases": [
+        "remielle",
+        "Remielle Dan"
+      ],
+      "element": "attribute-300-0",
+      "specialty": "specialty-3",
+      "art": [
+        "assets/art/1581.webp",
+        "assets/portraits/1581.webp"
+      ],
+      "icons": [
+        "assets/portraits/1581.webp"
+      ],
+      "faction": "faction-16"
+    },
+    {
+      "id": "1591",
+      "en": "Sigrid",
+      "ru": "Сигрид",
+      "aliases": [
+        "sigrid",
+        "Sigrid de L'Azur"
+      ],
+      "element": "attribute-202-0",
+      "specialty": "specialty-1",
+      "art": [
+        "assets/art/1591.webp",
+        "assets/portraits/1591.webp"
+      ],
+      "icons": [
+        "assets/portraits/1591.webp"
+      ],
+      "faction": "faction-16"
+    },
+    {
+      "id": "1601",
+      "en": "Sunbringer",
+      "ru": "Рассвет",
+      "aliases": [
+        "sunbringer",
+        "Sunbringer"
+      ],
+      "element": "attribute-201-0",
+      "specialty": "specialty-7",
+      "art": [
+        "assets/art/1601.webp",
+        "assets/portraits/1601.webp"
+      ],
+      "icons": [
+        "assets/portraits/1601.webp"
+      ],
+      "faction": "faction-16"
+    },
+    {
+      "id": "1611",
+      "en": "Claret",
+      "ru": "Кларет",
+      "aliases": [
+        "claret",
+        "Claret Flint"
+      ],
+      "element": "attribute-203-0",
+      "specialty": "specialty-7",
+      "art": [
+        "assets/art/1611.webp",
+        "assets/portraits/1611.webp"
+      ],
+      "icons": [
+        "assets/portraits/1611.webp"
+      ],
+      "faction": "faction-16"
+    },
+    {
+      "id": "1621",
+      "en": "Roxy",
+      "ru": "Рокси",
+      "aliases": [
+        "roxy",
+        "Roxy Ifrita Pryce"
+      ],
+      "element": "attribute-204-0",
+      "specialty": "specialty-2",
+      "art": [
+        "assets/art/1621.webp",
+        "assets/portraits/1621.webp"
+      ],
+      "icons": [
+        "assets/portraits/1621.webp"
+      ],
+      "faction": "faction-16"
+    },
+    {
+      "id": "1631",
+      "en": "Severian",
+      "ru": "Севериан",
+      "aliases": [
+        "severian",
+        "Severian Lowell"
+      ],
+      "element": "attribute-204-0",
+      "specialty": "specialty-1",
+      "art": [
+        "assets/art/1631.webp",
+        "assets/portraits/1631.webp"
+      ],
+      "icons": [
+        "assets/portraits/1631.webp"
+      ],
+      "faction": "faction-7"
+    },
+    {
+      "id": "1641",
+      "en": "Phoenix",
+      "ru": "Феникс",
+      "aliases": [
+        "phoenix",
+        "Phoenix Reffaella"
+      ],
+      "element": "attribute-201-0",
+      "specialty": "specialty-3",
+      "art": [
+        "assets/art/1641.webp",
+        "assets/portraits/1641.webp"
+      ],
+      "icons": [
+        "assets/portraits/1641.webp"
+      ],
+      "faction": "faction-12"
+    },
+    {
+      "id": "1661",
+      "en": "Robin",
+      "ru": "Зарянка",
+      "aliases": [
+        "robin",
+        "Robin"
+      ],
+      "element": "attribute-205-0",
+      "specialty": "specialty-5",
+      "art": [
+        "assets/art/1661.webp",
+        "assets/portraits/1661.webp"
+      ],
+      "icons": [
+        "assets/portraits/1661.webp"
+      ],
+      "faction": null
     }
   ]
 };
