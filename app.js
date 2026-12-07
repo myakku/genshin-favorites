@@ -262,7 +262,7 @@ function drawPanel(index, bg, art, icon) {
       ctx.font = '650 22px system-ui';
       ctx.textAlign = 'center';
       ctx.fillStyle = '#100a26dd';
-      const labelY = icon ? badgeY+106 : badgeY+7;
+      const labelY = badgeY+106;
       ctx.fillRect(start+5,labelY-23,width-10,32);
       ctx.fillStyle = '#fff6db';
       ctx.fillText(panelName(id),center,labelY,width-22);
