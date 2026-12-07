@@ -15,6 +15,8 @@ globalThis.GENSHIN_CATALOG = {
         "anemo",
         "pyro"
       ],
+      "region": "unassigned",
+      "weapon": "sword",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_PlayerBoy.png"
@@ -37,6 +39,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "nod-krai",
+      "weapon": "claymore",
       "release": "6.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aino.png"
@@ -45,6 +49,11 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aino.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/09/4e58c851d6c947865026faa168db83bd_3944254802105067377.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Aino.png"
+      ],
+      "crop": [
+        0.484,
+        0.366,
+        1.42
       ]
     },
     {
@@ -54,6 +63,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "mondstadt",
+      "weapon": "sword",
       "release": "1.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Albedo.png"
@@ -71,6 +82,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "sumeru",
+      "weapon": "sword",
       "release": "3.4",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alhatham.png"
@@ -88,6 +101,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "unassigned",
+      "weapon": "bow",
       "release": "2.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aloy.png"
@@ -105,6 +120,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "snezhnaya",
+      "weapon": "polearm",
       "release": "7.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alyosha.png"
@@ -122,6 +139,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "mondstadt",
+      "weapon": "bow",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ambor.png"
@@ -144,6 +163,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "inazuma",
+      "weapon": "claymore",
       "release": "2.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Itto.png"
@@ -161,6 +182,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "snezhnaya",
+      "weapon": "polearm",
       "release": "4.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Arlecchino.png"
@@ -183,6 +206,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "liyue",
+      "weapon": "catalyst",
       "release": "3.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Baizhuer.png"
@@ -200,6 +225,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "mondstadt",
+      "weapon": "catalyst",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Barbara.png"
@@ -217,6 +244,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "liyue",
+      "weapon": "claymore",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Beidou.png"
@@ -234,6 +263,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "mondstadt",
+      "weapon": "sword",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Bennett.png"
@@ -251,6 +282,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "sumeru",
+      "weapon": "polearm",
       "release": "3.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Candace.png"
@@ -268,6 +301,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "fontaine",
+      "weapon": "catalyst",
       "release": "4.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Charlotte.png"
@@ -285,6 +320,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "natlan",
+      "weapon": "bow",
       "release": "5.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chasca.png"
@@ -302,6 +339,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "fontaine",
+      "weapon": "polearm",
       "release": "4.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chevreuse.png"
@@ -319,6 +358,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "inazuma",
+      "weapon": "sword",
       "release": "4.5",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chiori.png"
@@ -336,6 +377,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "liyue",
+      "weapon": "claymore",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chongyun.png"
@@ -353,6 +396,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "natlan",
+      "weapon": "catalyst",
       "release": "5.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Citlali.png"
@@ -370,6 +415,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "fontaine",
+      "weapon": "sword",
       "release": "4.7",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Clorinde.png"
@@ -387,6 +434,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "sumeru",
+      "weapon": "bow",
       "release": "3.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Collei.png"
@@ -409,6 +458,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "nod-krai",
+      "weapon": "catalyst",
       "release": "6.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Columbina.png"
@@ -426,6 +477,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "sumeru",
+      "weapon": "polearm",
       "release": "3.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Cyno.png"
@@ -443,6 +496,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "mondstadt",
+      "weapon": "sword",
       "release": "5.7",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dahlia.png"
@@ -460,6 +515,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "sumeru",
+      "weapon": "claymore",
       "release": "3.5",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dehya.png"
@@ -477,6 +534,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "mondstadt",
+      "weapon": "claymore",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diluc.png"
@@ -494,6 +553,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "mondstadt",
+      "weapon": "bow",
       "release": "1.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diona.png"
@@ -511,6 +572,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "sumeru",
+      "weapon": "claymore",
       "release": "3.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dori.png"
@@ -528,6 +591,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "mondstadt",
+      "weapon": "sword",
       "release": "6.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Durin.png"
@@ -545,6 +610,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "fontaine",
+      "weapon": "polearm",
       "release": "4.8",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Emilie.png"
@@ -562,6 +629,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "fontaine",
+      "weapon": "polearm",
       "release": "5.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Escoffier.png"
@@ -584,6 +653,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "mondstadt",
+      "weapon": "claymore",
       "release": "1.5",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Eula.png"
@@ -601,6 +672,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "sumeru",
+      "weapon": "bow",
       "release": "3.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Faruzan.png"
@@ -618,6 +691,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "mondstadt",
+      "weapon": "bow",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Fischl.png"
@@ -635,6 +710,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "nod-krai",
+      "weapon": "polearm",
       "release": "6.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Flins.png"
@@ -652,6 +729,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "fontaine",
+      "weapon": "claymore",
       "release": "4.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Freminet.png"
@@ -669,6 +748,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "fontaine",
+      "weapon": "sword",
       "release": "4.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png"
@@ -686,6 +767,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "liyue",
+      "weapon": "claymore",
       "release": "4.4",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gaming.png"
@@ -703,6 +786,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "liyue",
+      "weapon": "bow",
       "release": "1.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ganyu.png"
@@ -720,6 +805,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "inazuma",
+      "weapon": "bow",
       "release": "2.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gorou.png"
@@ -737,6 +824,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "liyue",
+      "weapon": "polearm",
       "release": "1.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Hutao.png"
@@ -754,6 +843,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "natlan",
+      "weapon": "polearm",
       "release": "5.5",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Iansan.png"
@@ -771,6 +862,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "natlan",
+      "weapon": "catalyst",
       "release": "5.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ifa.png"
@@ -788,6 +881,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "nod-krai",
+      "weapon": "polearm",
       "release": "6.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Illuga.png"
@@ -805,6 +900,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "nod-krai",
+      "weapon": "polearm",
       "release": "5.8",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ineffa.png"
@@ -822,6 +919,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "nod-krai",
+      "weapon": "bow",
       "release": "6.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Jahoda.png"
@@ -839,6 +938,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "mondstadt",
+      "weapon": "sword",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qin.png"
@@ -856,6 +957,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "natlan",
+      "weapon": "polearm",
       "release": "5.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kachina.png"
@@ -873,6 +976,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "inazuma",
+      "weapon": "sword",
       "release": "1.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kazuha.png"
@@ -890,6 +995,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "mondstadt",
+      "weapon": "sword",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaeya.png"
@@ -907,6 +1014,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "inazuma",
+      "weapon": "sword",
       "release": "2.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayaka.png"
@@ -924,6 +1033,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "inazuma",
+      "weapon": "sword",
       "release": "2.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayato.png"
@@ -941,6 +1052,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "sumeru",
+      "weapon": "claymore",
       "release": "3.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaveh.png"
@@ -958,6 +1071,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "liyue",
+      "weapon": "sword",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Keqing.png"
@@ -975,6 +1090,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "natlan",
+      "weapon": "claymore",
       "release": "5.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kinich.png"
@@ -992,6 +1109,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "inazuma",
+      "weapon": "sword",
       "release": "3.7",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Momoka.png"
@@ -1009,6 +1128,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "mondstadt",
+      "weapon": "catalyst",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Klee.png"
@@ -1026,6 +1147,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "inazuma",
+      "weapon": "bow",
       "release": "2.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sara.png"
@@ -1043,6 +1166,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "inazuma",
+      "weapon": "sword",
       "release": "2.7",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shinobu.png"
@@ -1060,6 +1185,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "liyue",
+      "weapon": "catalyst",
       "release": "5.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lanyan.png"
@@ -1077,6 +1204,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "nod-krai",
+      "weapon": "catalyst",
       "release": "6.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lauma.png"
@@ -1094,6 +1223,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "sumeru",
+      "weapon": "sword",
       "release": "3.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Layla.png"
@@ -1111,6 +1242,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "nod-krai",
+      "weapon": "bow",
       "release": "6.5",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linnea.png"
@@ -1128,6 +1261,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "mondstadt",
+      "weapon": "catalyst",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lisa.png"
@@ -1145,6 +1280,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "mondstadt",
+      "weapon": "polearm",
       "release": "6.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lohen.png"
@@ -1168,6 +1305,8 @@ globalThis.GENSHIN_CATALOG = {
         "anemo",
         "pyro"
       ],
+      "region": "unassigned",
+      "weapon": "sword",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_PlayerGirl.png"
@@ -1190,6 +1329,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "fontaine",
+      "weapon": "sword",
       "release": "4.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linette.png"
@@ -1207,6 +1348,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "fontaine",
+      "weapon": "bow",
       "release": "4.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liney.png"
@@ -1224,6 +1367,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "natlan",
+      "weapon": "claymore",
       "release": "5.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mavuika.png"
@@ -1241,6 +1386,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "mondstadt",
+      "weapon": "polearm",
       "release": "3.5",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mika.png"
@@ -1258,6 +1405,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "snezhnaya",
+      "weapon": "catalyst",
       "release": "7.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mitya.png"
@@ -1278,6 +1427,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "mondstadt",
+      "weapon": "catalyst",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mona.png"
@@ -1300,6 +1451,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "natlan",
+      "weapon": "catalyst",
       "release": "5.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mualani.png"
@@ -1317,6 +1470,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "sumeru",
+      "weapon": "catalyst",
       "release": "3.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nahida.png"
@@ -1334,6 +1489,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "fontaine",
+      "weapon": "claymore",
       "release": "4.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Navia.png"
@@ -1356,6 +1513,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "nod-krai",
+      "weapon": "catalyst",
       "release": "6.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nefer.png"
@@ -1373,6 +1532,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "fontaine",
+      "weapon": "catalyst",
       "release": "4.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Neuvillette.png"
@@ -1390,6 +1551,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "unassigned",
+      "weapon": "catalyst",
       "release": "6.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nicole.png"
@@ -1407,6 +1570,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "sumeru",
+      "weapon": "sword",
       "release": "3.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nilou.png"
@@ -1424,6 +1589,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "liyue",
+      "weapon": "catalyst",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ningguang.png"
@@ -1441,6 +1608,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "mondstadt",
+      "weapon": "claymore",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Noel.png"
@@ -1458,6 +1627,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "snezhnaya",
+      "weapon": "sword",
       "release": "7.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Odette.png"
@@ -1475,6 +1646,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "natlan",
+      "weapon": "bow",
       "release": "5.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Olorun.png"
@@ -1492,6 +1665,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "mondstadt",
+      "weapon": "catalyst",
       "release": "6.6",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Prune.png"
@@ -1509,6 +1684,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "liyue",
+      "weapon": "sword",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qiqi.png"
@@ -1526,6 +1703,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "inazuma",
+      "weapon": "polearm",
       "release": "2.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shougun.png"
@@ -1543,6 +1722,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "mondstadt",
+      "weapon": "claymore",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Razor.png"
@@ -1560,6 +1741,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "mondstadt",
+      "weapon": "polearm",
       "release": "1.4",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Rosaria.png"
@@ -1577,6 +1760,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "snezhnaya",
+      "weapon": "claymore",
       "release": "6.7",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_MarionetteNew.png"
@@ -1594,6 +1779,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "inazuma",
+      "weapon": "catalyst",
       "release": "2.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kokomi.png"
@@ -1611,6 +1798,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "inazuma",
+      "weapon": "claymore",
       "release": "2.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sayu.png"
@@ -1628,6 +1817,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "sumeru",
+      "weapon": "bow",
       "release": "4.7",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sethos.png"
@@ -1645,6 +1836,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "liyue",
+      "weapon": "polearm",
       "release": "2.4",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shenhe.png"
@@ -1662,6 +1855,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "inazuma",
+      "weapon": "catalyst",
       "release": "2.8",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Heizo.png"
@@ -1679,6 +1874,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "fontaine",
+      "weapon": "bow",
       "release": "4.7",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sigewinne.png"
@@ -1696,6 +1893,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "unassigned",
+      "weapon": "sword",
       "release": "5.7",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_SkirkNew.png"
@@ -1713,6 +1912,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "mondstadt",
+      "weapon": "catalyst",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sucrose.png"
@@ -1730,6 +1931,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "snezhnaya",
+      "weapon": "bow",
       "release": "1.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tartaglia.png"
@@ -1747,6 +1950,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "inazuma",
+      "weapon": "polearm",
       "release": "2.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tohma.png"
@@ -1764,6 +1969,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "sumeru",
+      "weapon": "bow",
       "release": "3.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tighnari.png"
@@ -1781,6 +1988,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "snezhnaya",
+      "weapon": "sword",
       "release": "7.2",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Valeriy.png"
@@ -1801,6 +2010,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "natlan",
+      "weapon": "catalyst",
       "release": "5.5",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varesa.png"
@@ -1823,6 +2034,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "mondstadt",
+      "weapon": "claymore",
       "release": "6.4",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varka.png"
@@ -1840,6 +2053,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "mondstadt",
+      "weapon": "bow",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Venti.png"
@@ -1857,6 +2072,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "snezhnaya",
+      "weapon": "sword",
       "release": "7.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vesna.png"
@@ -1874,6 +2091,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "snezhnaya",
+      "weapon": "catalyst",
       "release": "7.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vodyanitsa.png"
@@ -1891,6 +2110,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "sumeru",
+      "weapon": "catalyst",
       "release": "3.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wanderer.png"
@@ -1913,6 +2134,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "cryo"
       ],
+      "region": "fontaine",
+      "weapon": "catalyst",
       "release": "4.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wriothesley.png"
@@ -1930,6 +2153,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "liyue",
+      "weapon": "polearm",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiangling.png"
@@ -1947,6 +2172,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "liyue",
+      "weapon": "catalyst",
       "release": "4.4",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liuyun.png"
@@ -1964,6 +2191,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "liyue",
+      "weapon": "polearm",
       "release": "1.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiao.png"
@@ -1981,6 +2210,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "natlan",
+      "weapon": "sword",
       "release": "5.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xilonen.png"
@@ -1998,6 +2229,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "liyue",
+      "weapon": "sword",
       "release": "1.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xingqiu.png"
@@ -2006,6 +2239,11 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xingqiu.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Xingqiu_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xingqiu.png"
+      ],
+      "crop": [
+        0.509,
+        0.237,
+        1.65
       ]
     },
     {
@@ -2015,6 +2253,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "liyue",
+      "weapon": "claymore",
       "release": "1.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xinyan.png"
@@ -2032,6 +2272,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "electro"
       ],
+      "region": "inazuma",
+      "weapon": "catalyst",
       "release": "2.5",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yae.png"
@@ -2049,6 +2291,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "liyue",
+      "weapon": "catalyst",
       "release": "1.5",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Feiyan.png"
@@ -2066,6 +2310,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "dendro"
       ],
+      "region": "liyue",
+      "weapon": "polearm",
       "release": "3.4",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yaoyao.png"
@@ -2083,6 +2329,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "hydro"
       ],
+      "region": "liyue",
+      "weapon": "bow",
       "release": "2.7",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yelan.png"
@@ -2100,6 +2348,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "pyro"
       ],
+      "region": "inazuma",
+      "weapon": "bow",
       "release": "2.0",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yoimiya.png"
@@ -2117,6 +2367,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "anemo"
       ],
+      "region": "inazuma",
+      "weapon": "catalyst",
       "release": "5.4",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mizuki.png"
@@ -2134,6 +2386,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "liyue",
+      "weapon": "polearm",
       "release": "2.4",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yunjin.png"
@@ -2151,6 +2405,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "liyue",
+      "weapon": "polearm",
       "release": "1.1",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zhongli.png"
@@ -2168,6 +2424,8 @@ globalThis.GENSHIN_CATALOG = {
       "elements": [
         "geo"
       ],
+      "region": "liyue",
+      "weapon": "sword",
       "release": "6.3",
       "art": [
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zibai.png"

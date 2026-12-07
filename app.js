@@ -1,34 +1,28 @@
 'use strict';
 
-const elements = [
-  ['dendro','Дендро','Dendro','#a5d539'], ['hydro','Гидро','Hydro','#46baf8'],
-  ['geo','Гео','Geo','#efb84c'], ['electro','Электро','Electro','#bf76ff'],
-  ['cryo','Крио','Cryo','#82c7ef'], ['anemo','Анемо','Anemo','#4be1d2'],
-  ['pyro','Пиро','Pyro','#ff865e']
-];
-const starter = {dendro:'collei',hydro:'mona',geo:'navia',electro:'varesa',cryo:'escoffier',anemo:'wanderer',pyro:'arlecchino'};
+const modes = globalThis.GENSHIN_MODES;
 const catalog = globalThis.GENSHIN_CATALOG.characters;
 const byId = new Map(catalog.map(character => [character.id, character]));
 const copy = {
   ru:{
-    subtitle:'По одному любимому персонажу на каждую стихию.',
+    subtitle:'Собери подборку любимых персонажей.', modeLabel:'Раздел коллажа', categoryLabel:'Категории',
     download:'Скачать PNG', picker:'Выбери персонажа', search:'Поиск по имени',
     filter:'Стихии', empty:'Никого не найдено.', upload:'Загрузить свой арт', clear:'Очистить панель',
-    legal:'Неофициальный фан-проект. Персонажи и арты © HoYoverse.', source:'Персонажи на сайте HoYoverse',
+    legal:'Неофициальный фан-проект. Персонажи и арты © HoYoverse.',
     loading:'Загружаем арты…', failed:'Не загрузился арт', error:'Ошибка создания PNG.',
     readError:'Не удалось открыть изображение. Выбери PNG или WebP.', uploaded:'Свой арт действует до перезагрузки.',
-    selected:(n)=>'Выбрано ' + n + ' из 7', detail:(name,n)=>name + ' · ' + n + ' в каталоге',
+    selected:(n,total)=>'Выбрано ' + n + ' из ' + total, detail:(name,n)=>name + ' · ' + n + ' в каталоге',
     crop:'Настроить кадр', cropX:'Влево / вправо', cropY:'Вверх / вниз', cropZoom:'Масштаб', cropReset:'Вернуть автокадр',
     preview:'Предпросмотр коллажа', blank:'СВОБОДНО'
   },
   en:{
-    subtitle:'Pick one favorite for each of the seven elements.',
+    subtitle:'Build a collage of your favorite characters.', modeLabel:'Collage mode', categoryLabel:'Categories',
     download:'Download PNG', picker:'Choose a character', search:'Search by name',
     filter:'Elements', empty:'No characters found.', upload:'Upload your own art', clear:'Clear panel',
-    legal:'Unofficial fan project. Characters and artwork © HoYoverse.', source:'Characters on the HoYoverse site',
+    legal:'Unofficial fan project. Characters and artwork © HoYoverse.',
     loading:'Loading artwork…', failed:'Artwork unavailable', error:'Could not create the PNG.',
     readError:'Could not open the image. Choose a PNG or WebP.', uploaded:'Custom art lasts until you reload.',
-    selected:(n)=>n + ' of 7 selected', detail:(name,n)=>name + ' · ' + n + ' in the catalog',
+    selected:(n,total)=>n + ' of ' + total + ' selected', detail:(name,n)=>name + ' · ' + n + ' in the catalog',
     crop:'Adjust framing', cropX:'Left / right', cropY:'Up / down', cropZoom:'Zoom', cropReset:'Reset to auto',
     preview:'Collage preview', blank:'EMPTY'
   }
@@ -40,11 +34,16 @@ const key = 'genshin-favorites-v1';
 let saved;
 try { saved = JSON.parse(localStorage.getItem(key)); } catch {}
 let lang = saved?.lang === 'en' ? 'en' : 'ru';
-let active = elements.some(([id])=>id === saved?.active) ? saved.active : elements[0][0];
-const selection = Object.fromEntries(elements.map(([id]) => {
-  const selected = (saved?.selection ?? starter)[id];
-  return [id,byId.get(selected)?.elements.includes(id) ? selected : null];
-}));
+let mode = Object.hasOwn(modes,saved?.mode) ? saved.mode : 'elements';
+const savedActive = saved?.activeByMode ?? {elements:saved?.active};
+const activeByMode = Object.fromEntries(Object.entries(modes).map(([id,{panels}])=>[
+  id, panels.some(([panel])=>panel===savedActive[id]) ? savedActive[id] : panels[0][0]
+]));
+let active = activeByMode[mode];
+const selection = Object.fromEntries(Object.entries(modes).flatMap(([type,{panels}])=>panels.map(([id,,,,starter])=>{
+  const selected = Object.hasOwn(saved?.selection ?? {},id) ? saved.selection[id] : starter;
+  return [id,belongs(byId.get(selected),type,id) ? selected : null];
+}))); 
 const adjustments = saved?.adjustments && typeof saved.adjustments === 'object' && !Array.isArray(saved.adjustments)
   ? saved.adjustments : {};
 const cropInputs = ['crop-x','crop-y','crop-zoom'].map($);
@@ -59,12 +58,17 @@ let actionMessage = '';
 let missing = [];
 
 const t = () => copy[lang];
-const elementName = id => elements.find(element=>element[0]===id)[lang==='ru'?1:2];
+const panels = () => modes[mode].panels;
+const panelName = id => panels().find(panel=>panel[0]===id)[lang==='ru'?1:2];
+function belongs(character,type,id) {
+  if (type==='elements') return character?.elements.includes(id);
+  return character?.[type==='regions' ? 'region' : 'weapon'] === id;
+}
 const characterName = character => character?.[lang] ?? '';
 const matchName = value => value.toLocaleLowerCase().normalize('NFKC').replaceAll('ё','е');
 
 function persist() {
-  try { localStorage.setItem(key,JSON.stringify({lang,active,selection,adjustments})); } catch {}
+  try { localStorage.setItem(key,JSON.stringify({lang,mode,active,activeByMode,selection,adjustments})); } catch {}
 }
 function cropKey(element) {
   return element + ':' + selection[element];
@@ -79,7 +83,7 @@ function adjustment(element) {
 }
 function renderCropControls() {
   const character = byId.get(selection[active]);
-  $('crop-title').textContent = t().crop + ' · ' + (character ? characterName(character) : elementName(active));
+  $('crop-title').textContent = t().crop + ' · ' + (character ? characterName(character) : panelName(active));
   $('crop-fields').disabled = !character;
   const values = adjustment(active);
   cropInputs.forEach((input,index)=>{input.value=values[index]});
@@ -200,9 +204,10 @@ function inferCrop(img) {
   return crop;
 }
 function drawPanel(index, bg, art, icon) {
-  const [id,,, color] = elements[index];
-  const start = Math.round(index*1920/7);
-  const width = Math.round((index+1)*1920/7)-start;
+  const [id,,, color] = panels()[index];
+  const count = panels().length;
+  const start = Math.round(index*1920/count);
+  const width = Math.round((index+1)*1920/count)-start;
   ctx.save();
   ctx.beginPath();
   ctx.rect(start,0,width,1080);
@@ -228,22 +233,40 @@ function drawPanel(index, bg, art, icon) {
     ctx.fillStyle = '#fff6db';
     ctx.textAlign = 'center';
     ctx.font = '600 26px system-ui';
-    ctx.fillText(characterName(character) || elementName(id),start+width/2,946,width-25);
+    ctx.fillText(characterName(character) || panelName(id),start+width/2,946,width-25);
     ctx.font = '17px system-ui';
     ctx.fillText(character ? t().failed : t().blank,start+width/2,983,width-30);
   }
-  if (icon) {
+  if (icon || mode!=='elements') {
     const center = start + width/2;
     const badgeY = 280;
-    const iconRadius = 70;
+    const iconRadius = Math.min(70,width*.29);
     ctx.beginPath();
-    ctx.arc(center,badgeY,83,0,Math.PI*2);
+    ctx.arc(center,badgeY,iconRadius+13,0,Math.PI*2);
     ctx.fillStyle = '#100a26cc';
     ctx.fill();
     ctx.strokeStyle = color;
     ctx.lineWidth = 2;
     ctx.stroke();
-    ctx.drawImage(icon,center-iconRadius,badgeY-iconRadius,iconRadius*2,iconRadius*2);
+    if (icon) {
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(center,badgeY,iconRadius+3,0,Math.PI*2);
+      ctx.clip();
+      const scale = 2*iconRadius/Math.max(icon.naturalWidth,icon.naturalHeight);
+      const w=icon.naturalWidth*scale, h=icon.naturalHeight*scale;
+      ctx.drawImage(icon,center-w/2,badgeY-h/2,w,h);
+      ctx.restore();
+    }
+    if (mode==='regions') {
+      ctx.font = '650 22px system-ui';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#100a26dd';
+      const labelY = icon ? badgeY+106 : badgeY+7;
+      ctx.fillRect(start+5,labelY-23,width-10,32);
+      ctx.fillStyle = '#fff6db';
+      ctx.fillText(panelName(id),center,labelY,width-22);
+    }
   }
   ctx.restore();
 }
@@ -251,16 +274,16 @@ function updateStatus() {
   $('download').disabled = !ready || exporting;
   $('status').textContent = actionMessage ? t()[actionMessage] : !ready ? t().loading :
     missing.length ? t().failed + ' · ' + missing.map(characterName).join(', ') : '';
-  $('progress').textContent = t().selected(Object.values(selection).filter(Boolean).length);
+  $('progress').textContent = t().selected(panels().filter(([id])=>selection[id]).length,panels().length);
 }
 async function paint() {
   const epoch = ++paintVersion;
   ready = false;
   updateStatus();
-  await Promise.all(elements.map(async ([id],index) => {
+  await Promise.all(panels().map(async ([id],index) => {
     const character = byId.get(selection[id]);
     const [bg,art,icon] = await Promise.all([
-      backgrounds[index],custom.get(id) ?? (character ? resolveArt(character) : null), badges[index]
+      imageFrom('assets/'+id+'.svg').catch(()=>null),custom.get(id) ?? (character ? resolveArt(character) : null), loadBadge(id)
     ]);
     if (epoch !== paintVersion) return null;
     drawPanel(index,bg,art,icon);
@@ -285,6 +308,7 @@ async function paint() {
 
 function setActive(id, focus) {
   active = id;
+  activeByMode[mode] = id;
   $('search').value = '';
   persist();
   renderPicker();
@@ -296,7 +320,7 @@ function panelButton([id,,,color],preview) {
   button.style.setProperty('--accent',color);
   button.setAttribute('aria-pressed',String(id===active));
   if (preview) {
-    button.setAttribute('aria-label',elementName(id));
+    button.setAttribute('aria-label',panelName(id));
     button.onclick = ()=>{
       setActive(id,true);
       $('picker').scrollIntoView({block:'nearest'});
@@ -304,23 +328,24 @@ function panelButton([id,,,color],preview) {
   } else {
     const dot = document.createElement('span');
     dot.className = 'dot';
-    button.append(dot,elementName(id));
+    button.append(dot,panelName(id));
     button.onclick = ()=>setActive(id,true);
   }
   return button;
 }
 function renderPicker() {
   renderCropControls();
-  $('elements').replaceChildren(...elements.map(element=>panelButton(element,false)));
-  $('preview-controls').replaceChildren(...elements.map(element=>panelButton(element,true)));
-  const available = catalog.filter(character=>character.elements.includes(active));
-  $('picker-detail').textContent = t().detail(elementName(active),available.length);
+  $('elements').replaceChildren(...panels().map(panel=>panelButton(panel,false)));
+  $('preview-controls').replaceChildren(...panels().map(panel=>panelButton(panel,true)));
+  $('preview-controls').style.setProperty('--panel-count',panels().length);
+  const available = catalog.filter(character=>belongs(character,mode,active));
+  $('picker-detail').textContent = t().detail(panelName(active),available.length);
   $('clear').disabled = !selection[active];
   $('upload').disabled = !selection[active];
   const query = matchName($('search').value.trim());
   const filtered = available.filter(character=>[character.ru,character.en].some(name=>matchName(name).includes(query)));
   filtered.sort((a,b)=>characterName(a).localeCompare(characterName(b),lang));
-  const color = elements.find(([id])=>id===active)[3];
+  const color = panels().find(([id])=>id===active)[3];
   $('choices').replaceChildren(...filtered.map(character=>{
     const button = document.createElement('button');
     button.type = 'button';
@@ -362,20 +387,45 @@ function localize() {
   document.documentElement.lang = lang;
   for (const [id,label] of Object.entries({
     subtitle:'subtitle','download-label':'download','picker-title':'picker','search-label':'search',
-    upload:'upload',clear:'clear',legal:'legal',source:'source',
+    upload:'upload',clear:'clear',legal:'legal',
     'crop-x-label':'cropX','crop-y-label':'cropY','crop-zoom-label':'cropZoom','crop-reset':'cropReset'
   })) $(id).textContent=t()[label];
   $('search').placeholder=t().search;
-  $('elements').setAttribute('aria-label',t().filter);
+  $('elements').setAttribute('aria-label',t().categoryLabel);
+  renderModes();
   canvas.setAttribute('aria-label',t().preview);
-  $('source').href = 'https://genshin.hoyoverse.com/' + lang + '/character/mondstadt?char=0';
   document.querySelectorAll('[data-lang]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===lang)));
   renderPicker();
   paint();
 }
 
-const badges = elements.map(([id])=>imageFrom('assets/elements/'+id+'.png').catch(()=>null));
-const backgrounds = elements.map(([id])=>imageFrom('assets/'+id+'.svg').catch(()=>null));
+function renderModes() {
+  $('modes').setAttribute('aria-label',t().modeLabel);
+  $('modes').replaceChildren(...Object.entries(modes).map(([id,{labels}])=>{
+    const button=document.createElement('button');
+    button.type='button';
+    button.dataset.mode=id;
+    button.textContent=labels[lang==='ru'?0:1];
+    button.setAttribute('aria-pressed',String(id===mode));
+    button.onclick=()=>{
+      if (mode===id) return;
+      mode=id;
+      active=activeByMode[mode];
+      $('search').value='';
+      actionMessage='';
+      persist();
+      localize();
+      $('modes').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+    };
+    return button;
+  }));
+}
+
+function loadBadge(id) {
+  if (id==='unassigned') return null;
+  const folder = mode==='elements' ? 'elements' : 'badges';
+  return imageFrom('assets/'+folder+'/'+id+'.png').catch(()=>null);
+}
 $('search').addEventListener('input',renderPicker);
 for (const input of cropInputs) {
   input.addEventListener('input',()=>{
@@ -408,14 +458,17 @@ $('file').onchange=async ()=>{
   if (!file) return;
   const id = active;
   const selected = selection[id];
+  const uploadMode = mode;
   const url = URL.createObjectURL(file);
   try {
     if (!['image/png','image/webp'].includes(file.type)) throw new Error('Unsupported art');
     const image = await imageFrom(url);
     if (selection[id]!==selected) return;
     custom.set(id,{image});
-    actionMessage='uploaded';
-    paint();
+    if (uploadMode===mode) {
+      actionMessage='uploaded';
+      paint();
+    }
   } catch {
     actionMessage='readError';
     updateStatus();
@@ -431,6 +484,7 @@ document.querySelectorAll('[data-lang]').forEach(button=>{
 $('download').onclick=()=>{
   if (!ready || exporting) return;
   exporting=true;
+  const fileMode=mode;
   updateStatus();
   try {
     canvas.toBlob(blob=>{
@@ -438,7 +492,7 @@ $('download').onclick=()=>{
         const url=URL.createObjectURL(blob);
         const link=document.createElement('a');
         link.href=url;
-        link.download='genshin-favorites-1920x1080.png';
+        link.download='genshin-favorites-'+fileMode+'-1920x1080.png';
         document.body.append(link);
         link.click();
         link.remove();

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="275" height="1080" viewBox="0 0 275 1080">
+<defs>
+<linearGradient id="base" x2=".8" y2="1"><stop stop-color="#1c232f"/><stop offset=".38" stop-color="#455774"/><stop offset=".70" stop-color="#93baf7"/><stop offset="1" stop-color="#1c232f"/></linearGradient>
+<linearGradient id="ribbon" x2=".7" y2="1"><stop stop-color="#dbe8fb"/><stop offset=".55" stop-color="#93baf7"/><stop offset="1" stop-color="#455774"/></linearGradient>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".55" fill="#dbe8fb" opacity=".28"/></pattern>
+<path id="star" d="M0-42Q4-8 24 0 4 8 0 42-4 8-24 0-4-8 0-42Z"/>
+</defs>
+<rect width="275" height="1080" fill="url(#base)"/>
+<rect width="275" height="1080" fill="url(#dots)"/>
+<path d="M-95 260Q-16 24 204-16L265-76Q39-80-95 260ZM-66 398C12 190 190 238 331 102l8 65C175 321 36 208-66 469ZM-93 706C54 576 236 608 334 321l28 101C255 691 96 650-93 788ZM-74 1017Q51 833 324 715l30-99Q80 731-74 1017Z" fill="url(#ribbon)" stroke="#dbe8fb" stroke-width="4" opacity=".92"/>
+<path d="M-40 260Q43 95 208 32M-36 617C95 518 240 637 306 422M-38 1014Q93 829 308 812" fill="none" stroke="#dbe8fb" stroke-width="2" opacity=".75"/>
+<g transform="translate(137.5 280)" fill="none">
+<circle r="106" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="118" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="130" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="142" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="154" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="166" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="178" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="190" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="202" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="214" stroke="#dbe8fb" stroke-opacity=".14" /><circle r="226" stroke="#dbe8fb" stroke-opacity=".14" />
+<circle r="120" stroke="#dbe8fb" stroke-width="3"/><circle r="108" fill="#1c232f" fill-opacity=".72" stroke="#dbe8fb" stroke-width="2"/>
+<path d="M-99-55C-48-122 52-138 108-65M-101 57C-53 133 54 133 103 63" stroke="#dbe8fb" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g fill="#dbe8fb" stroke="#93baf7" stroke-width="2"><use href="#star" transform="translate(137.5 79) scale(.83)"/><use href="#star" transform="translate(227 544) scale(.52)"/><use href="#star" transform="translate(42 668) scale(.38)"/></g>
+</svg>

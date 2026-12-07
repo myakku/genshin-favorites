@@ -7,6 +7,7 @@
 <title>Genshin Favorite Character Maker</title>
 <link rel="stylesheet" href="style.css">
 <script defer src="assets/catalog.js"></script>
+<script defer src="assets/modes.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
@@ -16,6 +17,7 @@
 <div><h1>Favorite Character <em>Maker</em></h1><p id="subtitle"></p></div>
 <button type="button" id="download" class="primary"><span aria-hidden="true">↓</span> <span id="download-label"></span></button>
 </section>
+<nav class="modes" id="modes"></nav>
 <section class="stage" aria-label="Poster">
 <div class="frame"><canvas id="poster" width="1920" height="1080" role="img"></canvas><div id="preview-controls"></div></div>
 <div class="stage-footer"><span id="progress"></span><span>PNG / 1920 × 1080</span></div>
@@ -35,6 +37,6 @@
 <div id="choices"></div>
 <div class="picker-footer"><span id="status" role="status"></span><div><button id="upload" type="button"></button><input id="file" type="file" accept="image/png,image/webp" hidden><button id="clear" type="button"></button></div></div>
 </section>
-<footer><span id="legal"></span><a id="source" href="https://genshin.hoyoverse.com/ru/character/mondstadt?char=0" target="_blank" rel="noopener noreferrer"></a></footer>
+<footer><span id="legal"></span></footer>
 </main>
 </body></html>
