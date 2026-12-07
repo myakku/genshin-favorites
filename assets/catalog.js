@@ -23,6 +23,11 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerBoy.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Traveler_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_PlayerBoy.png"
+      ],
+      "crop": [
+        0.526,
+        0.169,
+        1.34
       ]
     },
     {
@@ -1171,6 +1176,11 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerGirl.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Traveler_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_PlayerGirl.png"
+      ],
+      "crop": [
+        0.477,
+        0.144,
+        1.48
       ]
     },
     {
@@ -1254,6 +1264,11 @@ globalThis.GENSHIN_CATALOG = {
       ],
       "icons": [
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mitya.png"
+      ],
+      "crop": [
+        0.489,
+        0.292,
+        1.44
       ]
     },
     {
@@ -1772,6 +1787,11 @@ globalThis.GENSHIN_CATALOG = {
       ],
       "icons": [
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Valeriy.png"
+      ],
+      "crop": [
+        0.433,
+        0.308,
+        1.4
       ]
     },
     {

@@ -14,7 +14,7 @@ const copy = {
     subtitle:'По одному любимому персонажу на каждую стихию.',
     download:'Скачать PNG', picker:'Выбери персонажа', search:'Поиск по имени',
     filter:'Стихии', empty:'Никого не найдено.', upload:'Загрузить свой арт', clear:'Очистить панель',
-    legal:'Неофициальный фан-проект. Персонажи и арты © HoYoverse.', source:'Список персонажей',
+    legal:'Неофициальный фан-проект. Персонажи и арты © HoYoverse.', source:'Персонажи на сайте HoYoverse',
     loading:'Загружаем арты…', failed:'Не загрузился арт', error:'Ошибка создания PNG.',
     readError:'Не удалось открыть изображение. Выбери PNG или WebP.', uploaded:'Свой арт действует до перезагрузки.',
     selected:(n)=>'Выбрано ' + n + ' из 7', detail:(name,n)=>name + ' · ' + n + ' в каталоге',
@@ -25,7 +25,7 @@ const copy = {
     subtitle:'Pick one favorite for each of the seven elements.',
     download:'Download PNG', picker:'Choose a character', search:'Search by name',
     filter:'Elements', empty:'No characters found.', upload:'Upload your own art', clear:'Clear panel',
-    legal:'Unofficial fan project. Characters and artwork © HoYoverse.', source:'Character list',
+    legal:'Unofficial fan project. Characters and artwork © HoYoverse.', source:'Characters on the HoYoverse site',
     loading:'Loading artwork…', failed:'Artwork unavailable', error:'Could not create the PNG.',
     readError:'Could not open the image. Choose a PNG or WebP.', uploaded:'Custom art lasts until you reload.',
     selected:(n)=>n + ' of 7 selected', detail:(name,n)=>name + ' · ' + n + ' in the catalog',
@@ -114,10 +114,58 @@ async function resolveArt(character) {
   }
   return null;
 }
+// Locate compact, warm-colored regions within the opaque part of the artwork.
+function faceCandidate(data,w,h,top,bottom,bodyX) {
+  const size = bottom-top;
+  const first = Math.max(0,Math.floor(top-size*.08));
+  const last = Math.min(h-1,Math.ceil(top+size*.66));
+  const mask = new Uint8Array(w*h);
+  const stack = [];
+  for (let y=first;y<=last;y++) for (let x=1;x<w-1;x++) {
+    const i = y*w+x;
+    const [r,g,b,a] = data.subarray(i*4,i*4+4);
+    if (a>220 && r>132 && g>80 && r-g>=9 && r-g<95 && g-b>=2 && g-b<80 &&
+        r-b>21 && r-b<125 && g/r>.61) mask[i]=1;
+  }
+  let best, score=0, runnerUp=0;
+  for (let y=first;y<=last;y++) for (let x=1;x<w-1;x++) {
+    const start = y*w+x;
+    if (!mask[start]) continue;
+    mask[start]=0;
+    stack.push(start);
+    let count=0,minX=x,maxX=x,minY=y,maxY=y;
+    while (stack.length) {
+      const current = stack.pop();
+      const px = current%w, py = Math.floor(current/w);
+      count++;
+      minX=Math.min(minX,px); maxX=Math.max(maxX,px);
+      minY=Math.min(minY,py); maxY=Math.max(maxY,py);
+      for (const neighbor of [current-1,current+1,current-w,current+w]) {
+        if (!mask[neighbor]) continue;
+        mask[neighbor]=0;
+        stack.push(neighbor);
+      }
+    }
+    const width=maxX-minX+1, height=maxY-minY+1;
+    const centerX=(minX+maxX+1)/2, centerY=(minY+maxY+1)/2;
+    const coverage=count/(width*height);
+    if (width<size*.042 || width>size*.35 || height<size*.045 || height>size*.30 ||
+        width/height<.57 || width/height>2.05 || coverage<.32 || centerY>top+size*.59) continue;
+    const rank = Math.exp(-(((centerY-top-size*.26)/(size*.27))**2)) *
+      Math.exp(-(((centerX-bodyX)/(size*.43))**2)) *
+      Math.exp(-(Math.log(height/(size*.12))**2)) * coverage;
+    if (rank>score) {
+      runnerUp=score;
+      score=rank;
+      best=[centerX/w, (centerY-height*.16)/h, width];
+    } else runnerUp=Math.max(runnerUp,rank);
+  }
+  return score>.22 && score>runnerUp*1.12 ? best : null;
+}
 function inferCrop(img) {
   if (cropCache.has(img)) return cropCache.get(img);
   const input = document.createElement('canvas');
-  const scale = 136 / Math.max(img.naturalWidth,img.naturalHeight);
+  const scale = 256 / Math.max(img.naturalWidth,img.naturalHeight);
   input.width = Math.max(1,Math.round(img.naturalWidth * scale));
   input.height = Math.max(1,Math.round(img.naturalHeight * scale));
   const mask = input.getContext('2d',{willReadFrequently:true});
@@ -142,7 +190,12 @@ function inferCrop(img) {
       weighted += (x+.5) * weight;
     }
   }
-  const crop = [total ? weighted/total/w : .5, (focusY+.5)/h, Math.min(3.2,1.56*h/(bottom-top))];
+  const bodyX = total ? weighted/total : w*.5;
+  const face = faceCandidate(data,w,h,top,bottom,bodyX);
+  const baseZoom = 1.43*h/(bottom-top);
+  const crop = face
+    ? [face[0],face[1],Math.min(2.4,baseZoom,170*h/(1080*1.07*face[2]))]
+    : [bodyX/w,(focusY+.5)/h,Math.min(1.48,baseZoom*.78)];
   cropCache.set(img,crop);
   return crop;
 }
@@ -216,11 +269,13 @@ async function paint() {
     if (epoch !== paintVersion) return;
     ctx.save();
     ctx.fillStyle = '#140917b8';
-    ctx.fillRect(1748,1051,172,29);
+    const site = 'https://myakku.github.io/genshin-favorites/';
+    ctx.font = '600 23px system-ui';
+    const width = Math.ceil(ctx.measureText(site).width) + 32;
+    ctx.fillRect(1920-width,1042,width,38);
     ctx.fillStyle = '#fff5e3';
-    ctx.font = '15px system-ui';
     ctx.textAlign = 'right';
-    ctx.fillText('© HoYoverse · Fan work',1909,1071);
+    ctx.fillText(site,1904,1068);
     ctx.restore();
     missing = results.filter(Boolean);
     ready = true;
@@ -313,6 +368,7 @@ function localize() {
   $('search').placeholder=t().search;
   $('elements').setAttribute('aria-label',t().filter);
   canvas.setAttribute('aria-label',t().preview);
+  $('source').href = 'https://genshin.hoyoverse.com/' + lang + '/character/mondstadt?char=0';
   document.querySelectorAll('[data-lang]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===lang)));
   renderPicker();
   paint();
