@@ -30,6 +30,12 @@ const copy = {
 const $ = id => document.getElementById(id);
 const canvas = $('poster');
 const ctx = canvas.getContext('2d');
+const artLayer = document.createElement('canvas');
+artLayer.width = canvas.width;
+artLayer.height = canvas.height;
+const artContext = artLayer.getContext('2d',{willReadFrequently:true});
+const luminance = new Float32Array(canvas.width*canvas.height);
+const layout = {margin:21,gap:12,top:21,height:1010,radius:31};
 const key = 'genshin-favorites-v1';
 let saved;
 try { saved = JSON.parse(localStorage.getItem(key)); } catch {}
@@ -203,18 +209,57 @@ function inferCrop(img) {
   cropCache.set(img,crop);
   return crop;
 }
-function drawPanel(index, bg, art, icon) {
+function panelBounds(index,count) {
+  const size=(canvas.width-2*layout.margin+layout.gap)/count;
+  const x=Math.round(layout.margin+index*size);
+  const end=Math.round(layout.margin+(index+1)*size)-layout.gap;
+  return {x,width:end-x};
+}
+
+function drawCharacter(image,x,y,scale,width) {
+  const height=layout.height;
+  artContext.clearRect(0,0,width,height);
+  artContext.imageSmoothingQuality='high';
+  artContext.drawImage(image,x,y,image.naturalWidth*scale,image.naturalHeight*scale);
+  const frame=artContext.getImageData(0,0,width,height);
+  const pixels=frame.data;
+  const count=width*height;
+  for(let i=0,p=0;i<count;i++,p+=4) {
+    luminance[i]=.2126*pixels[p]+.7152*pixels[p+1]+.0722*pixels[p+2];
+  }
+  for(let i=0,p=0;i<count;i++,p+=4) {
+    if(!pixels[p+3]) continue;
+    const light=luminance[i];
+    let detail=0;
+    if(i>=width && i<count-width && i%width!==0 && i%width!==width-1) {
+      // Ignore transparent neighbors so the PNG silhouette does not pick up a halo.
+      detail=((light-luminance[i-1])*pixels[p-1]+(light-luminance[i+1])*pixels[p+7]+
+        (light-luminance[i-width])*pixels[p-width*4+3]+(light-luminance[i+width])*pixels[p+width*4+3]) / 1020;
+      detail=Math.max(-9,Math.min(9,detail*.21));
+    }
+    for(let c=0;c<3;c++) pixels[p+c]=light+(pixels[p+c]-light)*1.08+detail;
+  }
+  artContext.putImageData(frame,0,0);
+}
+
+function drawPanel(index, art, icon) {
   const [id,,, color] = panels()[index];
   const count = panels().length;
-  const start = Math.round(index*1920/count);
-  const width = Math.round((index+1)*1920/count)-start;
+  const {x:start,width} = panelBounds(index,count);
   ctx.save();
   ctx.beginPath();
-  ctx.rect(start,0,width,1080);
+  ctx.roundRect(start,layout.top,width,layout.height,layout.radius);
   ctx.clip();
-  ctx.fillStyle = color;
-  ctx.fillRect(start,0,width,1080);
-  if (bg) ctx.drawImage(bg,start,0,width,1080);
+  ctx.fillStyle = '#191921';
+  ctx.fillRect(start,layout.top,width,layout.height);
+  const background = ctx.createLinearGradient(0,layout.top,0,layout.top+layout.height);
+  background.addColorStop(0,'#1b202c');
+  background.addColorStop(.54,color);
+  background.addColorStop(1,'#181721');
+  ctx.globalAlpha = .31;
+  ctx.fillStyle = background;
+  ctx.fillRect(start,layout.top,width,layout.height);
+  ctx.globalAlpha = 1;
 
   const character = byId.get(selection[id]);
   if (art) {
@@ -224,8 +269,9 @@ function drawPanel(index, bg, art, icon) {
     const scale = 1080*zoom*1.07*zoomPercent/100/image.naturalHeight;
     ctx.shadowColor = '#140a2566';
     ctx.shadowBlur = 20;
-    ctx.drawImage(image,start+width*.5+panX-image.naturalWidth*scale*x,
-      635+panY-image.naturalHeight*scale*y,image.naturalWidth*scale,image.naturalHeight*scale);
+    drawCharacter(image,width*.5+panX-image.naturalWidth*scale*x,
+      635+panY-image.naturalHeight*scale*y-layout.top,scale,width);
+    ctx.drawImage(artLayer,0,0,width,layout.height,start,layout.top,width,layout.height);
     ctx.shadowBlur = 0;
   } else {
     ctx.fillStyle = '#100a2680';
@@ -280,27 +326,25 @@ async function paint() {
   const epoch = ++paintVersion;
   ready = false;
   updateStatus();
-  await Promise.all(panels().map(async ([id],index) => {
+  await Promise.all(panels().map(async ([id]) => {
     const character = byId.get(selection[id]);
-    const [bg,art,icon] = await Promise.all([
-      imageFrom('assets/'+id+'.svg').catch(()=>null),custom.get(id) ?? (character ? resolveArt(character) : null), loadBadge(id)
+    const [art,icon] = await Promise.all([
+      custom.get(id) ?? (character ? resolveArt(character) : null), loadBadge(id)
     ]);
-    if (epoch !== paintVersion) return null;
-    drawPanel(index,bg,art,icon);
-    return character && !art ? character : null;
+    return {art,icon,character};
   })).then(results => {
     if (epoch !== paintVersion) return;
+    ctx.fillStyle = '#14131c';
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+    results.forEach(({art,icon},index)=>drawPanel(index,art,icon));
     ctx.save();
-    ctx.fillStyle = '#140917b8';
     const site = 'https://myakku.github.io/genshin-favorites/';
     ctx.font = '600 23px system-ui';
-    const width = Math.ceil(ctx.measureText(site).width) + 32;
-    ctx.fillRect(1920-width,1042,width,38);
     ctx.fillStyle = '#fff5e3';
     ctx.textAlign = 'right';
-    ctx.fillText(site,1904,1068);
+    ctx.fillText(site,canvas.width-layout.margin,1064);
     ctx.restore();
-    missing = results.filter(Boolean);
+    missing = results.flatMap(({character,art})=>character && !art ? [character] : []);
     ready = true;
     updateStatus();
   });
@@ -336,8 +380,15 @@ function panelButton([id,,,color],preview) {
 function renderPicker() {
   renderCropControls();
   $('elements').replaceChildren(...panels().map(panel=>panelButton(panel,false)));
-  $('preview-controls').replaceChildren(...panels().map(panel=>panelButton(panel,true)));
-  $('preview-controls').style.setProperty('--panel-count',panels().length);
+  $('preview-controls').replaceChildren(...panels().map((panel,index,all)=>{
+    const button=panelButton(panel,true);
+    const {x,width}=panelBounds(index,all.length);
+    button.style.left=100*x/canvas.width+'%';
+    button.style.width=100*width/canvas.width+'%';
+    button.style.top=100*layout.top/canvas.height+'%';
+    button.style.height=100*layout.height/canvas.height+'%';
+    return button;
+  }));
   const available = catalog.filter(character=>belongs(character,mode,active));
   $('picker-detail').textContent = t().detail(panelName(active),available.length);
   $('clear').disabled = !selection[active];
