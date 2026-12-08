@@ -2,12 +2,14 @@
 
 const modes = globalThis.GENSHIN_MODES;
 const catalog = globalThis.GENSHIN_CATALOG.characters;
+const outfits = globalThis.GENSHIN_OUTFITS ?? {};
 const byId = new Map(catalog.map(character => [character.id, character]));
 const copy = {
   ru:{
     subtitle:'Собери подборку любимых персонажей.', modeLabel:'Раздел коллажа', categoryLabel:'Категории',
     download:'Скачать PNG', picker:'Выбери персонажа', search:'Поиск по имени',
     filter:'Стихии', empty:'Никого не найдено.', upload:'Загрузить свой арт', clear:'Очистить панель',
+    outfit:'Сплэш-арт', original:'Оригинал', customArt:'Загруженное изображение',
     legal:'Неофициальный фан-проект. Персонажи и арты © HoYoverse.',
     loading:'Загружаем арты…', failed:'Не загрузился арт', error:'Ошибка создания PNG.',
     readError:'Не удалось открыть изображение. Выбери PNG или WebP.', uploaded:'Свой арт действует до перезагрузки.',
@@ -19,6 +21,7 @@ const copy = {
     subtitle:'Build a collage of your favorite characters.', modeLabel:'Collage mode', categoryLabel:'Categories',
     download:'Download PNG', picker:'Choose a character', search:'Search by name',
     filter:'Elements', empty:'No characters found.', upload:'Upload your own art', clear:'Clear panel',
+    outfit:'Splash art', original:'Original', customArt:'Uploaded image',
     legal:'Unofficial fan project. Characters and artwork © HoYoverse.',
     loading:'Loading artwork…', failed:'Artwork unavailable', error:'Could not create the PNG.',
     readError:'Could not open the image. Choose a PNG or WebP.', uploaded:'Custom art lasts until you reload.',
@@ -52,6 +55,8 @@ const selection = Object.fromEntries(Object.entries(modes).flatMap(([type,{panel
 }))); 
 const adjustments = saved?.adjustments && typeof saved.adjustments === 'object' && !Array.isArray(saved.adjustments)
   ? saved.adjustments : {};
+const outfitSelections = saved?.outfitSelections && typeof saved.outfitSelections==='object' && !Array.isArray(saved.outfitSelections)
+  ? saved.outfitSelections : {};
 const cropInputs = ['crop-x','crop-y','crop-zoom'].map($);
 const autoFrame = [0,0,100];
 const custom = new Map();
@@ -74,10 +79,32 @@ const characterName = character => character?.[lang] ?? '';
 const matchName = value => value.toLocaleLowerCase().normalize('NFKC').replaceAll('ё','е');
 
 function persist() {
-  try { localStorage.setItem(key,JSON.stringify({lang,mode,active,activeByMode,selection,adjustments})); } catch {}
+  try { localStorage.setItem(key,JSON.stringify({lang,mode,active,activeByMode,selection,adjustments,outfitSelections})); } catch {}
 }
-function cropKey(element) {
-  return element + ':' + selection[element];
+function characterKey(panel) {
+  return panel + ':' + selection[panel];
+}
+function selectedOutfit(panel) {
+  return outfits[selection[panel]]?.find(outfit=>outfit.id===outfitSelections[characterKey(panel)]);
+}
+function cropKey(panel) {
+  const outfit = selectedOutfit(panel);
+  const base = characterKey(panel);
+  return outfit ? base+':'+outfit.id : base;
+}
+function renderOutfitControl() {
+  const variants = outfits[selection[active]] ?? [];
+  const uploaded = custom.has(active);
+  $('outfit-control').hidden = !variants.length && !uploaded;
+  $('outfit-label').textContent = t().outfit;
+  const select = $('outfit');
+  select.replaceChildren(new Option(t().original,''),...variants.map(outfit=>new Option(outfit[lang],outfit.id)));
+  if (uploaded) {
+    const option = new Option(t().customArt,'custom');
+    option.disabled = true;
+    select.add(option);
+  }
+  select.value = uploaded ? 'custom' : selectedOutfit(active)?.id ?? '';
 }
 function adjustment(element) {
   const values = adjustments[cropKey(element)];
@@ -88,6 +115,7 @@ function adjustment(element) {
   });
 }
 function renderCropControls() {
+  renderOutfitControl();
   const character = byId.get(selection[active]);
   $('crop-title').textContent = t().crop + ' · ' + (character ? characterName(character) : panelName(active));
   $('crop-fields').disabled = !character;
@@ -115,7 +143,10 @@ function imageFrom(src) {
   }
   return imageCache.get(src);
 }
-async function resolveArt(character) {
+async function resolveArt(character,outfit) {
+  if (outfit) {
+    try { return {image:await imageFrom(outfit.path)}; } catch { return null; }
+  }
   for (const [index,src] of character.art.entries()) {
     try {
       const image = await imageFrom(src);
@@ -337,7 +368,7 @@ async function paint() {
   await Promise.all(panels().map(async ([id]) => {
     const character = byId.get(selection[id]);
     const [art,icon] = await Promise.all([
-      custom.get(id) ?? (character ? resolveArt(character) : null), loadBadge(id)
+      custom.get(id) ?? (character ? resolveArt(character,selectedOutfit(id)) : null), loadBadge(id)
     ]);
     return {art,icon,character};
   })).then(results => {
@@ -487,6 +518,17 @@ function loadBadge(id) {
   return imageFrom('assets/'+folder+'/'+id+'.'+format).catch(()=>null);
 }
 $('search').addEventListener('input',renderPicker);
+$('outfit').onchange=()=>{
+  const value = $('outfit').value;
+  if (value==='custom') return;
+  custom.delete(active);
+  if (value) outfitSelections[characterKey(active)] = value;
+  else delete outfitSelections[characterKey(active)];
+  actionMessage='';
+  persist();
+  renderCropControls();
+  paint();
+};
 for (const input of cropInputs) {
   input.addEventListener('input',()=>{
     if (!selection[active]) return;
@@ -518,15 +560,17 @@ $('file').onchange=async ()=>{
   if (!file) return;
   const id = active;
   const selected = selection[id];
+  const outfit = selectedOutfit(id);
   const uploadMode = mode;
   const url = URL.createObjectURL(file);
   try {
     if (!['image/png','image/webp'].includes(file.type)) throw new Error('Unsupported art');
     const image = await imageFrom(url);
-    if (selection[id]!==selected) return;
+    if (selection[id]!==selected || selectedOutfit(id)!==outfit) return;
     custom.set(id,{image});
     if (uploadMode===mode) {
       actionMessage='uploaded';
+      renderOutfitControl();
       paint();
     }
   } catch {

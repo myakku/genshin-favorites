@@ -40,3 +40,4 @@ input[type=search]{max-width:100%;padding:8px 10px;border:1px solid var(--border
 .project-nav .brand,.game-version{white-space:nowrap}
 .languages{flex:none}
 .game-version{font-variant-numeric:tabular-nums}
+.outfit-control{padding:4px 13px 10px;max-width:380px}.outfit-control select{width:100%;min-width:0;background:var(--page);border:1px solid var(--border);border-radius:8px;color:var(--text);font:inherit;padding:7px 9px}.outfit-control[hidden]{display:none}

@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="style.css">
 <script defer src="assets/catalog.js"></script>
 <script defer src="assets/modes.js"></script>
+<script defer src="assets/outfits.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
@@ -28,6 +29,7 @@
 </section>
 <details class="crop-controls" id="crop-controls" open>
 <summary id="crop-title"></summary>
+<label class="outfit-control" id="outfit-control" hidden><span id="outfit-label"></span><select id="outfit"></select></label>
 <fieldset id="crop-fields">
 <label><span id="crop-x-label"></span><input id="crop-x" type="range" min="-280" max="280" step="4" value="0"></label>
 <label><span id="crop-y-label"></span><input id="crop-y" type="range" min="-320" max="320" step="4" value="0"></label>
