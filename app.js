@@ -98,7 +98,8 @@ function renderOutfitControl() {
   $('outfit-control').hidden = !variants.length && !uploaded;
   $('outfit-label').textContent = t().outfit;
   const select = $('outfit');
-  select.replaceChildren(new Option(t().original,''),...variants.map(outfit=>new Option(outfit[lang],outfit.id)));
+  const originalLabel = selection[active] === 'varesa' ? (lang === 'ru' ? 'С маской' : 'With mask') : t().original;
+  select.replaceChildren(new Option(originalLabel,''),...variants.map(outfit=>new Option(outfit[lang],outfit.id)));
   if (uploaded) {
     const option = new Option(t().customArt,'custom');
     option.disabled = true;

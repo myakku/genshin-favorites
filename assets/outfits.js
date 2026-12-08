@@ -386,5 +386,18 @@ globalThis.GENSHIN_OUTFITS = {
         1.82
       ]
     }
+  ],
+  "varesa": [
+    {
+      "id": "unmasked",
+      "en": "Without mask",
+      "ru": "Без маски",
+      "path": "assets/outfits/varesa-unmasked.webp",
+      "crop": [
+        0.601,
+        0.46,
+        0.66
+      ]
+    }
   ]
 };
