@@ -145,7 +145,7 @@ function imageFrom(src) {
 }
 async function resolveArt(character,outfit) {
   if (outfit) {
-    try { return {image:await imageFrom(outfit.path)}; } catch { return null; }
+    try { return {image:await imageFrom(outfit.path),override:outfit.crop}; } catch { return null; }
   }
   for (const [index,src] of character.art.entries()) {
     try {

@@ -4,7 +4,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "asheavenandeartharemadeanewaether",
       "en": "As Heaven and Earth Are Made Anew",
       "ru": "И заново сотворены небо и земля",
-      "path": "assets/outfits/asheavenandeartharemadeanewaether.png"
+      "path": "assets/outfits/asheavenandeartharemadeanewaether.png",
+      "crop": [
+        0.504,
+        0.192,
+        1.52
+      ]
     }
   ],
   "amber": [
@@ -12,7 +17,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "100outrider",
       "en": "100% Outrider",
       "ru": "Скаут на все сто",
-      "path": "assets/outfits/100outrider.png"
+      "path": "assets/outfits/100outrider.png",
+      "crop": [
+        0.484,
+        0.352,
+        2.1
+      ]
     }
   ],
   "barbara": [
@@ -20,7 +30,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "summertimesparkle",
       "en": "Summertime Sparkle",
       "ru": "Летний блеск",
-      "path": "assets/outfits/summertimesparkle.png"
+      "path": "assets/outfits/summertimesparkle.png",
+      "crop": [
+        0.512,
+        0.28,
+        1.75
+      ]
     }
   ],
   "bennett": [
@@ -28,7 +43,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "adventuresinblazinghue",
       "en": "Adventures in Blazing Hue",
       "ru": "Пылающие приключения",
-      "path": "assets/outfits/adventuresinblazinghue.png"
+      "path": "assets/outfits/adventuresinblazinghue.png",
+      "crop": [
+        0.512,
+        0.312,
+        1.88
+      ]
     }
   ],
   "charlotte": [
@@ -36,7 +56,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "hurlockvariations",
       "en": "Hurlock Variations",
       "ru": "Вариации Харлока",
-      "path": "assets/outfits/hurlockvariations.png"
+      "path": "assets/outfits/hurlockvariations.png",
+      "crop": [
+        0.484,
+        0.272,
+        2.05
+      ]
     }
   ],
   "citlali": [
@@ -44,7 +69,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "whispersofstarsandsmoke",
       "en": "Whispers of Stars and Smoke",
       "ru": "Шёпот звёзд и дыма",
-      "path": "assets/outfits/whispersofstarsandsmoke.png"
+      "path": "assets/outfits/whispersofstarsandsmoke.png",
+      "crop": [
+        0.418,
+        0.376,
+        1.96
+      ]
     }
   ],
   "diluc": [
@@ -52,7 +82,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "reddeadofnight",
       "en": "Red Dead of Night",
       "ru": "Алая ночь",
-      "path": "assets/outfits/reddeadofnight.png"
+      "path": "assets/outfits/reddeadofnight.png",
+      "crop": [
+        0.496,
+        0.216,
+        2
+      ]
     }
   ],
   "durin": [
@@ -60,7 +95,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "towardthedistanthorizon",
       "en": "Toward the Distant Horizon",
       "ru": "К дальним горизонтам",
-      "path": "assets/outfits/towardthedistanthorizon.png"
+      "path": "assets/outfits/towardthedistanthorizon.png",
+      "crop": [
+        0.5,
+        0.224,
+        2.02
+      ]
     }
   ],
   "fischl": [
@@ -68,7 +108,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "einimmernachtstraum",
       "en": "Ein Immernachtstraum",
       "ru": "Сон вечной ночи",
-      "path": "assets/outfits/einimmernachtstraum.png"
+      "path": "assets/outfits/einimmernachtstraum.png",
+      "crop": [
+        0.504,
+        0.224,
+        1.88
+      ]
     }
   ],
   "ganyu": [
@@ -76,7 +121,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "twilightblossom",
       "en": "Twilight Blossom",
       "ru": "Цветок сумрака",
-      "path": "assets/outfits/twilightblossom.png"
+      "path": "assets/outfits/twilightblossom.png",
+      "crop": [
+        0.508,
+        0.288,
+        2.05
+      ]
     }
   ],
   "hutao": [
@@ -84,7 +134,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "cherriessnowladen",
       "en": "Cherries Snow-Laden",
       "ru": "Вишни под снегом",
-      "path": "assets/outfits/cherriessnowladen.png"
+      "path": "assets/outfits/cherriessnowladen.png",
+      "crop": [
+        0.508,
+        0.344,
+        1.95
+      ]
     }
   ],
   "jean": [
@@ -92,13 +147,23 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "gunnhildrslegacy",
       "en": "Gunnhildr's Legacy",
       "ru": "Наследие Гуннхильдр",
-      "path": "assets/outfits/gunnhildrslegacy.png"
+      "path": "assets/outfits/gunnhildrslegacy.png",
+      "crop": [
+        0.5,
+        0.224,
+        1.82
+      ]
     },
     {
       "id": "seabreezedandelion",
       "en": "Sea Breeze Dandelion",
       "ru": "Сон морского бриза",
-      "path": "assets/outfits/seabreezedandelion.png"
+      "path": "assets/outfits/seabreezedandelion.png",
+      "crop": [
+        0.508,
+        0.224,
+        1.75
+      ]
     }
   ],
   "kaeya": [
@@ -106,7 +171,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "sailwindshadow",
       "en": "Sailwind Shadow",
       "ru": "Тень ветра в парусах",
-      "path": "assets/outfits/sailwindshadow.png"
+      "path": "assets/outfits/sailwindshadow.png",
+      "crop": [
+        0.5,
+        0.328,
+        2.06
+      ]
     }
   ],
   "kamisatoayaka": [
@@ -114,7 +184,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "springbloommissive",
       "en": "Springbloom Missive",
       "ru": "Послание весеннего цветения",
-      "path": "assets/outfits/springbloommissive.png"
+      "path": "assets/outfits/springbloommissive.png",
+      "crop": [
+        0.472,
+        0.336,
+        2.03
+      ]
     }
   ],
   "keqing": [
@@ -122,7 +197,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "opulentsplendor",
       "en": "Opulent Splendor",
       "ru": "Яркая лёгкость",
-      "path": "assets/outfits/opulentsplendor.png"
+      "path": "assets/outfits/opulentsplendor.png",
+      "crop": [
+        0.5,
+        0.256,
+        2.14
+      ]
     }
   ],
   "kirara": [
@@ -130,7 +210,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "phantominboots",
       "en": "Phantom in Boots",
       "ru": "Призрак в сапогах",
-      "path": "assets/outfits/phantominboots.png"
+      "path": "assets/outfits/phantominboots.png",
+      "crop": [
+        0.492,
+        0.28,
+        1.9
+      ]
     }
   ],
   "klee": [
@@ -138,7 +223,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "blossomingstarlight",
       "en": "Blossoming Starlight",
       "ru": "Цветущий свет звёзд",
-      "path": "assets/outfits/blossomingstarlight.png"
+      "path": "assets/outfits/blossomingstarlight.png",
+      "crop": [
+        0.48,
+        0.424,
+        1.9
+      ]
     }
   ],
   "lisa": [
@@ -146,7 +236,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "asobriquetundershade",
       "en": "A Sobriquet Under Shade",
       "ru": "Инкогнито в тени листвы",
-      "path": "assets/outfits/asobriquetundershade.png"
+      "path": "assets/outfits/asobriquetundershade.png",
+      "crop": [
+        0.556,
+        0.312,
+        2.03
+      ]
     }
   ],
   "lumine": [
@@ -154,7 +249,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "asheavenandeartharemadeanewlumine",
       "en": "As Heaven and Earth Are Made Anew",
       "ru": "И заново сотворены небо и земля",
-      "path": "assets/outfits/asheavenandeartharemadeanewlumine.png"
+      "path": "assets/outfits/asheavenandeartharemadeanewlumine.png",
+      "crop": [
+        0.5,
+        0.248,
+        1.62
+      ]
     }
   ],
   "mona": [
@@ -162,7 +262,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "pactofstarsandmoon",
       "en": "Pact of Stars and Moon",
       "ru": "Встреча звёзд и луны",
-      "path": "assets/outfits/pactofstarsandmoon.png"
+      "path": "assets/outfits/pactofstarsandmoon.png",
+      "crop": [
+        0.508,
+        0.296,
+        1.85
+      ]
     }
   ],
   "neuvillette": [
@@ -170,7 +275,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "melusentgift",
       "en": "Melusent Gift",
       "ru": "Подарок мелюзин",
-      "path": "assets/outfits/melusentgift.png"
+      "path": "assets/outfits/melusentgift.png",
+      "crop": [
+        0.516,
+        0.208,
+        1.89
+      ]
     }
   ],
   "nilou": [
@@ -178,7 +288,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "breezeofsabaa",
       "en": "Breeze of Sabaa",
       "ru": "Дыхание Сабаа",
-      "path": "assets/outfits/breezeofsabaa.png"
+      "path": "assets/outfits/breezeofsabaa.png",
+      "crop": [
+        0.528,
+        0.296,
+        1.95
+      ]
     }
   ],
   "ningguang": [
@@ -186,7 +301,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "orchidseveninggown",
       "en": "Orchid's Evening Gown",
       "ru": "Флёр орхидеи",
-      "path": "assets/outfits/orchidseveninggown.png"
+      "path": "assets/outfits/orchidseveninggown.png",
+      "crop": [
+        0.508,
+        0.248,
+        2.02
+      ]
     }
   ],
   "rosaria": [
@@ -194,7 +314,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "tothechurchsfreespirit",
       "en": "To the Church's Free Spirit",
       "ru": "За вольный дух церкви",
-      "path": "assets/outfits/tothechurchsfreespirit.png"
+      "path": "assets/outfits/tothechurchsfreespirit.png",
+      "crop": [
+        0.488,
+        0.232,
+        1.98
+      ]
     }
   ],
   "shenhe": [
@@ -202,7 +327,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "frostflowerdew",
       "en": "Frostflower Dew",
       "ru": "Росы морозных цветов",
-      "path": "assets/outfits/frostflowerdew.png"
+      "path": "assets/outfits/frostflowerdew.png",
+      "crop": [
+        0.476,
+        0.288,
+        1.95
+      ]
     }
   ],
   "xiangling": [
@@ -210,7 +340,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "newyearscheer",
       "en": "New Year's Cheer",
       "ru": "Новогоднее веселье",
-      "path": "assets/outfits/newyearscheer.png"
+      "path": "assets/outfits/newyearscheer.png",
+      "crop": [
+        0.488,
+        0.248,
+        1.98
+      ]
     }
   ],
   "xingqiu": [
@@ -218,7 +353,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "bamboorain",
       "en": "Bamboo Rain",
       "ru": "Бамбуковый дождь",
-      "path": "assets/outfits/bamboorain.png"
+      "path": "assets/outfits/bamboorain.png",
+      "crop": [
+        0.464,
+        0.304,
+        1.95
+      ]
     }
   ],
   "yaoyao": [
@@ -226,7 +366,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "rainlitbambooreverie",
       "en": "Rainlit Bamboo Reverie",
       "ru": "Бамбуковые грёзы в дождь",
-      "path": "assets/outfits/rainlitbambooreverie.png"
+      "path": "assets/outfits/rainlitbambooreverie.png",
+      "crop": [
+        0.5,
+        0.368,
+        1.9
+      ]
     }
   ],
   "yelan": [
@@ -234,7 +379,12 @@ globalThis.GENSHIN_OUTFITS = {
       "id": "tranquilbanquet",
       "en": "Tranquil Banquet",
       "ru": "Банкет безмятежности",
-      "path": "assets/outfits/tranquilbanquet.png"
+      "path": "assets/outfits/tranquilbanquet.png",
+      "crop": [
+        0.546,
+        0.265,
+        1.82
+      ]
     }
   ]
 };
