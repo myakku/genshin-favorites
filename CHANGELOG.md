@@ -2,6 +2,12 @@
 
 This records the local project history reconstructed from the development conversation and the current source. Dates are approximate where several changes were delivered together. Prepared updates were handed to the owner for manual upload; an entry does not independently confirm a public deployment.
 
+## 2026-12-12 — WebP portrait optimization
+
+- Converted all 126 character portraits to WebP quality 95, retaining the original PNGs locally. The portrait files shrank from 4.58 MB to 3.63 MB (20.7% smaller).
+- All 126 WebPs decoded with identical dimensions and alpha; original PNG hashes match. The catalog generator and conversion script now prefer WebP for both art and portraits. Character metadata, crop values and other assets are unchanged.
+- Verified all seven element grids use local .webp portrait paths, all three modes, outfit switching and PNG encoding in a local Edge fixture. Publication of this portrait update is not yet verified.
+
 ## 2026-12-12 — WebP quality 95 optimization
 
 - Converted the 126 active original splash PNGs and 30 active alternate PNGs to local WebP at quality 95. Kept the existing owner-supplied unmasked Varesa WebP unchanged. All 157 active art paths now use WebP; portraits and category icons retain their original formats.

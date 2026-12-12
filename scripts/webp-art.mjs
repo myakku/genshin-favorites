@@ -9,11 +9,11 @@ import '../assets/outfits.js';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const browser = process.env.WEBP_BROWSER || 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const originals = [...new Set([
-  ...GENSHIN_CATALOG.characters.flatMap(character => character.art.filter(path => path.startsWith('assets/'))),
+  ...GENSHIN_CATALOG.characters.flatMap(character => [...character.art, ...character.icons].filter(path => path.startsWith('assets/'))),
   ...Object.values(GENSHIN_OUTFITS).flat().map(outfit => outfit.path)
 ])].filter(path => path.endsWith('.png') && !existsSync(resolve(root,path.replace(/\.png$/,'.webp'))));
 const quality = 0.95;
-const batchSize = 8;
+const batchSize = 24;
 const temporary = mkdtempSync(join(tmpdir(), 'genshin-webp-'));
 
 function convert(batch, offset) {

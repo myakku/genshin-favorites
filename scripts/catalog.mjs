@@ -17,7 +17,7 @@ const guesses = {mitya:'Mitya', valeriy:'Valeriy'};
 const catalog = [];
 
 async function local(id, type, folder) {
-  const extensions = type === 'art' ? ['webp','png'] : ['png'];
+  const extensions = ['webp','png'];
   for (const extension of extensions) {
     const path = 'assets/' + folder + '/' + id + '-' + type + '.' + extension;
     try {

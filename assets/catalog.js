@@ -23,7 +23,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_PlayerBoy.png"
       ],
       "icons": [
-        "assets/characters/aether-icon.png",
+        "assets/characters/aether-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerBoy.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Traveler_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_PlayerBoy.png"
@@ -49,7 +49,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aino.png"
       ],
       "icons": [
-        "assets/characters/aino-icon.png",
+        "assets/characters/aino-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aino.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/09/4e58c851d6c947865026faa168db83bd_3944254802105067377.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Aino.png"
@@ -75,7 +75,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Albedo.png"
       ],
       "icons": [
-        "assets/characters/albedo-icon.png",
+        "assets/characters/albedo-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Albedo.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Albedo_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Albedo.png"
@@ -96,7 +96,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alhatham.png"
       ],
       "icons": [
-        "assets/characters/alhaitham-icon.png",
+        "assets/characters/alhaitham-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alhatham.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/15/35428890/25249dd20b86c775fb35bdbbd805d9ec_8879881358376735994.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Alhatham.png"
@@ -117,7 +117,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aloy.png"
       ],
       "icons": [
-        "assets/characters/aloy-icon.png",
+        "assets/characters/aloy-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aloy.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/11/19/80830045/1fb2086af3c7933af37eda1ff9084317_163049704110308134.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Aloy.png"
@@ -138,7 +138,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alyosha.png"
       ],
       "icons": [
-        "assets/characters/alyosha-icon.png",
+        "assets/characters/alyosha-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alyosha.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/07/b866d5fd9adbd2f66874e54208db1107_7133689933484329253.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Alyosha.png"
@@ -159,7 +159,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ambor.png"
       ],
       "icons": [
-        "assets/characters/amber-icon.png",
+        "assets/characters/amber-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ambor.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Amber_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ambor.png"
@@ -185,7 +185,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Itto.png"
       ],
       "icons": [
-        "assets/characters/aratakiitto-icon.png",
+        "assets/characters/aratakiitto-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Itto.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Arataki Itto_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Itto.png"
@@ -206,7 +206,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Arlecchino.png"
       ],
       "icons": [
-        "assets/characters/arlecchino-icon.png",
+        "assets/characters/arlecchino-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Arlecchino.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/04/22/35428890/672e65470bfd14b664596c2a7f7eaaf8_7046130387894981792.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Arlecchino.png"
@@ -232,7 +232,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Baizhuer.png"
       ],
       "icons": [
-        "assets/characters/baizhu-icon.png",
+        "assets/characters/baizhu-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Baizhuer.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/02/35428890/05599650d7f42e1c4adde373de6b297d_8001303176243726128.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Baizhuer.png"
@@ -253,7 +253,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Barbara.png"
       ],
       "icons": [
-        "assets/characters/barbara-icon.png",
+        "assets/characters/barbara-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Barbara.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Barbara_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Barbara.png"
@@ -279,7 +279,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Beidou.png"
       ],
       "icons": [
-        "assets/characters/beidou-icon.png",
+        "assets/characters/beidou-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Beidou.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Beidou_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Beidou.png"
@@ -305,7 +305,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Bennett.png"
       ],
       "icons": [
-        "assets/characters/bennett-icon.png",
+        "assets/characters/bennett-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Bennett.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Bennett_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Bennett.png"
@@ -331,7 +331,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Candace.png"
       ],
       "icons": [
-        "assets/characters/candace-icon.png",
+        "assets/characters/candace-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Candace.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/28/77454259/2f43da4ece9eabfbde6ec2fcc81b3bff_6412967003441390014.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Candace.png"
@@ -357,7 +357,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Charlotte.png"
       ],
       "icons": [
-        "assets/characters/charlotte-icon.png",
+        "assets/characters/charlotte-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Charlotte.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/06/35428890/7bbbff3f35661a93b5091b1f17fae6c0_6927814687713967999.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Charlotte.png"
@@ -378,7 +378,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chasca.png"
       ],
       "icons": [
-        "assets/characters/chasca-icon.png",
+        "assets/characters/chasca-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chasca.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/11/18/abe1192cc7aad45f6b273478dd5fa88a_4799372826012752249.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chasca.png"
@@ -399,7 +399,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chevreuse.png"
       ],
       "icons": [
-        "assets/characters/chevreuse-icon.png",
+        "assets/characters/chevreuse-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chevreuse.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/01/09/35428890/a846729f31f16a987a8696466ebabcc0_6857330048220230431.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chevreuse.png"
@@ -425,7 +425,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chiori.png"
       ],
       "icons": [
-        "assets/characters/chiori-icon.png",
+        "assets/characters/chiori-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chiori.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/03/11/35428890/5470f90694af13476e49be7b8346e2b1_5366587928381003654.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chiori.png"
@@ -446,7 +446,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chongyun.png"
       ],
       "icons": [
-        "assets/characters/chongyun-icon.png",
+        "assets/characters/chongyun-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chongyun.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Chongyun_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chongyun.png"
@@ -467,7 +467,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Citlali.png"
       ],
       "icons": [
-        "assets/characters/citlali-icon.png",
+        "assets/characters/citlali-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Citlali.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/27/c4ab2530bb8bbe3c0e811684f97ec124_6688582217610741079.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Citlali.png"
@@ -488,7 +488,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Clorinde.png"
       ],
       "icons": [
-        "assets/characters/clorinde-icon.png",
+        "assets/characters/clorinde-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Clorinde.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/04/35428890/770a66030815971c697ab81bc5436329_1296341861352728851.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Clorinde.png"
@@ -514,7 +514,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Collei.png"
       ],
       "icons": [
-        "assets/characters/collei-icon.png",
+        "assets/characters/collei-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Collei.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/08/24/194600931/37a18b6b6865c59063003a9380f08225_7758071773430345954.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Collei.png"
@@ -540,7 +540,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Columbina.png"
       ],
       "icons": [
-        "assets/characters/columbina-icon.png",
+        "assets/characters/columbina-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Columbina.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Columbina.png"
@@ -566,7 +566,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Cyno.png"
       ],
       "icons": [
-        "assets/characters/cyno-icon.png",
+        "assets/characters/cyno-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Cyno.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/28/77454259/e09e2bda5e022611fad0dea1bb6518bb_6757667565719577204.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Cyno.png"
@@ -587,7 +587,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dahlia.png"
       ],
       "icons": [
-        "assets/characters/dahlia-icon.png",
+        "assets/characters/dahlia-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dahlia.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/255dedc5048565aec2c5af510c6f74a5_7726536808309970424.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dahlia.png"
@@ -608,7 +608,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dehya.png"
       ],
       "icons": [
-        "assets/characters/dehya-icon.png",
+        "assets/characters/dehya-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dehya.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/24/35428890/65b22311e1e38ffa45a4928d4005ecee_7076295870986871517.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dehya.png"
@@ -629,7 +629,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diluc.png"
       ],
       "icons": [
-        "assets/characters/diluc-icon.png",
+        "assets/characters/diluc-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diluc.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Diluc_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Diluc.png"
@@ -655,7 +655,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diona.png"
       ],
       "icons": [
-        "assets/characters/diona-icon.png",
+        "assets/characters/diona-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diona.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Diona_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Diona.png"
@@ -676,7 +676,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dori.png"
       ],
       "icons": [
-        "assets/characters/dori-icon.png",
+        "assets/characters/dori-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dori.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/08/35428890/6539bea71efd0f839db897cfc4094362_3469125131800075941.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dori.png"
@@ -702,7 +702,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Durin.png"
       ],
       "icons": [
-        "assets/characters/durin-icon.png",
+        "assets/characters/durin-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Durin.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/11/28/e3e2b8fcbff2f2f3cdcec6bbf04efa84_3327367670955368711.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Durin.png"
@@ -723,7 +723,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Emilie.png"
       ],
       "icons": [
-        "assets/characters/emilie-icon.png",
+        "assets/characters/emilie-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Emilie.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/07/31/87ad30965e0c1b45364fdccc51b3429d_6108610286145583716.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Emilie.png"
@@ -744,7 +744,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Escoffier.png"
       ],
       "icons": [
-        "assets/characters/escoffier-icon.png",
+        "assets/characters/escoffier-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Escoffier.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ddbc128157d69479f61747f0918f9e72_2470321636402108639.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Escoffier.png"
@@ -770,7 +770,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Eula.png"
       ],
       "icons": [
-        "assets/characters/eula-icon.png",
+        "assets/characters/eula-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Eula.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Eula_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Eula.png"
@@ -791,7 +791,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Faruzan.png"
       ],
       "icons": [
-        "assets/characters/faruzan-icon.png",
+        "assets/characters/faruzan-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Faruzan.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/38c12ab46678a4008f83a0e46c900ef5_528211919348170763.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Faruzan.png"
@@ -812,7 +812,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Fischl.png"
       ],
       "icons": [
-        "assets/characters/fischl-icon.png",
+        "assets/characters/fischl-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Fischl.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Fischl_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Fischl.png"
@@ -833,7 +833,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Flins.png"
       ],
       "icons": [
-        "assets/characters/flins-icon.png",
+        "assets/characters/flins-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Flins.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Flins.png"
@@ -854,7 +854,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Freminet.png"
       ],
       "icons": [
-        "assets/characters/freminet-icon.png",
+        "assets/characters/freminet-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Freminet.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/09/03/35428890/8e44111a378f4e5379b8e7444e8c2daa_4713775899437074849.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Freminet.png"
@@ -875,7 +875,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png"
       ],
       "icons": [
-        "assets/characters/furina-icon.png",
+        "assets/characters/furina-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Furina.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/06/35428890/263e5ea0784d182b393f67a7e24146a5_2961704185113948066.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Furina.png"
@@ -896,7 +896,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gaming.png"
       ],
       "icons": [
-        "assets/characters/gaming-icon.png",
+        "assets/characters/gaming-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gaming.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/01/29/35428890/b041ad23a9d6245efac952a9379c5114_8939761424130236195.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Gaming.png"
@@ -922,7 +922,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ganyu.png"
       ],
       "icons": [
-        "assets/characters/ganyu-icon.png",
+        "assets/characters/ganyu-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ganyu.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/03/12/35428890/797ded201635d241d358c307e9e7417f_464481961971717418.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ganyu.png"
@@ -943,7 +943,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gorou.png"
       ],
       "icons": [
-        "assets/characters/gorou-icon.png",
+        "assets/characters/gorou-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gorou.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Gorou_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Gorou.png"
@@ -964,7 +964,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Hutao.png"
       ],
       "icons": [
-        "assets/characters/hutao-icon.png",
+        "assets/characters/hutao-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Hutao.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Hu Tao_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Hutao.png"
@@ -990,7 +990,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Iansan.png"
       ],
       "icons": [
-        "assets/characters/iansan-icon.png",
+        "assets/characters/iansan-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Iansan.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/dd9a200a86b792fb1b73ef1ee7de0911_2097378734184941134.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Iansan.png"
@@ -1016,7 +1016,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ifa.png"
       ],
       "icons": [
-        "assets/characters/ifa-icon.png",
+        "assets/characters/ifa-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ifa.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ce693d1e36aef5936b2d2db006605fc4_9036718103340803450.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ifa.png"
@@ -1037,7 +1037,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Illuga.png"
       ],
       "icons": [
-        "assets/characters/illuga-icon.png",
+        "assets/characters/illuga-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Illuga.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/d585407867aa47b4d925613cea9f00c2_5864597966579326880.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Illuga.png"
@@ -1063,7 +1063,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ineffa.png"
       ],
       "icons": [
-        "assets/characters/ineffa-icon.png",
+        "assets/characters/ineffa-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ineffa.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ineffa.png"
@@ -1089,7 +1089,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Jahoda.png"
       ],
       "icons": [
-        "assets/characters/jahoda-icon.png",
+        "assets/characters/jahoda-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Jahoda.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/12/01/19708bac6eba4779a70908bf0bee70b1_1653339605275422455.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Jahoda.png"
@@ -1115,7 +1115,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qin.png"
       ],
       "icons": [
-        "assets/characters/jean-icon.png",
+        "assets/characters/jean-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qin.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Jean_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Qin.png"
@@ -1136,7 +1136,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kachina.png"
       ],
       "icons": [
-        "assets/characters/kachina-icon.png",
+        "assets/characters/kachina-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kachina.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/23/26925adb1092d29c8afdf46d92fad8bd_343637410022641529.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kachina.png"
@@ -1162,7 +1162,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kazuha.png"
       ],
       "icons": [
-        "assets/characters/kaedeharakazuha-icon.png",
+        "assets/characters/kaedeharakazuha-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kazuha.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Kaedehara Kazuha_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kazuha.png"
@@ -1183,7 +1183,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaeya.png"
       ],
       "icons": [
-        "assets/characters/kaeya-icon.png",
+        "assets/characters/kaeya-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaeya.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Kaeya_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kaeya.png"
@@ -1204,7 +1204,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayaka.png"
       ],
       "icons": [
-        "assets/characters/kamisatoayaka-icon.png",
+        "assets/characters/kamisatoayaka-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayaka.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Kamisato Ayaka_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ayaka.png"
@@ -1225,7 +1225,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayato.png"
       ],
       "icons": [
-        "assets/characters/kamisatoayato-icon.png",
+        "assets/characters/kamisatoayato-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayato.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Kamisato Ayato_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ayato.png"
@@ -1246,7 +1246,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaveh.png"
       ],
       "icons": [
-        "assets/characters/kaveh-icon.png",
+        "assets/characters/kaveh-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaveh.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/02/35428890/2270aba02b92034d7d76b4426be8f53b_7062168821433378650.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kaveh.png"
@@ -1267,7 +1267,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Keqing.png"
       ],
       "icons": [
-        "assets/characters/keqing-icon.png",
+        "assets/characters/keqing-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Keqing.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Keqing_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Keqing.png"
@@ -1288,7 +1288,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kinich.png"
       ],
       "icons": [
-        "assets/characters/kinich-icon.png",
+        "assets/characters/kinich-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kinich.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/09/12/0099e74b4d0c919f6feab4bade3ab748_5795733017114624391.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kinich.png"
@@ -1314,7 +1314,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Momoka.png"
       ],
       "icons": [
-        "assets/characters/kirara-icon.png",
+        "assets/characters/kirara-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Momoka.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/23/35428890/d1699810632f8c3bc8c1e8c8beb8250f_3141235252861584883.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Momoka.png"
@@ -1335,7 +1335,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Klee.png"
       ],
       "icons": [
-        "assets/characters/klee-icon.png",
+        "assets/characters/klee-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Klee.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Klee_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Klee.png"
@@ -1361,7 +1361,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sara.png"
       ],
       "icons": [
-        "assets/characters/kujousara-icon.png",
+        "assets/characters/kujousara-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sara.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Kujou Sara_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sara.png"
@@ -1382,7 +1382,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shinobu.png"
       ],
       "icons": [
-        "assets/characters/kukishinobu-icon.png",
+        "assets/characters/kukishinobu-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shinobu.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Kuki Shinobu_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shinobu.png"
@@ -1403,7 +1403,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lanyan.png"
       ],
       "icons": [
-        "assets/characters/lanyan-icon.png",
+        "assets/characters/lanyan-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lanyan.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/01/17/02a299cec38b4ef4f21952c37a624258_5744396397316809821.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lanyan.png"
@@ -1424,7 +1424,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lauma.png"
       ],
       "icons": [
-        "assets/characters/lauma-icon.png",
+        "assets/characters/lauma-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lauma.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lauma.png"
@@ -1445,7 +1445,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Layla.png"
       ],
       "icons": [
-        "assets/characters/layla-icon.png",
+        "assets/characters/layla-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Layla.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/11/15/35428890/48a495acadaf37f12d0a7f653d85bd83_7085430198590697354.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Layla.png"
@@ -1466,7 +1466,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linnea.png"
       ],
       "icons": [
-        "assets/characters/linnea-icon.png",
+        "assets/characters/linnea-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linnea.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Linnea.png"
@@ -1492,7 +1492,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lisa.png"
       ],
       "icons": [
-        "assets/characters/lisa-icon.png",
+        "assets/characters/lisa-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lisa.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Lisa_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lisa.png"
@@ -1513,7 +1513,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lohen.png"
       ],
       "icons": [
-        "assets/characters/lohen-icon.png",
+        "assets/characters/lohen-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lohen.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/05/7fced903c930ab16fd333755c1aef7e9_9169127423158726160.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lohen.png"
@@ -1540,7 +1540,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_PlayerGirl.png"
       ],
       "icons": [
-        "assets/characters/lumine-icon.png",
+        "assets/characters/lumine-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerGirl.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Traveler_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_PlayerGirl.png"
@@ -1566,7 +1566,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linette.png"
       ],
       "icons": [
-        "assets/characters/lynette-icon.png",
+        "assets/characters/lynette-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linette.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/14/35428890/436e6f2b9b9006bfe511a98093259daf_7192025380861185061.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Linette.png"
@@ -1587,7 +1587,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liney.png"
       ],
       "icons": [
-        "assets/characters/lyney-icon.png",
+        "assets/characters/lyney-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liney.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/11/35428890/e343d4442cc3b8e243f0d528bb715f75_1232011243947476013.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Liney.png"
@@ -1608,7 +1608,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mavuika.png"
       ],
       "icons": [
-        "assets/characters/mavuika-icon.png",
+        "assets/characters/mavuika-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mavuika.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/30/2f098b1f15854fd9dafc54998795a59e_864981592196815761.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mavuika.png"
@@ -1634,7 +1634,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mika.png"
       ],
       "icons": [
-        "assets/characters/mika-icon.png",
+        "assets/characters/mika-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mika.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/03/21/35428890/da13e3b1a2c6c0e5892b201cec735f9b_6392765476968311284.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mika.png"
@@ -1655,7 +1655,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mitya.png"
       ],
       "icons": [
-        "assets/characters/mitya-icon.png",
+        "assets/characters/mitya-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mitya.png"
       ],
       "crop": [
@@ -1679,7 +1679,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mona.png"
       ],
       "icons": [
-        "assets/characters/mona-icon.png",
+        "assets/characters/mona-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mona.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Mona_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mona.png"
@@ -1705,7 +1705,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mualani.png"
       ],
       "icons": [
-        "assets/characters/mualani-icon.png",
+        "assets/characters/mualani-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mualani.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/26/f4c75caad42923eb91ee760aa2eb473a_7439123622315070718.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mualani.png"
@@ -1726,7 +1726,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nahida.png"
       ],
       "icons": [
-        "assets/characters/nahida-icon.png",
+        "assets/characters/nahida-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nahida.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/10/29/35428890/f29490bddc56b4a6773b6c5003bbb853_9091170755650648414.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nahida.png"
@@ -1752,7 +1752,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Navia.png"
       ],
       "icons": [
-        "assets/characters/navia-icon.png",
+        "assets/characters/navia-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Navia.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/18/35428890/3fc7580c01a9e622692402889706c4db_8301615651200775487.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Navia.png"
@@ -1778,7 +1778,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nefer.png"
       ],
       "icons": [
-        "assets/characters/nefer-icon.png",
+        "assets/characters/nefer-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nefer.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nefer.png"
@@ -1799,7 +1799,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Neuvillette.png"
       ],
       "icons": [
-        "assets/characters/neuvillette-icon.png",
+        "assets/characters/neuvillette-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Neuvillette.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/09/26/35428890/0513aa7f482dbb4778545d02f94956fe_7540616405773975535.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Neuvillette.png"
@@ -1820,7 +1820,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nicole.png"
       ],
       "icons": [
-        "assets/characters/nicole-icon.png",
+        "assets/characters/nicole-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nicole.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/18/5e875ee63bca70ebeda64e6fa409d31b_5921156294699298125.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nicole.png"
@@ -1841,7 +1841,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nilou.png"
       ],
       "icons": [
-        "assets/characters/nilou-icon.png",
+        "assets/characters/nilou-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nilou.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/10/10/35428890/586d726f9ebda3506c78beaaa41f13b6_5916447718992361520.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nilou.png"
@@ -1862,7 +1862,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ningguang.png"
       ],
       "icons": [
-        "assets/characters/ningguang-icon.png",
+        "assets/characters/ningguang-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ningguang.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Ningguang_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ningguang.png"
@@ -1883,7 +1883,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Noel.png"
       ],
       "icons": [
-        "assets/characters/noelle-icon.png",
+        "assets/characters/noelle-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Noel.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Noelle_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Noel.png"
@@ -1904,7 +1904,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Odette.png"
       ],
       "icons": [
-        "assets/characters/odette-icon.png",
+        "assets/characters/odette-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Odette.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/07/963982ad49601f7de6a5ab1a364989f7_3689152522029267720.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Odette.png"
@@ -1925,7 +1925,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Olorun.png"
       ],
       "icons": [
-        "assets/characters/ororon-icon.png",
+        "assets/characters/ororon-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Olorun.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/11/18/e4830690f8b6a1ebb02cfbc8ce955671_8091252479018770784.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Olorun.png"
@@ -1946,7 +1946,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Prune.png"
       ],
       "icons": [
-        "assets/characters/prune-icon.png",
+        "assets/characters/prune-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Prune.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/19/51e83d3537b37acc3f422910fe5bef82_3083259311239382441.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Prune.png"
@@ -1967,7 +1967,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qiqi.png"
       ],
       "icons": [
-        "assets/characters/qiqi-icon.png",
+        "assets/characters/qiqi-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qiqi.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Qiqi_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Qiqi.png"
@@ -1993,7 +1993,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shougun.png"
       ],
       "icons": [
-        "assets/characters/raidenshogun-icon.png",
+        "assets/characters/raidenshogun-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shougun.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Raiden Shogun_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shougun.png"
@@ -2014,7 +2014,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Razor.png"
       ],
       "icons": [
-        "assets/characters/razor-icon.png",
+        "assets/characters/razor-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Razor.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Razor_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Razor.png"
@@ -2040,7 +2040,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Rosaria.png"
       ],
       "icons": [
-        "assets/characters/rosaria-icon.png",
+        "assets/characters/rosaria-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Rosaria.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Rosaria_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Rosaria.png"
@@ -2061,7 +2061,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_MarionetteNew.png"
       ],
       "icons": [
-        "assets/characters/sandrone-icon.png",
+        "assets/characters/sandrone-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_MarionetteNew.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/29/4ee285b198b7bb8dba2a0a63aa9ffc9f_7866102664638374858.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_MarionetteNew.png"
@@ -2082,7 +2082,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kokomi.png"
       ],
       "icons": [
-        "assets/characters/sangonomiyakokomi-icon.png",
+        "assets/characters/sangonomiyakokomi-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kokomi.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Sangonomiya Kokomi_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kokomi.png"
@@ -2103,7 +2103,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sayu.png"
       ],
       "icons": [
-        "assets/characters/sayu-icon.png",
+        "assets/characters/sayu-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sayu.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Sayu_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sayu.png"
@@ -2129,7 +2129,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sethos.png"
       ],
       "icons": [
-        "assets/characters/sethos-icon.png",
+        "assets/characters/sethos-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sethos.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/04/35428890/cdb7abfcb86138e5b618946a5466d442_6414132746291261116.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sethos.png"
@@ -2155,7 +2155,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shenhe.png"
       ],
       "icons": [
-        "assets/characters/shenhe-icon.png",
+        "assets/characters/shenhe-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shenhe.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Shenhe_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shenhe.png"
@@ -2176,7 +2176,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Heizo.png"
       ],
       "icons": [
-        "assets/characters/shikanoinheizou-icon.png",
+        "assets/characters/shikanoinheizou-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Heizo.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Shikanoin Heizou_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Heizo.png"
@@ -2197,7 +2197,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sigewinne.png"
       ],
       "icons": [
-        "assets/characters/sigewinne-icon.png",
+        "assets/characters/sigewinne-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sigewinne.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/26/35428890/2d607aa4d729030ea04f79919257e311_1172370997840232141.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sigewinne.png"
@@ -2223,7 +2223,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_SkirkNew.png"
       ],
       "icons": [
-        "assets/characters/skirk-icon.png",
+        "assets/characters/skirk-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_SkirkNew.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/48dba0c10560a3ef573f17d97408b5a0_2527001828446746987.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_SkirkNew.png"
@@ -2244,7 +2244,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sucrose.png"
       ],
       "icons": [
-        "assets/characters/sucrose-icon.png",
+        "assets/characters/sucrose-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sucrose.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Sucrose_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sucrose.png"
@@ -2265,7 +2265,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tartaglia.png"
       ],
       "icons": [
-        "assets/characters/tartaglia-icon.png",
+        "assets/characters/tartaglia-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tartaglia.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Tartaglia_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tartaglia.png"
@@ -2286,7 +2286,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tohma.png"
       ],
       "icons": [
-        "assets/characters/thoma-icon.png",
+        "assets/characters/thoma-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tohma.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Thoma_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tohma.png"
@@ -2307,7 +2307,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tighnari.png"
       ],
       "icons": [
-        "assets/characters/tighnari-icon.png",
+        "assets/characters/tighnari-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tighnari.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/08/22/35428890/497dd6fac3d3c652a367c67428550747_306268558608889633.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tighnari.png"
@@ -2328,7 +2328,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Valeriy.png"
       ],
       "icons": [
-        "assets/characters/valeriy-icon.png",
+        "assets/characters/valeriy-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Valeriy.png"
       ],
       "crop": [
@@ -2352,7 +2352,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varesa.png"
       ],
       "icons": [
-        "assets/characters/varesa-icon.png",
+        "assets/characters/varesa-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varesa.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/a54efe1bb7e82a589b9af44683a696ca_8635138146175164187.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Varesa.png"
@@ -2378,7 +2378,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varka.png"
       ],
       "icons": [
-        "assets/characters/varka-icon.png",
+        "assets/characters/varka-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varka.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/02/21/553feb81c3bbc5e3bc69a765e157c33f_8250978205515428490.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Varka.png"
@@ -2404,7 +2404,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Venti.png"
       ],
       "icons": [
-        "assets/characters/venti-icon.png",
+        "assets/characters/venti-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Venti.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Venti_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Venti.png"
@@ -2425,7 +2425,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vesna.png"
       ],
       "icons": [
-        "assets/characters/vesna-icon.png",
+        "assets/characters/vesna-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vesna.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/20/5aa0d3ab5845c5926d388e3dd9077ab4_881544340488400495.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Vesna.png"
@@ -2451,7 +2451,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vodyanitsa.png"
       ],
       "icons": [
-        "assets/characters/vodyanitsa-icon.png",
+        "assets/characters/vodyanitsa-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vodyanitsa.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/21/e106be431d7c8ebbb9607b032fc66e3d_995961298610120887.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Vodyanitsa.png"
@@ -2472,7 +2472,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wanderer.png"
       ],
       "icons": [
-        "assets/characters/wanderer-icon.png",
+        "assets/characters/wanderer-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wanderer.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/24d97a22be742fb732ea96f625d1faac_2495743636540582085.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Wanderer.png"
@@ -2498,7 +2498,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wriothesley.png"
       ],
       "icons": [
-        "assets/characters/wriothesley-icon.png",
+        "assets/characters/wriothesley-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wriothesley.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/15/35428890/31a0eb2dec5d69ca8dd7616572136b8b_8886987124386670150.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Wriothesley.png"
@@ -2519,7 +2519,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiangling.png"
       ],
       "icons": [
-        "assets/characters/xiangling-icon.png",
+        "assets/characters/xiangling-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiangling.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Xiangling_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xiangling.png"
@@ -2545,7 +2545,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liuyun.png"
       ],
       "icons": [
-        "assets/characters/xianyun-icon.png",
+        "assets/characters/xianyun-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liuyun.png",
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/01/29/35428890/2c2be27f8876e9435ab8c8b933b8408c_7973851751945394462.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Liuyun.png"
@@ -2566,7 +2566,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiao.png"
       ],
       "icons": [
-        "assets/characters/xiao-icon.png",
+        "assets/characters/xiao-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiao.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Xiao_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xiao.png"
@@ -2587,7 +2587,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xilonen.png"
       ],
       "icons": [
-        "assets/characters/xilonen-icon.png",
+        "assets/characters/xilonen-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xilonen.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/09/25/b07074c2b9040516fd240b6b8d65c011_2487211347344319683.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xilonen.png"
@@ -2608,7 +2608,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xingqiu.png"
       ],
       "icons": [
-        "assets/characters/xingqiu-icon.png",
+        "assets/characters/xingqiu-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xingqiu.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Xingqiu_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xingqiu.png"
@@ -2634,7 +2634,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xinyan.png"
       ],
       "icons": [
-        "assets/characters/xinyan-icon.png",
+        "assets/characters/xinyan-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xinyan.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Xinyan_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xinyan.png"
@@ -2655,7 +2655,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yae.png"
       ],
       "icons": [
-        "assets/characters/yaemiko-icon.png",
+        "assets/characters/yaemiko-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yae.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Yae Miko_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yae.png"
@@ -2676,7 +2676,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Feiyan.png"
       ],
       "icons": [
-        "assets/characters/yanfei-icon.png",
+        "assets/characters/yanfei-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Feiyan.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Yanfei_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Feiyan.png"
@@ -2697,7 +2697,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yaoyao.png"
       ],
       "icons": [
-        "assets/characters/yaoyao-icon.png",
+        "assets/characters/yaoyao-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yaoyao.png",
         "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/15/35428890/5bc9df1fb67391e4c8080da3d855de53_8974356791001371659.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yaoyao.png"
@@ -2723,7 +2723,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yelan.png"
       ],
       "icons": [
-        "assets/characters/yelan-icon.png",
+        "assets/characters/yelan-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yelan.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Yelan_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yelan.png"
@@ -2744,7 +2744,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yoimiya.png"
       ],
       "icons": [
-        "assets/characters/yoimiya-icon.png",
+        "assets/characters/yoimiya-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yoimiya.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Yoimiya_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yoimiya.png"
@@ -2765,7 +2765,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mizuki.png"
       ],
       "icons": [
-        "assets/characters/yumemizukimizuki-icon.png",
+        "assets/characters/yumemizukimizuki-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mizuki.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/02/08/11662c12fb353d88bd2b20a2726c9f1c_8013472600677983943.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mizuki.png"
@@ -2786,7 +2786,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yunjin.png"
       ],
       "icons": [
-        "assets/characters/yunjin-icon.png",
+        "assets/characters/yunjin-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yunjin.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Yun Jin_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yunjin.png"
@@ -2807,7 +2807,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zhongli.png"
       ],
       "icons": [
-        "assets/characters/zhongli-icon.png",
+        "assets/characters/zhongli-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zhongli.png",
         "https://bbs.hoyolab.com/hoyowiki/picture/character/Zhongli_icon.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Zhongli.png"
@@ -2828,7 +2828,7 @@ globalThis.GENSHIN_CATALOG = {
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zibai.png"
       ],
       "icons": [
-        "assets/characters/zibai-icon.png",
+        "assets/characters/zibai-icon.webp",
         "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zibai.png",
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Zibai.png"
@@ -2848,7 +2848,7 @@ globalThis.GENSHIN_CATALOG = {
         "assets/characters/anastasya-art.webp"
       ],
       "icons": [
-        "assets/characters/anastasya-icon.png"
+        "assets/characters/anastasya-icon.webp"
       ],
       "crop": [
         0.48,
@@ -2870,7 +2870,7 @@ globalThis.GENSHIN_CATALOG = {
         "assets/characters/danica-art.webp"
       ],
       "icons": [
-        "assets/characters/danica-icon.png"
+        "assets/characters/danica-icon.webp"
       ],
       "crop": [
         0.535,
