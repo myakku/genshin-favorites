@@ -19,7 +19,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.0",
       "art": [
-        "assets/characters/aether-art.png",
+        "assets/characters/aether-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_PlayerBoy.png"
       ],
       "icons": [
@@ -45,7 +45,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "6.0",
       "art": [
-        "assets/characters/aino-art.png",
+        "assets/characters/aino-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aino.png"
       ],
       "icons": [
@@ -71,7 +71,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.2",
       "art": [
-        "assets/characters/albedo-art.png",
+        "assets/characters/albedo-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Albedo.png"
       ],
       "icons": [
@@ -92,7 +92,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "3.4",
       "art": [
-        "assets/characters/alhaitham-art.png",
+        "assets/characters/alhaitham-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alhatham.png"
       ],
       "icons": [
@@ -113,7 +113,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "2.1",
       "art": [
-        "assets/characters/aloy-art.png",
+        "assets/characters/aloy-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aloy.png"
       ],
       "icons": [
@@ -134,7 +134,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "7.0",
       "art": [
-        "assets/characters/alyosha-art.png",
+        "assets/characters/alyosha-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alyosha.png"
       ],
       "icons": [
@@ -155,7 +155,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "1.0",
       "art": [
-        "assets/characters/amber-art.png",
+        "assets/characters/amber-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ambor.png"
       ],
       "icons": [
@@ -181,7 +181,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "2.3",
       "art": [
-        "assets/characters/aratakiitto-art.png",
+        "assets/characters/aratakiitto-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Itto.png"
       ],
       "icons": [
@@ -202,7 +202,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "4.6",
       "art": [
-        "assets/characters/arlecchino-art.png",
+        "assets/characters/arlecchino-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Arlecchino.png"
       ],
       "icons": [
@@ -228,7 +228,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "3.6",
       "art": [
-        "assets/characters/baizhu-art.png",
+        "assets/characters/baizhu-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Baizhuer.png"
       ],
       "icons": [
@@ -249,7 +249,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "1.0",
       "art": [
-        "assets/characters/barbara-art.png",
+        "assets/characters/barbara-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Barbara.png"
       ],
       "icons": [
@@ -275,7 +275,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "1.0",
       "art": [
-        "assets/characters/beidou-art.png",
+        "assets/characters/beidou-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Beidou.png"
       ],
       "icons": [
@@ -301,7 +301,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.0",
       "art": [
-        "assets/characters/bennett-art.png",
+        "assets/characters/bennett-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Bennett.png"
       ],
       "icons": [
@@ -327,7 +327,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "3.1",
       "art": [
-        "assets/characters/candace-art.png",
+        "assets/characters/candace-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Candace.png"
       ],
       "icons": [
@@ -353,7 +353,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "4.2",
       "art": [
-        "assets/characters/charlotte-art.png",
+        "assets/characters/charlotte-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Charlotte.png"
       ],
       "icons": [
@@ -374,7 +374,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "5.2",
       "art": [
-        "assets/characters/chasca-art.png",
+        "assets/characters/chasca-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chasca.png"
       ],
       "icons": [
@@ -395,7 +395,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "4.3",
       "art": [
-        "assets/characters/chevreuse-art.png",
+        "assets/characters/chevreuse-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chevreuse.png"
       ],
       "icons": [
@@ -421,7 +421,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "4.5",
       "art": [
-        "assets/characters/chiori-art.png",
+        "assets/characters/chiori-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chiori.png"
       ],
       "icons": [
@@ -442,7 +442,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "1.0",
       "art": [
-        "assets/characters/chongyun-art.png",
+        "assets/characters/chongyun-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chongyun.png"
       ],
       "icons": [
@@ -463,7 +463,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "5.3",
       "art": [
-        "assets/characters/citlali-art.png",
+        "assets/characters/citlali-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Citlali.png"
       ],
       "icons": [
@@ -484,7 +484,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "4.7",
       "art": [
-        "assets/characters/clorinde-art.png",
+        "assets/characters/clorinde-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Clorinde.png"
       ],
       "icons": [
@@ -510,7 +510,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "3.0",
       "art": [
-        "assets/characters/collei-art.png",
+        "assets/characters/collei-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Collei.png"
       ],
       "icons": [
@@ -536,7 +536,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "6.3",
       "art": [
-        "assets/characters/columbina-art.png",
+        "assets/characters/columbina-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Columbina.png"
       ],
       "icons": [
@@ -562,7 +562,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "3.1",
       "art": [
-        "assets/characters/cyno-art.png",
+        "assets/characters/cyno-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Cyno.png"
       ],
       "icons": [
@@ -583,7 +583,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "5.7",
       "art": [
-        "assets/characters/dahlia-art.png",
+        "assets/characters/dahlia-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dahlia.png"
       ],
       "icons": [
@@ -604,7 +604,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "3.5",
       "art": [
-        "assets/characters/dehya-art.png",
+        "assets/characters/dehya-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dehya.png"
       ],
       "icons": [
@@ -625,7 +625,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "1.0",
       "art": [
-        "assets/characters/diluc-art.png",
+        "assets/characters/diluc-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diluc.png"
       ],
       "icons": [
@@ -651,7 +651,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "1.1",
       "art": [
-        "assets/characters/diona-art.png",
+        "assets/characters/diona-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diona.png"
       ],
       "icons": [
@@ -672,7 +672,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "3.0",
       "art": [
-        "assets/characters/dori-art.png",
+        "assets/characters/dori-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dori.png"
       ],
       "icons": [
@@ -698,7 +698,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "6.2",
       "art": [
-        "assets/characters/durin-art.png",
+        "assets/characters/durin-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Durin.png"
       ],
       "icons": [
@@ -719,7 +719,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "4.8",
       "art": [
-        "assets/characters/emilie-art.png",
+        "assets/characters/emilie-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Emilie.png"
       ],
       "icons": [
@@ -740,7 +740,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "5.6",
       "art": [
-        "assets/characters/escoffier-art.png",
+        "assets/characters/escoffier-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Escoffier.png"
       ],
       "icons": [
@@ -766,7 +766,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "1.5",
       "art": [
-        "assets/characters/eula-art.png",
+        "assets/characters/eula-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Eula.png"
       ],
       "icons": [
@@ -787,7 +787,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "3.3",
       "art": [
-        "assets/characters/faruzan-art.png",
+        "assets/characters/faruzan-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Faruzan.png"
       ],
       "icons": [
@@ -808,7 +808,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "1.0",
       "art": [
-        "assets/characters/fischl-art.png",
+        "assets/characters/fischl-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Fischl.png"
       ],
       "icons": [
@@ -829,7 +829,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "6.0",
       "art": [
-        "assets/characters/flins-art.png",
+        "assets/characters/flins-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Flins.png"
       ],
       "icons": [
@@ -850,7 +850,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "4.0",
       "art": [
-        "assets/characters/freminet-art.png",
+        "assets/characters/freminet-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Freminet.png"
       ],
       "icons": [
@@ -871,7 +871,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "4.2",
       "art": [
-        "assets/characters/furina-art.png",
+        "assets/characters/furina-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png"
       ],
       "icons": [
@@ -892,7 +892,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "4.4",
       "art": [
-        "assets/characters/gaming-art.png",
+        "assets/characters/gaming-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gaming.png"
       ],
       "icons": [
@@ -918,7 +918,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "1.2",
       "art": [
-        "assets/characters/ganyu-art.png",
+        "assets/characters/ganyu-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ganyu.png"
       ],
       "icons": [
@@ -939,7 +939,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "2.3",
       "art": [
-        "assets/characters/gorou-art.png",
+        "assets/characters/gorou-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gorou.png"
       ],
       "icons": [
@@ -960,7 +960,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "1.3",
       "art": [
-        "assets/characters/hutao-art.png",
+        "assets/characters/hutao-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Hutao.png"
       ],
       "icons": [
@@ -986,7 +986,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "5.5",
       "art": [
-        "assets/characters/iansan-art.png",
+        "assets/characters/iansan-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Iansan.png"
       ],
       "icons": [
@@ -1012,7 +1012,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "5.6",
       "art": [
-        "assets/characters/ifa-art.png",
+        "assets/characters/ifa-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ifa.png"
       ],
       "icons": [
@@ -1033,7 +1033,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "6.3",
       "art": [
-        "assets/characters/illuga-art.png",
+        "assets/characters/illuga-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Illuga.png"
       ],
       "icons": [
@@ -1059,7 +1059,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "5.8",
       "art": [
-        "assets/characters/ineffa-art.png",
+        "assets/characters/ineffa-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ineffa.png"
       ],
       "icons": [
@@ -1085,7 +1085,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "6.2",
       "art": [
-        "assets/characters/jahoda-art.png",
+        "assets/characters/jahoda-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Jahoda.png"
       ],
       "icons": [
@@ -1111,7 +1111,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.0",
       "art": [
-        "assets/characters/jean-art.png",
+        "assets/characters/jean-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qin.png"
       ],
       "icons": [
@@ -1132,7 +1132,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "5.0",
       "art": [
-        "assets/characters/kachina-art.png",
+        "assets/characters/kachina-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kachina.png"
       ],
       "icons": [
@@ -1158,7 +1158,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.6",
       "art": [
-        "assets/characters/kaedeharakazuha-art.png",
+        "assets/characters/kaedeharakazuha-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kazuha.png"
       ],
       "icons": [
@@ -1179,7 +1179,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.0",
       "art": [
-        "assets/characters/kaeya-art.png",
+        "assets/characters/kaeya-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaeya.png"
       ],
       "icons": [
@@ -1200,7 +1200,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "2.0",
       "art": [
-        "assets/characters/kamisatoayaka-art.png",
+        "assets/characters/kamisatoayaka-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayaka.png"
       ],
       "icons": [
@@ -1221,7 +1221,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "2.6",
       "art": [
-        "assets/characters/kamisatoayato-art.png",
+        "assets/characters/kamisatoayato-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayato.png"
       ],
       "icons": [
@@ -1242,7 +1242,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "3.6",
       "art": [
-        "assets/characters/kaveh-art.png",
+        "assets/characters/kaveh-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaveh.png"
       ],
       "icons": [
@@ -1263,7 +1263,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.0",
       "art": [
-        "assets/characters/keqing-art.png",
+        "assets/characters/keqing-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Keqing.png"
       ],
       "icons": [
@@ -1284,7 +1284,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "5.0",
       "art": [
-        "assets/characters/kinich-art.png",
+        "assets/characters/kinich-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kinich.png"
       ],
       "icons": [
@@ -1310,7 +1310,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "3.7",
       "art": [
-        "assets/characters/kirara-art.png",
+        "assets/characters/kirara-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Momoka.png"
       ],
       "icons": [
@@ -1331,7 +1331,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "1.0",
       "art": [
-        "assets/characters/klee-art.png",
+        "assets/characters/klee-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Klee.png"
       ],
       "icons": [
@@ -1357,7 +1357,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "2.1",
       "art": [
-        "assets/characters/kujousara-art.png",
+        "assets/characters/kujousara-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sara.png"
       ],
       "icons": [
@@ -1378,7 +1378,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "2.7",
       "art": [
-        "assets/characters/kukishinobu-art.png",
+        "assets/characters/kukishinobu-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shinobu.png"
       ],
       "icons": [
@@ -1399,7 +1399,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "5.3",
       "art": [
-        "assets/characters/lanyan-art.png",
+        "assets/characters/lanyan-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lanyan.png"
       ],
       "icons": [
@@ -1420,7 +1420,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "6.0",
       "art": [
-        "assets/characters/lauma-art.png",
+        "assets/characters/lauma-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lauma.png"
       ],
       "icons": [
@@ -1441,7 +1441,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "3.2",
       "art": [
-        "assets/characters/layla-art.png",
+        "assets/characters/layla-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Layla.png"
       ],
       "icons": [
@@ -1462,7 +1462,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "6.5",
       "art": [
-        "assets/characters/linnea-art.png",
+        "assets/characters/linnea-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linnea.png"
       ],
       "icons": [
@@ -1488,7 +1488,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "1.0",
       "art": [
-        "assets/characters/lisa-art.png",
+        "assets/characters/lisa-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lisa.png"
       ],
       "icons": [
@@ -1509,7 +1509,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "6.6",
       "art": [
-        "assets/characters/lohen-art.png",
+        "assets/characters/lohen-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lohen.png"
       ],
       "icons": [
@@ -1536,7 +1536,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.0",
       "art": [
-        "assets/characters/lumine-art.png",
+        "assets/characters/lumine-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_PlayerGirl.png"
       ],
       "icons": [
@@ -1562,7 +1562,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "4.0",
       "art": [
-        "assets/characters/lynette-art.png",
+        "assets/characters/lynette-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linette.png"
       ],
       "icons": [
@@ -1583,7 +1583,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "4.0",
       "art": [
-        "assets/characters/lyney-art.png",
+        "assets/characters/lyney-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liney.png"
       ],
       "icons": [
@@ -1604,7 +1604,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "5.3",
       "art": [
-        "assets/characters/mavuika-art.png",
+        "assets/characters/mavuika-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mavuika.png"
       ],
       "icons": [
@@ -1630,7 +1630,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "3.5",
       "art": [
-        "assets/characters/mika-art.png",
+        "assets/characters/mika-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mika.png"
       ],
       "icons": [
@@ -1651,7 +1651,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "7.2",
       "art": [
-        "assets/characters/mitya-art.png",
+        "assets/characters/mitya-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mitya.png"
       ],
       "icons": [
@@ -1675,7 +1675,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "1.0",
       "art": [
-        "assets/characters/mona-art.png",
+        "assets/characters/mona-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mona.png"
       ],
       "icons": [
@@ -1701,7 +1701,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "5.0",
       "art": [
-        "assets/characters/mualani-art.png",
+        "assets/characters/mualani-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mualani.png"
       ],
       "icons": [
@@ -1722,7 +1722,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "3.2",
       "art": [
-        "assets/characters/nahida-art.png",
+        "assets/characters/nahida-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nahida.png"
       ],
       "icons": [
@@ -1748,7 +1748,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "4.3",
       "art": [
-        "assets/characters/navia-art.png",
+        "assets/characters/navia-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Navia.png"
       ],
       "icons": [
@@ -1774,7 +1774,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "6.1",
       "art": [
-        "assets/characters/nefer-art.png",
+        "assets/characters/nefer-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nefer.png"
       ],
       "icons": [
@@ -1795,7 +1795,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "4.1",
       "art": [
-        "assets/characters/neuvillette-art.png",
+        "assets/characters/neuvillette-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Neuvillette.png"
       ],
       "icons": [
@@ -1816,7 +1816,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "6.6",
       "art": [
-        "assets/characters/nicole-art.png",
+        "assets/characters/nicole-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nicole.png"
       ],
       "icons": [
@@ -1837,7 +1837,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "3.1",
       "art": [
-        "assets/characters/nilou-art.png",
+        "assets/characters/nilou-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nilou.png"
       ],
       "icons": [
@@ -1858,7 +1858,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "1.0",
       "art": [
-        "assets/characters/ningguang-art.png",
+        "assets/characters/ningguang-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ningguang.png"
       ],
       "icons": [
@@ -1879,7 +1879,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "1.0",
       "art": [
-        "assets/characters/noelle-art.png",
+        "assets/characters/noelle-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Noel.png"
       ],
       "icons": [
@@ -1900,7 +1900,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "7.0",
       "art": [
-        "assets/characters/odette-art.png",
+        "assets/characters/odette-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Odette.png"
       ],
       "icons": [
@@ -1921,7 +1921,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "5.2",
       "art": [
-        "assets/characters/ororon-art.png",
+        "assets/characters/ororon-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Olorun.png"
       ],
       "icons": [
@@ -1942,7 +1942,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "6.6",
       "art": [
-        "assets/characters/prune-art.png",
+        "assets/characters/prune-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Prune.png"
       ],
       "icons": [
@@ -1963,7 +1963,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.0",
       "art": [
-        "assets/characters/qiqi-art.png",
+        "assets/characters/qiqi-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qiqi.png"
       ],
       "icons": [
@@ -1989,7 +1989,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "2.1",
       "art": [
-        "assets/characters/raidenshogun-art.png",
+        "assets/characters/raidenshogun-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shougun.png"
       ],
       "icons": [
@@ -2010,7 +2010,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "1.0",
       "art": [
-        "assets/characters/razor-art.png",
+        "assets/characters/razor-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Razor.png"
       ],
       "icons": [
@@ -2036,7 +2036,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "1.4",
       "art": [
-        "assets/characters/rosaria-art.png",
+        "assets/characters/rosaria-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Rosaria.png"
       ],
       "icons": [
@@ -2057,7 +2057,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "6.7",
       "art": [
-        "assets/characters/sandrone-art.png",
+        "assets/characters/sandrone-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_MarionetteNew.png"
       ],
       "icons": [
@@ -2078,7 +2078,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "2.1",
       "art": [
-        "assets/characters/sangonomiyakokomi-art.png",
+        "assets/characters/sangonomiyakokomi-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kokomi.png"
       ],
       "icons": [
@@ -2099,7 +2099,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "2.0",
       "art": [
-        "assets/characters/sayu-art.png",
+        "assets/characters/sayu-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sayu.png"
       ],
       "icons": [
@@ -2125,7 +2125,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "4.7",
       "art": [
-        "assets/characters/sethos-art.png",
+        "assets/characters/sethos-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sethos.png"
       ],
       "icons": [
@@ -2151,7 +2151,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "2.4",
       "art": [
-        "assets/characters/shenhe-art.png",
+        "assets/characters/shenhe-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shenhe.png"
       ],
       "icons": [
@@ -2172,7 +2172,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "2.8",
       "art": [
-        "assets/characters/shikanoinheizou-art.png",
+        "assets/characters/shikanoinheizou-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Heizo.png"
       ],
       "icons": [
@@ -2193,7 +2193,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "4.7",
       "art": [
-        "assets/characters/sigewinne-art.png",
+        "assets/characters/sigewinne-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sigewinne.png"
       ],
       "icons": [
@@ -2219,7 +2219,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "5.7",
       "art": [
-        "assets/characters/skirk-art.png",
+        "assets/characters/skirk-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_SkirkNew.png"
       ],
       "icons": [
@@ -2240,7 +2240,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "1.0",
       "art": [
-        "assets/characters/sucrose-art.png",
+        "assets/characters/sucrose-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sucrose.png"
       ],
       "icons": [
@@ -2261,7 +2261,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "1.1",
       "art": [
-        "assets/characters/tartaglia-art.png",
+        "assets/characters/tartaglia-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tartaglia.png"
       ],
       "icons": [
@@ -2282,7 +2282,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "2.2",
       "art": [
-        "assets/characters/thoma-art.png",
+        "assets/characters/thoma-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tohma.png"
       ],
       "icons": [
@@ -2303,7 +2303,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "3.0",
       "art": [
-        "assets/characters/tighnari-art.png",
+        "assets/characters/tighnari-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tighnari.png"
       ],
       "icons": [
@@ -2324,7 +2324,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "7.2",
       "art": [
-        "assets/characters/valeriy-art.png",
+        "assets/characters/valeriy-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Valeriy.png"
       ],
       "icons": [
@@ -2348,7 +2348,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "5.5",
       "art": [
-        "assets/characters/varesa-art.png",
+        "assets/characters/varesa-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varesa.png"
       ],
       "icons": [
@@ -2374,7 +2374,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "6.4",
       "art": [
-        "assets/characters/varka-art.png",
+        "assets/characters/varka-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varka.png"
       ],
       "icons": [
@@ -2400,7 +2400,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "1.0",
       "art": [
-        "assets/characters/venti-art.png",
+        "assets/characters/venti-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Venti.png"
       ],
       "icons": [
@@ -2421,7 +2421,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "7.1",
       "art": [
-        "assets/characters/vesna-art.png",
+        "assets/characters/vesna-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vesna.png"
       ],
       "icons": [
@@ -2447,7 +2447,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "7.1",
       "art": [
-        "assets/characters/vodyanitsa-art.png",
+        "assets/characters/vodyanitsa-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vodyanitsa.png"
       ],
       "icons": [
@@ -2468,7 +2468,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "3.3",
       "art": [
-        "assets/characters/wanderer-art.png",
+        "assets/characters/wanderer-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wanderer.png"
       ],
       "icons": [
@@ -2494,7 +2494,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "4.1",
       "art": [
-        "assets/characters/wriothesley-art.png",
+        "assets/characters/wriothesley-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wriothesley.png"
       ],
       "icons": [
@@ -2515,7 +2515,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "1.0",
       "art": [
-        "assets/characters/xiangling-art.png",
+        "assets/characters/xiangling-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiangling.png"
       ],
       "icons": [
@@ -2541,7 +2541,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "4.4",
       "art": [
-        "assets/characters/xianyun-art.png",
+        "assets/characters/xianyun-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liuyun.png"
       ],
       "icons": [
@@ -2562,7 +2562,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "1.3",
       "art": [
-        "assets/characters/xiao-art.png",
+        "assets/characters/xiao-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiao.png"
       ],
       "icons": [
@@ -2583,7 +2583,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "5.1",
       "art": [
-        "assets/characters/xilonen-art.png",
+        "assets/characters/xilonen-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xilonen.png"
       ],
       "icons": [
@@ -2604,7 +2604,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "1.0",
       "art": [
-        "assets/characters/xingqiu-art.png",
+        "assets/characters/xingqiu-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xingqiu.png"
       ],
       "icons": [
@@ -2630,7 +2630,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "1.1",
       "art": [
-        "assets/characters/xinyan-art.png",
+        "assets/characters/xinyan-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xinyan.png"
       ],
       "icons": [
@@ -2651,7 +2651,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "2.5",
       "art": [
-        "assets/characters/yaemiko-art.png",
+        "assets/characters/yaemiko-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yae.png"
       ],
       "icons": [
@@ -2672,7 +2672,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "1.5",
       "art": [
-        "assets/characters/yanfei-art.png",
+        "assets/characters/yanfei-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Feiyan.png"
       ],
       "icons": [
@@ -2693,7 +2693,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "3.4",
       "art": [
-        "assets/characters/yaoyao-art.png",
+        "assets/characters/yaoyao-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yaoyao.png"
       ],
       "icons": [
@@ -2719,7 +2719,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "2.7",
       "art": [
-        "assets/characters/yelan-art.png",
+        "assets/characters/yelan-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yelan.png"
       ],
       "icons": [
@@ -2740,7 +2740,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "2.0",
       "art": [
-        "assets/characters/yoimiya-art.png",
+        "assets/characters/yoimiya-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yoimiya.png"
       ],
       "icons": [
@@ -2761,7 +2761,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "catalyst",
       "release": "5.4",
       "art": [
-        "assets/characters/yumemizukimizuki-art.png",
+        "assets/characters/yumemizukimizuki-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mizuki.png"
       ],
       "icons": [
@@ -2782,7 +2782,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "2.4",
       "art": [
-        "assets/characters/yunjin-art.png",
+        "assets/characters/yunjin-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yunjin.png"
       ],
       "icons": [
@@ -2803,7 +2803,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "polearm",
       "release": "1.1",
       "art": [
-        "assets/characters/zhongli-art.png",
+        "assets/characters/zhongli-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zhongli.png"
       ],
       "icons": [
@@ -2824,7 +2824,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "sword",
       "release": "6.3",
       "art": [
-        "assets/characters/zibai-art.png",
+        "assets/characters/zibai-art.webp",
         "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zibai.png"
       ],
       "icons": [
@@ -2845,7 +2845,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "bow",
       "release": "7.3",
       "art": [
-        "assets/characters/anastasya-art.png"
+        "assets/characters/anastasya-art.webp"
       ],
       "icons": [
         "assets/characters/anastasya-icon.png"
@@ -2867,7 +2867,7 @@ globalThis.GENSHIN_CATALOG = {
       "weapon": "claymore",
       "release": "7.3",
       "art": [
-        "assets/characters/danica-art.png"
+        "assets/characters/danica-art.webp"
       ],
       "icons": [
         "assets/characters/danica-icon.png"

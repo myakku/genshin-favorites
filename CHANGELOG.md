@@ -2,6 +2,14 @@
 
 This records the local project history reconstructed from the development conversation and the current source. Dates are approximate where several changes were delivered together. Prepared updates were handed to the owner for manual upload; an entry does not independently confirm a public deployment.
 
+## 2026-12-12 — WebP quality 95 optimization
+
+- Converted the 126 active original splash PNGs and 30 active alternate PNGs to local WebP at quality 95. Kept the existing owner-supplied unmasked Varesa WebP unchanged. All 157 active art paths now use WebP; portraits and category icons retain their original formats.
+- All 156 converted assets decoded in Edge with identical dimensions and alpha values. SHA-256 hashes verified all 157 local art PNGs (including the unused older Varesa alternative) were preserved.
+- Reduced the converted assets from 194.22 MB to 62.67 MB (67.7% smaller); initial seven default splashes from 10.39 MB to 3.14 MB. These are file sizes, not measured network times.
+- Added scripts/webp-art.mjs and updated the catalog generator to prefer local WebP. Catalog records, IDs, classification, crop values, and outfit metadata were preserved.
+- Verified all three collage modes with WebP, language labels, switching Mona's converted costume and the existing unmasked Varesa variant, localStorage outfit choice, and 1920×1080 PNG encoding in a local Edge fixture. Deployment is unverified.
+
 ## 2026-12-12 — Yatta asset verification
 
 - Checked both Yatta pre-release character cards. Their rendered splash WebPs are 2048×1024, the same size and identical alpha as the owner's supplied PNGs; RGB values differ due to compression, so the PNGs are retained.

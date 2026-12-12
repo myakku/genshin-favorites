@@ -16,20 +16,28 @@ const extras = {
 const guesses = {mitya:'Mitya', valeriy:'Valeriy'};
 const catalog = [];
 
+async function local(id, type, folder) {
+  const extensions = type === 'art' ? ['webp','png'] : ['png'];
+  for (const extension of extensions) {
+    const path = 'assets/' + folder + '/' + id + '-' + type + '.' + extension;
+    try {
+      await access(fileURLToPath(new URL(path, root)));
+      return path;
+    } catch {}
+  }
+  return null;
+}
+
+
 for (const [id, entry] of Object.entries(data.English.characters)) {
   const special = extras[id];
   const affinities = special?.[1] ?? [entry.elementText.toLowerCase()];
   if (!affinities.some(element => elements.includes(element))) continue;
   const images = image.characters[id] ?? {};
   const stem = special?.[0] ?? guesses[id];
-  const local = async (type, folder) => {
-    const path = 'assets/' + folder + '/' + id + '-' + type + '.png';
-    try { await access(fileURLToPath(new URL(path, root))); return path; }
-    catch { return null; }
-  };
-  const art = [...new Set([await local('art','authorized'), await local('art','characters'), ...overrides[id]?.art ?? [],
+  const art = [...new Set([await local(id,'art','authorized'), await local(id,'art','characters'), ...overrides[id]?.art ?? [],
     ui(images.filename_gachaSplash ?? (stem && 'UI_Gacha_AvatarImg_' + stem))].filter(Boolean))];
-  const icons = [...new Set([await local('icon','authorized'), await local('icon','characters'), ...overrides[id]?.icons ?? [],
+  const icons = [...new Set([await local(id,'icon','authorized'), await local(id,'icon','characters'), ...overrides[id]?.icons ?? [],
     ui(images.filename_icon ?? (stem && 'UI_AvatarIcon_' + stem)), images.hoyowiki_icon, images.mihoyo_icon].filter(Boolean))];
   const ru = data.Russian.characters[id]?.name;
   if (!ru) throw new Error('Missing RU name: ' + id);
@@ -43,10 +51,9 @@ for (const [id, entry] of Object.entries(data.English.characters)) {
 // Once upstream includes an ID, the normal record is used with its crop override.
 for (const [id, override] of Object.entries(overrides)) {
   if (!override.announced || catalog.some(character => character.id === id)) continue;
-  const art = 'assets/characters/' + id + '-art.png';
-  const icon = 'assets/characters/' + id + '-icon.png';
-  await access(fileURLToPath(new URL(art, root)));
-  await access(fileURLToPath(new URL(icon, root)));
+  const art = await local(id,'art','characters');
+  const icon = await local(id,'icon','characters');
+  if (!art || !icon) throw new Error('Missing local resources for announced character: ' + id);
   catalog.push({id, ...override.announced, art:[art], icons:[icon], crop:override.crop});
 }
 
