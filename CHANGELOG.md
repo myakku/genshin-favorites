@@ -2,6 +2,19 @@
 
 This records the local project history reconstructed from the development conversation and the current source. Dates are approximate where several changes were delivered together. Prepared updates were handed to the owner for manual upload; an entry does not independently confirm a public deployment.
 
+## 2026-12-13 — Optional character names
+
+- Added one localized character-name switch shared across all collage modes, default off and saved in existing localStorage. When enabled, each populated panel displays the localized name on a subtle lower gradient in preview and exported PNG. Category labels and empty/unavailable states remain visible.
+- Tested legacy preferences, RU/EN, all three modes, 1920×1080 PNG encoding, persistence across reload and mobile wrapping in the local browser.
+
+## 2026-12-12 — Primogem favicon
+
+- Added the approved Primogem item icon as a local transparent 64×64 favicon. Source: https://ghost.mwb.moe/en/genshin/material/201 . The browser title and page heading are unchanged.
+
+## 2026-12-12 — Game-specific title
+
+- Changed the visible page heading to Genshin Impact Favorites, preserving the existing serif styling and gold italic accent. Retained the original browser title Genshin Favorite Character Maker.
+
 ## 2026-12-12 — WebP portrait optimization
 
 - Converted all 126 character portraits to WebP quality 95, retaining the original PNGs locally. The portrait files shrank from 4.58 MB to 3.63 MB (20.7% smaller).

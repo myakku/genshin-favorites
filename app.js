@@ -9,7 +9,7 @@ const copy = {
     subtitle:'Собери подборку любимых персонажей.', modeLabel:'Раздел коллажа', categoryLabel:'Категории',
     download:'Скачать PNG', picker:'Выбери персонажа', search:'Поиск по имени',
     filter:'Стихии', empty:'Никого не найдено.', upload:'Загрузить свой арт', clear:'Очистить панель',
-    outfit:'Сплэш-арт', original:'Оригинал', customArt:'Загруженное изображение',
+    showNames:'Показывать имена персонажей', outfit:'Сплэш-арт', original:'Оригинал', customArt:'Загруженное изображение',
     legal:'Неофициальный фан-проект. Персонажи и арты © HoYoverse.',
     loading:'Загружаем арты…', failed:'Не загрузился арт', error:'Ошибка создания PNG.',
     readError:'Не удалось открыть изображение. Выбери PNG или WebP.', uploaded:'Свой арт действует до перезагрузки.',
@@ -21,7 +21,7 @@ const copy = {
     subtitle:'Build a collage of your favorite characters.', modeLabel:'Collage mode', categoryLabel:'Categories',
     download:'Download PNG', picker:'Choose a character', search:'Search by name',
     filter:'Elements', empty:'No characters found.', upload:'Upload your own art', clear:'Clear panel',
-    outfit:'Splash art', original:'Original', customArt:'Uploaded image',
+    showNames:'Show character names', outfit:'Splash art', original:'Original', customArt:'Uploaded image',
     legal:'Unofficial fan project. Characters and artwork © HoYoverse.',
     loading:'Loading artwork…', failed:'Artwork unavailable', error:'Could not create the PNG.',
     readError:'Could not open the image. Choose a PNG or WebP.', uploaded:'Custom art lasts until you reload.',
@@ -47,6 +47,7 @@ let lang = saved?.lang === 'ru' || saved?.lang === 'en'
   ? saved.lang
   : preferredLanguage === 'ru' ? 'ru' : 'en';
 let mode = Object.hasOwn(modes,saved?.mode) ? saved.mode : 'elements';
+let showNames = saved?.showNames === true;
 const savedActive = saved?.activeByMode ?? {elements:saved?.active};
 const activeByMode = Object.fromEntries(Object.entries(modes).map(([id,{panels}])=>[
   id, panels.some(([panel])=>panel===savedActive[id]) ? savedActive[id] : panels[0][0]
@@ -82,7 +83,7 @@ const characterName = character => character?.[lang] ?? '';
 const matchName = value => value.toLocaleLowerCase().normalize('NFKC').replaceAll('ё','е');
 
 function persist() {
-  try { localStorage.setItem(key,JSON.stringify({lang,mode,active,activeByMode,selection,adjustments,outfitSelections})); } catch {}
+  try { localStorage.setItem(key,JSON.stringify({lang,mode,active,activeByMode,selection,adjustments,outfitSelections,showNames})); } catch {}
 }
 function characterKey(panel) {
   return panel + ':' + selection[panel];
@@ -357,6 +358,20 @@ function drawPanel(index, art, icon) {
       ctx.fillText(panelName(id),center,labelY,width-22);
     }
   }
+  if (showNames && art && character) {
+    const bottom = layout.top + layout.height;
+    const fade = ctx.createLinearGradient(0,bottom-230,0,bottom);
+    fade.addColorStop(0,'#14131c00');
+    fade.addColorStop(1,'#14131ce8');
+    ctx.shadowBlur = 0;
+    ctx.shadowOffsetY = 0;
+    ctx.fillStyle = fade;
+    ctx.fillRect(start,bottom-230,width,230);
+    ctx.font = '700 28px system-ui';
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#fff8ee';
+    ctx.fillText(characterName(character),center,bottom-29,width-24);
+  }
   ctx.restore();
 }
 function updateStatus() {
@@ -481,9 +496,10 @@ function localize() {
   document.documentElement.lang = lang;
   for (const [id,label] of Object.entries({
     subtitle:'subtitle','download-label':'download','picker-title':'picker','search-label':'search',
-    upload:'upload',clear:'clear',legal:'legal',
+    upload:'upload',clear:'clear',legal:'legal','show-names-label':'showNames',
     'crop-x-label':'cropX','crop-y-label':'cropY','crop-zoom-label':'cropZoom','crop-reset':'cropReset'
   })) $(id).textContent=t()[label];
+  $('show-names').checked=showNames;
   $('search').placeholder=t().search;
   $('elements').setAttribute('aria-label',t().categoryLabel);
   renderModes();
@@ -522,6 +538,11 @@ function loadBadge(id) {
   return imageFrom('assets/'+folder+'/'+id+'.'+format).catch(()=>null);
 }
 $('search').addEventListener('input',renderPicker);
+$('show-names').addEventListener('change',event=>{
+  showNames=event.target.checked;
+  persist();
+  paint();
+});
 $('outfit').onchange=()=>{
   const value = $('outfit').value;
   if (value==='custom') return;
