@@ -2,6 +2,12 @@
 
 This records the local project history reconstructed from the development conversation and the current source. Dates are approximate where several changes were delivered together. Prepared updates were handed to the owner for manual upload; an entry does not independently confirm a public deployment.
 
+## 2026-12-12 — Yatta asset verification
+
+- Checked both Yatta pre-release character cards. Their rendered splash WebPs are 2048×1024, the same size and identical alpha as the owner's supplied PNGs; RGB values differ due to compression, so the PNGs are retained.
+- Replaced the two manually cropped icons with the 256×256 game portraits from the Yatta character list, decoded losslessly into the project's existing PNG paths. The supplied Anastasya WebP matched the CDN copy byte for byte.
+- Source cards: https://gi.yatta.moe/ru/archive/avatar/10000149TC/anastasya and https://gi.yatta.moe/ru/archive/avatar/10000147TC/danica. Their image source is https://api.lunaris.moe/data/assets/ . The local path and crop settings are unchanged.
+
 ## 2026-12-12 — Version 7.3 advance update
 
 - Added the two officially announced 7.3 characters: Anastasya (Cryo, Bow, Snezhnaya) and Danica (Electro, Claymore, Snezhnaya); the release is scheduled for December 16, 2026, so this is a pre-release roster update. Catalog contains 126 records.
