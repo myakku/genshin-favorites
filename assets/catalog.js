@@ -2833,6 +2833,50 @@ globalThis.GENSHIN_CATALOG = {
         "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
         "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Zibai.png"
       ]
+    },
+    {
+      "id": "anastasya",
+      "en": "Anastasya",
+      "ru": "Анастасия",
+      "elements": [
+        "cryo"
+      ],
+      "region": "snezhnaya",
+      "weapon": "bow",
+      "release": "7.3",
+      "art": [
+        "assets/characters/anastasya-art.png"
+      ],
+      "icons": [
+        "assets/characters/anastasya-icon.png"
+      ],
+      "crop": [
+        0.48,
+        0.35,
+        1.9
+      ]
+    },
+    {
+      "id": "danica",
+      "en": "Danica",
+      "ru": "Даника",
+      "elements": [
+        "electro"
+      ],
+      "region": "snezhnaya",
+      "weapon": "claymore",
+      "release": "7.3",
+      "art": [
+        "assets/characters/danica-art.png"
+      ],
+      "icons": [
+        "assets/characters/danica-icon.png"
+      ],
+      "crop": [
+        0.535,
+        0.28,
+        1.9
+      ]
     }
   ]
 };

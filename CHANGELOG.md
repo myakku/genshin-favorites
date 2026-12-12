@@ -2,6 +2,14 @@
 
 This records the local project history reconstructed from the development conversation and the current source. Dates are approximate where several changes were delivered together. Prepared updates were handed to the owner for manual upload; an entry does not independently confirm a public deployment.
 
+## 2026-12-12 — Version 7.3 advance update
+
+- Added the two officially announced 7.3 characters: Anastasya (Cryo, Bow, Snezhnaya) and Danica (Electro, Claymore, Snezhnaya); the release is scheduled for December 16, 2026, so this is a pre-release roster update. Catalog contains 126 records.
+- Both use the owner's supplied 2048×1024 transparent splash PNGs and locally derived square portraits. Individual crops were checked in all three modes.
+- Added an announced metadata supplement to the existing override-driven parser so the new records survive regeneration with genshin-db 5.2.15 until the upstream release catches up. The previous 124 records matched the published catalog and remained identical after regeneration.
+- Updated the displayed game version to 7.3. Local Edge fixture verified selection in all six applicable categories/mode combinations, local rendering, RU/EN labels, and export size 1920×1080. This update has not been published.
+- Official announcement: https://www.gamespress.com/Genshin-Impact-Version-73-No-Turning-Back-as-Teyvats-Final-Battle-Begi . Source splash files were supplied by the owner; no independent redistribution permission was verified.
+
 ## 2026-12-12 — Maintenance documentation
 
 - Added AGENTS.md and this changelog to support continued work in future chats without relying on the old conversation.

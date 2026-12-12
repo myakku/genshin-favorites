@@ -1,4 +1,4 @@
-import {readFile, writeFile, access, mkdir} from 'node:fs/promises';
+import {readFile, writeFile, access} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 
 const [source, version = '5.2.15'] = process.argv.slice(2);
@@ -22,29 +22,34 @@ for (const [id, entry] of Object.entries(data.English.characters)) {
   if (!affinities.some(element => elements.includes(element))) continue;
   const images = image.characters[id] ?? {};
   const stem = special?.[0] ?? guesses[id];
-  const local = async (type) => {
-    const path = 'assets/authorized/' + id + '-' + type + '.png';
+  const local = async (type, folder) => {
+    const path = 'assets/' + folder + '/' + id + '-' + type + '.png';
     try { await access(fileURLToPath(new URL(path, root))); return path; }
     catch { return null; }
   };
-  const art = [...new Set([await local('art'), ...overrides[id]?.art ?? [],
+  const art = [...new Set([await local('art','authorized'), await local('art','characters'), ...overrides[id]?.art ?? [],
     ui(images.filename_gachaSplash ?? (stem && 'UI_Gacha_AvatarImg_' + stem))].filter(Boolean))];
-  const icons = [...new Set([await local('icon'), ...overrides[id]?.icons ?? [],
+  const icons = [...new Set([await local('icon','authorized'), await local('icon','characters'), ...overrides[id]?.icons ?? [],
     ui(images.filename_icon ?? (stem && 'UI_AvatarIcon_' + stem)), images.hoyowiki_icon, images.mihoyo_icon].filter(Boolean))];
   const ru = data.Russian.characters[id]?.name;
   if (!ru) throw new Error('Missing RU name: ' + id);
-  catalog.push({id, en:entry.name, ru, elements:affinities, release:releases.characters[id], art, icons,
+  const region = overrides[id]?.region ?? (entry.region?.toLowerCase() || 'unassigned');
+  const weapon = entry.weaponText.toLowerCase();
+  catalog.push({id, en:entry.name, ru, elements:affinities, region, weapon, release:releases.characters[id], art, icons,
     ...(overrides[id]?.crop ? {crop:overrides[id].crop} : {})});
+}
+
+// Announced characters may precede the next upstream dataset release.
+// Once upstream includes an ID, the normal record is used with its crop override.
+for (const [id, override] of Object.entries(overrides)) {
+  if (!override.announced || catalog.some(character => character.id === id)) continue;
+  const art = 'assets/characters/' + id + '-art.png';
+  const icon = 'assets/characters/' + id + '-icon.png';
+  await access(fileURLToPath(new URL(art, root)));
+  await access(fileURLToPath(new URL(icon, root)));
+  catalog.push({id, ...override.announced, art:[art], icons:[icon], crop:override.crop});
 }
 
 const output = {source:'theBowja/genshin-db', version, characters:catalog};
 await writeFile(new URL('assets/catalog.js', root), 'globalThis.GENSHIN_CATALOG = ' + JSON.stringify(output, null, 2) + ';\n');
 console.log(catalog.length + ' records; ' + catalog.filter(c=>!c.art.length).length + ' with no art URL');
-
-const iconDir = new URL('assets/elements/', root);
-await mkdir(iconDir,{recursive:true});
-for (const element of elements) {
-  const dataUrl = image.elements[element]?.base64;
-  if (!dataUrl?.startsWith('data:image/png;base64,')) throw new Error('Missing element icon: ' + element);
-  await writeFile(new URL(element + '.png', iconDir),Buffer.from(dataUrl.split(',')[1],'base64'));
-}

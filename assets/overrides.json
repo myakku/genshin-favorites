@@ -309,5 +309,39 @@
       0.336,
       1.75
     ]
+  },
+  "anastasya": {
+    "crop": [
+      0.48,
+      0.35,
+      1.9
+    ],
+    "announced": {
+      "en": "Anastasya",
+      "ru": "Анастасия",
+      "elements": [
+        "cryo"
+      ],
+      "region": "snezhnaya",
+      "weapon": "bow",
+      "release": "7.3"
+    }
+  },
+  "danica": {
+    "crop": [
+      0.535,
+      0.28,
+      1.9
+    ],
+    "announced": {
+      "en": "Danica",
+      "ru": "Даника",
+      "elements": [
+        "electro"
+      ],
+      "region": "snezhnaya",
+      "weapon": "claymore",
+      "release": "7.3"
+    }
   }
 }
