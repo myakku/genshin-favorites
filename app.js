@@ -278,7 +278,7 @@ function drawCharacter(image,x,y,scale,width) {
   artContext.putImageData(frame,0,0);
 }
 
-function drawPanel(index, art, icon) {
+function drawPanel(index, art, icon, namesFontLoaded) {
   const [id,,, color] = panels()[index];
   const count = panels().length;
   const {x:start,width} = panelBounds(index,count);
@@ -367,7 +367,7 @@ function drawPanel(index, art, icon) {
     ctx.shadowOffsetY = 0;
     ctx.fillStyle = fade;
     ctx.fillRect(start,bottom-230,width,230);
-    ctx.font = '700 28px system-ui';
+    ctx.font = namesFontLoaded ? '700 28px "Philosopher"' : '700 28px system-ui';
     ctx.textAlign = 'center';
     ctx.fillStyle = '#fff8ee';
     ctx.fillText(characterName(character),center,bottom-29,width-24);
@@ -384,17 +384,19 @@ async function paint() {
   const epoch = ++paintVersion;
   ready = false;
   updateStatus();
+  const namesFont = showNames ? document.fonts.load('700 28px "Philosopher"').catch(()=>[]) : Promise.resolve([]);
   await Promise.all(panels().map(async ([id]) => {
     const character = byId.get(selection[id]);
     const [art,icon] = await Promise.all([
       custom.get(id) ?? (character ? resolveArt(character,selectedOutfit(id)) : null), loadBadge(id)
     ]);
     return {art,icon,character};
-  })).then(results => {
+  })).then(async results => {
+    const namesFontLoaded = (await namesFont).length > 0;
     if (epoch !== paintVersion) return;
     ctx.fillStyle = '#14131c';
     ctx.fillRect(0,0,canvas.width,canvas.height);
-    results.forEach(({art,icon},index)=>drawPanel(index,art,icon));
+    results.forEach(({art,icon},index)=>drawPanel(index,art,icon,namesFontLoaded));
     ctx.save();
     const site = 'https://myakku.github.io/genshin-favorites/';
     ctx.font = '600 23px system-ui';

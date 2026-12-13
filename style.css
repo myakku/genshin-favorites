@@ -1,3 +1,4 @@
+@font-face{font-family:"Philosopher";src:url("assets/fonts/philosopher-bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
 :root{color-scheme:dark;--page:#101018;--surface:#191923;--border:#333240;--muted:#b3adbe;--gold:#ffdfaa;--text:#fff8ee}
 *{box-sizing:border-box}
 body{margin:0;color:var(--text);background:radial-gradient(ellipse at 42% 0%,#282130 0,transparent 58rem),var(--page);font:15px/1.5 system-ui,sans-serif}

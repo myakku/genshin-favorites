@@ -2,6 +2,15 @@
 
 This records the local project history reconstructed from the development conversation and the current source. Dates are approximate where several changes were delivered together. Prepared updates were handed to the owner for manual upload; an entry does not independently confirm a public deployment.
 
+## 2026-12-13 — Philosopher name font
+
+- Replaced the local proprietary font experiment with the approved Philosopher Bold, a 110 KB font with Cyrillic and Latin under SIL OFL 1.1. Includes the original license text and keeps lazy loading and the shared preview/PNG renderer. The prior proprietary font update is superseded and should not be published.
+
+## 2026-12-13 — Game-style name font (superseded local experiment)
+
+- Applied the approved SDK_SC_Web Heavy font from the local Genshin installation only to optional character names. Load it when the checkbox is enabled and await the font before rendering the shared preview/PNG canvas. System fallback remains if loading fails.
+- Confirmed Russian and English labels in a local browser; unchanged original TTF is 11.58 MB. Public redistribution authorization is unverified (Hanyi licensing: https://www.hanyi.com.cn/en/license). This is a local prepared update.
+
 ## 2026-12-13 — Optional character names
 
 - Added one localized character-name switch shared across all collage modes, default off and saved in existing localStorage. When enabled, each populated panel displays the localized name on a subtle lower gradient in preview and exported PNG. Category labels and empty/unavailable states remain visible.
